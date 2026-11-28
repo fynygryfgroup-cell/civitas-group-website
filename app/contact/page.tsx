@@ -7,9 +7,9 @@ import { LEGAL, RTFCT_URL } from '@/lib/brand'
 
 export const metadata: Metadata = { title: 'Contact' }
 
-function Sidebar() {
+function ContactCards() {
   return (
-    <>
+    <div className="cg-stack">
       <div id="executive" className="cg-card">
         <p className="cg-card-title">Executive Contact</p>
         <h3 className="cg-grid-title">Anthony Leavitt</h3>
@@ -26,7 +26,7 @@ function Sidebar() {
           <li><Link href="/terms" className="cg-body-sm hover:text-[#A5824A]">Terms of Service</Link></li>
         </ul>
       </nav>
-    </>
+    </div>
   )
 }
 
@@ -36,10 +36,10 @@ export default function ContactPage() {
       eyebrow="Contact"
       title="Start an Inquiry"
       subhead="Tell us what you need to govern. The executive office replies directly."
-      sidebar={<Sidebar />}
     >
       <Block id="inquiry" eyebrow="Form A" title="Inquiry">
         <InquiryForm />
+        <ContactCards />
       </Block>
     </PageLayout>
   )

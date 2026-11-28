@@ -24,8 +24,8 @@ export default function AdvisoryPage() {
       <Block id="engagements" eyebrow="Executive Service Table" title="Engagements">
         <ul className="cg-kv md:hidden">
           {ENGAGEMENTS.map((e) => (
-            <li key={e.code} className="space-y-2">
-              <div className="flex items-center justify-between gap-4">
+            <li key={e.code}>
+              <div className="flex flex-col items-center gap-3">
                 <span className="cg-entity-code">{e.code}</span>
                 <StatusBadge label={e.badge ?? 'Available'} tone={e.badge ? 'planned' : 'launch'} />
               </div>
@@ -61,7 +61,7 @@ export default function AdvisoryPage() {
           {ENGAGEMENTS.map((e) => (
             <details key={e.code} className="group">
               <summary>
-                <span className="flex items-center gap-6">
+                <span className="flex flex-col items-center gap-2">
                   <span className="cg-entity-code">{e.code}</span>
                   <h4 className="text-white">{e.fees.join(' / ')}</h4>
                 </span>

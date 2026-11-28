@@ -39,7 +39,7 @@ export default function InquiryForm() {
 
   if (status === 'sent') {
     return (
-      <div className="cg-card" role="status">
+      <div className="cg-card cg-form" role="status">
         <h3 className="cg-grid-title">Inquiry Received</h3>
         <p className="cg-body-sm mt-3">Thank you. The executive office will reply to the address you provided.</p>
       </div>
@@ -47,7 +47,7 @@ export default function InquiryForm() {
   }
 
   return (
-    <form onSubmit={onSubmit} className="space-y-8">
+    <form onSubmit={onSubmit} className="cg-form space-y-8">
       <p id="zero-payload" className="cg-notice">Zero-Payload Policy: Do not submit raw PII, PHI, or confidential production data.</p>
 
       <div className="grid gap-6 md:grid-cols-2">
