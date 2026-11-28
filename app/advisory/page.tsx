@@ -23,7 +23,19 @@ export default function AdvisoryPage() {
 
       <Section id="engagements">
         <SectionHeader eyebrow="Executive Service Table" title="Engagements" />
-        <div className="overflow-x-auto border border-hairline">
+        <ul className="border border-hairline md:hidden">
+          {ENGAGEMENTS.map((e) => (
+            <li key={e.code} className="space-y-3 border-b border-hairline p-5 last:border-b-0">
+              <div className="flex items-center justify-between gap-4">
+                <span className="cg-label text-bronze">{e.code}</span>
+                <StatusBadge label={e.badge ?? 'Available'} tone={e.badge ? 'planned' : 'launch'} />
+              </div>
+              <p>{e.fees.join(' / ')}</p>
+              <p className="cg-body-muted">{e.terms}</p>
+            </li>
+          ))}
+        </ul>
+        <div className="hidden overflow-x-auto border border-hairline md:block">
           <table className="w-full min-w-[640px] border-collapse text-left">
             <thead>
               <tr className="cg-label border-b border-hairline text-travertine">

@@ -60,6 +60,8 @@ export default function ChromeBars() {
               href={item.href}
               className="cg-mobile-link"
               data-active={isActive(pathname, item.href) || undefined}
+              aria-current={isActive(pathname, item.href) ? 'page' : undefined}
+              onClick={() => setMenuOpen(false)}
             >
               {item.label}
             </Link>

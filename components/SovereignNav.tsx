@@ -39,7 +39,7 @@ export const RAIL_CSS = `
   .cg-rail-left{left:0;width:${FRAME.left}px;border-right:1px solid ${HAIRLINE};}
   .cg-rail-right{right:0;width:${FRAME.right}px;border-left:1px solid ${HAIRLINE};}
   .cg-rail-slot{flex:1 1 0;display:flex;align-items:center;justify-content:center;border-bottom:1px solid ${HAIRLINE};}
-  .cg-rail-slot:last-child{border-bottom:0;}
+  .cg-rail-slot:nth-child(${FRAME.railSlots}){border-bottom:0;}
   .cg-rail-link{font-size:10px;font-weight:400;letter-spacing:0.12em;color:#8B9095;transition:color 200ms ease-in-out;}
   .cg-rail-link:hover,.cg-rail-link:focus-visible{color:#A5824A;outline:none;}
   .cg-rail-link[data-active]{color:#A5824A;background:rgba(165,130,74,0.08);}
