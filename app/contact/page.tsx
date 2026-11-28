@@ -1,41 +1,46 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import InquiryForm from '@/components/InquiryForm'
-import { Card, PageHero, Section, SectionHeader } from '@/components/ui'
+import PageLayout from '@/components/PageLayout'
+import { Block } from '@/components/ui'
 import { LEGAL, RTFCT_URL } from '@/lib/brand'
 
 export const metadata: Metadata = { title: 'Contact' }
 
-export default function ContactPage() {
+function Sidebar() {
   return (
     <>
-      <PageHero eyebrow="Contact" title="Start an Inquiry" subhead="Tell us what you need to govern. The executive office replies directly." />
-      <Section id="inquiry">
-        <div className="grid gap-12 lg:grid-cols-[1fr_320px]">
-          <div>
-            <SectionHeader eyebrow="Form A" title="Inquiry" />
-            <InquiryForm />
-          </div>
-          <aside id="executive">
-            <Card>
-              <p className="cg-eyebrow mb-4">Executive Contact</p>
-              <h3>Anthony Leavitt</h3>
-              <p className="cg-body-muted mt-2">Executive Manager</p>
-              <p className="cg-body-muted">FYNYGRYF GROUP LLC</p>
-              <p className="cg-body-muted">Houston, Texas</p>
-              <a href={RTFCT_URL} className="cg-label mt-6 inline-block text-bronze" target="_blank" rel="noopener">rtfct.net →</a>
-            </Card>
-          </aside>
-        </div>
-      </Section>
-      <Section>
-        <nav aria-label="Legal" className="flex flex-wrap items-center gap-x-8 gap-y-3">
-          <span className="cg-label text-travertine">{LEGAL.company}</span>
-          <Link href="/governance" className="cg-label hover:text-bronze">Governance</Link>
-          <Link href="/privacy" className="cg-label hover:text-bronze">Privacy Policy</Link>
-          <Link href="/terms" className="cg-label hover:text-bronze">Terms of Service</Link>
-        </nav>
-      </Section>
+      <div id="executive" className="cg-card">
+        <p className="cg-card-title">Executive Contact</p>
+        <h3 className="cg-grid-title">Anthony Leavitt</h3>
+        <p className="cg-body-sm mt-2">Executive Manager</p>
+        <p className="cg-body-sm">FYNYGRYF GROUP LLC</p>
+        <p className="cg-body-sm">Houston, Texas</p>
+        <a href={RTFCT_URL} className="cg-link cg-label mt-6 inline-block" target="_blank" rel="noopener">rtfct.net →</a>
+      </div>
+      <nav aria-label="Legal" className="cg-card">
+        <p className="cg-card-title">{LEGAL.company}</p>
+        <ul className="space-y-3">
+          <li><Link href="/governance" className="cg-body-sm hover:text-[#A5824A]">Governance</Link></li>
+          <li><Link href="/privacy" className="cg-body-sm hover:text-[#A5824A]">Privacy Policy</Link></li>
+          <li><Link href="/terms" className="cg-body-sm hover:text-[#A5824A]">Terms of Service</Link></li>
+        </ul>
+      </nav>
     </>
+  )
+}
+
+export default function ContactPage() {
+  return (
+    <PageLayout
+      eyebrow="Contact"
+      title="Start an Inquiry"
+      subhead="Tell us what you need to govern. The executive office replies directly."
+      sidebar={<Sidebar />}
+    >
+      <Block id="inquiry" eyebrow="Form A" title="Inquiry">
+        <InquiryForm />
+      </Block>
+    </PageLayout>
   )
 }

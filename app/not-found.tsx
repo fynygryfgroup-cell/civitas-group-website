@@ -1,10 +1,9 @@
-import Link from 'next/link'
-import { PageHero } from '@/components/ui'
+import PageLayout from '@/components/PageLayout'
 
 export default function NotFound() {
   return (
-    <PageHero eyebrow="404" title="Page Not Found">
-      <Link href="/" className="cg-btn-ghost mt-10">Return Home</Link>
-    </PageHero>
+    <PageLayout eyebrow="404" title="Page Not Found" ctas={[{ label: 'Return Home', href: '/' }]}>
+      {null}
+    </PageLayout>
   )
 }

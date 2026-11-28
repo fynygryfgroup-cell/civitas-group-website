@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
-import { Card, PageHero, Section, SectionHeader } from '@/components/ui'
+import PageLayout from '@/components/PageLayout'
+import { Block, Grid } from '@/components/ui'
 
 export const metadata: Metadata = { title: 'Governance' }
 
@@ -26,52 +27,33 @@ const COVENANTS = [
   { title: 'Succession Rule', body: 'A written succession rule decides who holds authority if an executive position falls vacant, so accountability never lapses.' },
 ]
 
-function Grid({ items }: { items: { title: string; body: string }[] }) {
-  return (
-    <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-      {items.map((i) => (
-        <Card key={i.title}>
-          <h4>{i.title}</h4>
-          <p className="cg-body-muted mt-3">{i.body}</p>
-        </Card>
-      ))}
-    </div>
-  )
-}
-
 export default function GovernancePage() {
   return (
-    <>
-      <PageHero
-        eyebrow="Governance"
-        title="Structure Before Scale."
-        subhead="Two sister entities, independent oversight and records that can be proven."
-      />
-      <Section id="structure">
-        <SectionHeader eyebrow="Two-Entity Structure" title="Sister Entities" />
+    <PageLayout
+      eyebrow="Governance"
+      title="Structure Before Scale."
+      subhead="Two sister entities, independent oversight and records that can be proven."
+    >
+      <Block id="structure" eyebrow="Two-Entity Structure" title="Sister Entities">
         <Grid items={STRUCTURE} />
-        <div className="mt-12">
-          <Grid items={OVERSIGHT} />
+        <div className="mt-px">
+          <Grid items={OVERSIGHT} cols={3} />
         </div>
-      </Section>
-      <Section id="records">
-        <SectionHeader eyebrow="Evidence" title="Records & Posture" />
+      </Block>
+      <Block id="records" eyebrow="Evidence" title="Records & Posture">
         <Grid items={RECORDS} />
-      </Section>
-      <Section id="alignment">
-        <SectionHeader eyebrow="Framework Alignment" title="Aligned With" lede="The architecture is designed to align with these frameworks. Alignment is not a certification." />
-        <div className="grid gap-px border border-hairline bg-hairline md:grid-cols-3">
-          {ALIGNMENT.map((a) => (
-            <div key={a} className="bg-void p-8">
-              <h3>{a}</h3>
-            </div>
-          ))}
-        </div>
-      </Section>
-      <Section id="covenants">
-        <SectionHeader eyebrow="Continuity" title="Covenants & Succession" />
+      </Block>
+      <Block
+        id="alignment"
+        eyebrow="Framework Alignment"
+        title="Aligned With"
+        lead="The architecture is designed to align with these frameworks. Alignment is not a certification."
+      >
+        <Grid items={ALIGNMENT.map((a) => ({ title: a }))} cols={3} />
+      </Block>
+      <Block id="covenants" eyebrow="Continuity" title="Covenants & Succession">
         <Grid items={COVENANTS} />
-      </Section>
-    </>
+      </Block>
+    </PageLayout>
   )
 }

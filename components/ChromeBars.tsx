@@ -1,88 +1,36 @@
 "use client"
-import { useEffect, useState } from 'react'
 import Link from 'next/link'
-import { usePathname } from 'next/navigation'
 import { FRAME, HAIRLINE } from '@/lib/frame'
-import { LEGAL, NAV, RTFCT_URL } from '@/lib/brand'
-
-function isActive(pathname: string, href: string) {
-  const p = pathname.replace(/\/+$/, '') || '/'
-  return href === '/' ? p === '/' : p.startsWith(href)
-}
+import { ACCENT, ASSETS, BASE, IP_LINES, LEGAL_LINKS, SITE } from '@/lib/brand'
 
 export default function ChromeBars() {
-  const pathname = usePathname()
-  const [menuOpen, setMenuOpen] = useState(false)
-  useEffect(() => setMenuOpen(false), [pathname])
-
   return (
     <>
-      {/* TOP BAR: wordmark, primary nav, external RTFCT badge. */}
-      <header className="cg-topbar">
-        <Link href="/" aria-label="CIVITAS GROUP home" className="cg-topbar-mark">
+      {/* TOP BAR: sigil upper-left, 0.75in round, on a radial halo. */}
+      <header className="cg-topbar" style={{ background: BASE }}>
+        <Link href="/" aria-label={`${SITE.name} home`} className="cg-sigil-link">
           {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img src="/brand/civitas-group-wordmark-white.svg" alt="CIVITAS GROUP" className="cg-wordmark" />
+          <img src={ASSETS.sigil} alt="" width={144} height={144} className="cg-sigil" />
         </Link>
-
-        <nav className="cg-topnav" aria-label="Primary">
-          {NAV.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="cg-topnav-link"
-              data-active={isActive(pathname, item.href) || undefined}
-              aria-current={isActive(pathname, item.href) ? 'page' : undefined}
-            >
-              {item.label}
-            </Link>
-          ))}
-          <a href={RTFCT_URL} className="cg-rtfct-badge" target="_blank" rel="noopener">
-            RTFCT.NET <span aria-hidden="true">→</span>
-          </a>
-        </nav>
-
-        <button
-          type="button"
-          className="cg-menu-toggle"
-          aria-expanded={menuOpen}
-          aria-controls="cg-mobile-menu"
-          onClick={() => setMenuOpen((v) => !v)}
-        >
-          {menuOpen ? 'Close' : 'Menu'}
-        </button>
       </header>
 
-      {menuOpen && (
-        <nav id="cg-mobile-menu" className="cg-mobile-menu" aria-label="Primary">
-          {NAV.map((item) => (
-            <Link
-              key={item.href}
-              href={item.href}
-              className="cg-mobile-link"
-              data-active={isActive(pathname, item.href) || undefined}
-              aria-current={isActive(pathname, item.href) ? 'page' : undefined}
-              onClick={() => setMenuOpen(false)}
-            >
-              {item.label}
-            </Link>
-          ))}
-          <a href={RTFCT_URL} className="cg-mobile-link cg-mobile-rtfct" target="_blank" rel="noopener">
-            RTFCT.NET →
-          </a>
-        </nav>
-      )}
-
-      {/* BOTTOM BAR: sponsor wordmark and IP notice. */}
-      <footer className="cg-bottombar">
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src="/brand/fynygryf-group-wordmark-embossed-white.png"
-          alt="FYNYGRYF GROUP"
-          className="cg-sponsor-mark"
-        />
-        <div className="cg-bottom-legal">
-          <span className="cg-bottom-sponsor">{LEGAL.sponsorLine}</span>
-          <span className="cg-bottom-copy">{LEGAL.copyright}</span>
+      {/* BOTTOM BAR: company wordmark lower-left; legal links and IP notice bottom-right. */}
+      <footer className="cg-bottombar" style={{ background: BASE }}>
+        <div className="cg-bottombar-row">
+          <Link href="/" aria-label={`${SITE.name} home`} className="cg-bottombar-mark">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img src={ASSETS.wordmark} alt={SITE.name} width={1050} height={96} className="cg-wordmark-img" />
+          </Link>
+          <div className="cg-site-footer">
+            <nav aria-label="Legal" className="cg-site-footer-links">
+              {LEGAL_LINKS.map((l) => (
+                <Link key={l.href} href={l.href}>{l.label}</Link>
+              ))}
+            </nav>
+            <p className="cg-site-footer-ip">
+              {IP_LINES.map((line) => <span key={line}>{line}</span>)}
+            </p>
+          </div>
         </div>
       </footer>
 
@@ -92,32 +40,29 @@ export default function ChromeBars() {
 }
 
 const BARS_CSS = `
-.cg-topbar{position:fixed;top:0;left:0;right:0;height:${FRAME.top}px;z-index:120;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:0 24px;background:#090909;border-bottom:1px solid ${HAIRLINE};}
-.cg-topbar-mark{display:inline-flex;align-items:center;}
-.cg-wordmark{height:26px;width:auto;display:block;}
-.cg-topnav{display:none;align-items:center;gap:4px;}
-.cg-topnav-link{font-size:11px;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:#FFFFFF;padding:10px 14px;border-bottom:1px solid transparent;transition:color 200ms ease-in-out,border-color 200ms ease-in-out;}
-.cg-topnav-link:hover,.cg-topnav-link:focus-visible{color:#A5824A;outline:none;}
-.cg-topnav-link[data-active]{color:#A5824A;border-bottom-color:#A5824A;}
-.cg-rtfct-badge{margin-left:16px;font-size:11px;font-weight:400;letter-spacing:0.16em;color:#A5824A;border:1px solid #A5824A;padding:9px 14px;transition:background-color 200ms ease-in-out,color 200ms ease-in-out;}
-.cg-rtfct-badge:hover,.cg-rtfct-badge:focus-visible{background:#A5824A;color:#090909;outline:none;}
-.cg-menu-toggle{font-size:11px;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:#FFFFFF;background:transparent;border:1px solid ${HAIRLINE};padding:9px 14px;cursor:pointer;}
-.cg-menu-toggle[aria-expanded="true"]{border-color:#A5824A;color:#A5824A;}
-.cg-mobile-menu{position:fixed;top:${FRAME.top + FRAME.subBar}px;left:0;right:0;z-index:118;display:flex;flex-direction:column;background:#090909;border-bottom:1px solid ${HAIRLINE};}
-.cg-mobile-link{font-size:12px;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;padding:16px 24px;border-top:1px solid ${HAIRLINE};color:#FFFFFF;}
-.cg-mobile-link[data-active],.cg-mobile-rtfct{color:#A5824A;}
-.cg-bottombar{position:fixed;bottom:0;left:0;right:0;height:${FRAME.bottomMobile}px;z-index:120;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:6px;padding:0 16px;background:#090909;border-top:1px solid ${HAIRLINE};}
-.cg-sponsor-mark{height:14px;width:auto;max-width:70vw;display:block;}
-.cg-bottom-legal{display:flex;flex-wrap:wrap;column-gap:12px;row-gap:0;font-size:8px;line-height:1.4;letter-spacing:0.12em;color:#BBB5AD;}
-.cg-bottom-sponsor{font-weight:400;text-transform:uppercase;color:#A5824A;}
-.cg-bottom-copy{font-weight:300;}
-@media (min-width:${FRAME.desktopMin}px){
-  .cg-topbar{padding:0 ${FRAME.right}px 0 ${FRAME.left}px;}
-  .cg-wordmark{height:30px;}
-  .cg-topnav{display:flex;}
-  .cg-menu-toggle,.cg-mobile-menu{display:none;}
-  .cg-bottombar{height:${FRAME.bottom}px;flex-direction:row;align-items:center;justify-content:space-between;padding:0 ${FRAME.right}px 0 ${FRAME.left}px;}
-  .cg-sponsor-mark{height:44px;max-width:50vw;}
-  .cg-bottom-legal{flex-direction:column;align-items:flex-end;gap:6px;font-size:11px;letter-spacing:0.14em;}
+.cg-topbar{position:fixed;top:0;left:0;right:0;height:${FRAME.top}px;z-index:120;display:flex;align-items:center;padding:0 16px 0 12px;border-bottom:1px solid ${HAIRLINE};}
+.cg-bottombar{position:fixed;bottom:0;left:0;right:0;height:${FRAME.bottom}px;z-index:120;display:flex;align-items:flex-end;padding:0 20px 0 0.1in;border-top:1px solid ${HAIRLINE};}
+.cg-sigil-link,.cg-bottombar-mark{display:inline-flex;align-items:center;flex:none;}
+.cg-sigil-link{justify-content:center;width:94px;height:94px;margin-left:-11px;border-radius:50%;background:radial-gradient(circle closest-side,rgba(255,255,255,0.55) 0%,rgba(255,255,255,0.5) 74%,rgba(229,229,229,0.32) 81%,${ACCENT}2E 90%,transparent 100%);}
+.cg-sigil{display:block;height:0.75in;width:0.75in;border-radius:50%;}
+.cg-bottombar-mark{line-height:0;padding-bottom:10px;}
+.cg-wordmark-img{display:block;width:auto;height:0.85in;object-fit:contain;object-position:left bottom;max-width:min(calc(100vw - 0.1in - 400px),1200px);}
+.cg-bottombar-row{display:flex;align-items:flex-end;gap:20px;width:100%;height:100%;}
+.cg-site-footer{align-self:stretch;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-end;gap:6px;min-width:0;margin-left:auto;padding:18px 0 10px;text-align:right;}
+.cg-site-footer-links{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 18px;}
+.cg-site-footer-links a{font-size:10px;font-weight:400;letter-spacing:0.14em;text-transform:uppercase;color:#FFFFFF;transition:color 200ms ease-in-out;}
+.cg-site-footer-links a:hover,.cg-site-footer-links a:focus-visible{color:${ACCENT};outline:none;}
+.cg-site-footer-ip{display:flex;flex-direction:column;font-size:10px;font-weight:300;letter-spacing:0.06em;color:#E5E5E5;line-height:1.4;}
+.cg-site-footer-ip span:first-child{color:${ACCENT};font-weight:400;letter-spacing:0.14em;}
+@media (max-width:${FRAME.desktopMin - 1}px){
+  .cg-bottombar{height:${FRAME.bottomMobile}px;padding:0 10px 0 0.1in;}
+  .cg-bottombar-row{gap:10px;}
+  .cg-bottombar-mark{padding-bottom:8px;}
+  .cg-sigil{height:56px;width:56px;}
+  .cg-sigil-link{width:74px;height:74px;margin-left:-9px;}
+  .cg-wordmark-img{height:32px;max-width:calc(100vw - 0.1in - 200px);}
+  .cg-site-footer{flex:none;gap:1px;padding:6px 0 4px;}
+  .cg-site-footer-links{flex-wrap:nowrap;gap:0 10px;}
+  .cg-site-footer-links a,.cg-site-footer-ip{font-size:7px;}
 }
 `

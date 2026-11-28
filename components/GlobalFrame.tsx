@@ -1,21 +1,24 @@
+"use client"
 import ChromeBars from './ChromeBars'
-import SubBar from './SubBar'
 import SovereignNav from './SovereignNav'
 import AccessRail from './AccessRail'
+import SubBar from './SubBar'
 import { FRAME } from '@/lib/frame'
+import { BASE } from '@/lib/brand'
 
 const CONTENT_TOP = FRAME.top + FRAME.subBar
 
+// CORPORATE WEBSITE FRAME (brand-center src/data/frames.ts), reference fynygryfgroup-core-website.
 export default function GlobalFrame({ children }: { children: React.ReactNode }) {
   return (
-    <div className="relative min-h-screen bg-void">
+    <div className="relative min-h-screen" style={{ background: BASE }}>
       <ChromeBars />
-      <SubBar />
       <SovereignNav />
       <AccessRail />
-      <main id="content" className="cg-frame-body" style={{ paddingTop: CONTENT_TOP }}>
+      <SubBar />
+      <div className="cg-frame-body min-h-screen" style={{ paddingTop: CONTENT_TOP }}>
         <div className="cg-content">{children}</div>
-      </main>
+      </div>
       <style dangerouslySetInnerHTML={{ __html: FRAME_CSS }} />
     </div>
   )
@@ -23,9 +26,8 @@ export default function GlobalFrame({ children }: { children: React.ReactNode })
 
 const FRAME_CSS = `
 .cg-frame-body{padding-bottom:${FRAME.bottomMobile}px;}
-html{scroll-padding-top:${CONTENT_TOP + 16}px;scroll-behavior:smooth;}
 @media (min-width:${FRAME.desktopMin}px){
-  .cg-frame-body{padding-bottom:${FRAME.bottom}px;}
   .cg-content{margin-left:${FRAME.left}px;margin-right:${FRAME.right}px;}
+  .cg-frame-body{padding-bottom:${FRAME.bottom}px;}
 }
 `

@@ -39,18 +39,16 @@ export default function InquiryForm() {
 
   if (status === 'sent') {
     return (
-      <div className="border border-bronze p-8" role="status">
-        <h3>Inquiry Received</h3>
-        <p className="cg-body-muted mt-3">Thank you. The executive office will reply to the address you provided.</p>
+      <div className="cg-card" role="status">
+        <h3 className="cg-grid-title">Inquiry Received</h3>
+        <p className="cg-body-sm mt-3">Thank you. The executive office will reply to the address you provided.</p>
       </div>
     )
   }
 
   return (
     <form onSubmit={onSubmit} className="space-y-8">
-      <div id="zero-payload" className="border border-bronze p-5">
-        <p className="cg-label text-bronze">Zero-Payload Policy: Do not submit raw PII, PHI, or confidential production data.</p>
-      </div>
+      <p id="zero-payload" className="cg-notice">Zero-Payload Policy: Do not submit raw PII, PHI, or confidential production data.</p>
 
       <div className="grid gap-6 md:grid-cols-2">
         <Field label="Organization" name="org_name" required />
@@ -62,30 +60,30 @@ export default function InquiryForm() {
       </div>
 
       <fieldset>
-        <legend className="cg-label mb-4 text-travertine">Regulatory Triggers</legend>
+        <legend className="cg-field-label mb-4">Regulatory Triggers</legend>
         <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
           {TRIGGERS.map((t) => (
-            <label key={t} className="flex cursor-pointer items-center gap-3 border border-hairline px-4 py-3 text-sm has-[:checked]:border-bronze">
-              <input type="checkbox" name="regulatory_triggers" value={t} className="accent-[#A5824A]" />
-              <span className="font-light">{t}</span>
+            <label key={t} className="cg-check">
+              <input type="checkbox" name="regulatory_triggers" value={t} />
+              <span>{t}</span>
             </label>
           ))}
         </div>
       </fieldset>
 
       <label className="block">
-        <span className="cg-label mb-2 block text-travertine">Notes</span>
+        <span className="cg-field-label">Notes</span>
         <textarea name="notes" rows={5} className="cg-input" placeholder="Context only. No personal, health or production data." />
       </label>
 
       {status === 'error' && (
-        <p className="border border-hairline p-4 text-marble-light" role="alert">
+        <p className="cg-card cg-body-sm" role="alert">
           The inquiry could not be sent. Please try again shortly.
         </p>
       )}
 
       <button type="submit" className="cg-btn" disabled={status === 'sending'}>
-        {status === 'sending' ? 'Sending…' : 'Submit Inquiry'} <span aria-hidden="true">→</span>
+        {status === 'sending' ? 'Sending…' : 'Submit Inquiry'}
       </button>
     </form>
   )
@@ -94,7 +92,7 @@ export default function InquiryForm() {
 function Field({ label, name, type = 'text', required }: { label: string; name: string; type?: string; required?: boolean }) {
   return (
     <label className="block">
-      <span className="cg-label mb-2 block text-travertine">{label}{required && ' *'}</span>
+      <span className="cg-field-label">{label}{required && ' *'}</span>
       <input name={name} type={type} required={required} className="cg-input" />
     </label>
   )
@@ -103,8 +101,8 @@ function Field({ label, name, type = 'text', required }: { label: string; name: 
 function Select({ label, name, options }: { label: string; name: string; options: string[] }) {
   return (
     <label className="block">
-      <span className="cg-label mb-2 block text-travertine">{label}</span>
-      <select name={name} required defaultValue="" className="cg-input bg-void">
+      <span className="cg-field-label">{label}</span>
+      <select name={name} required defaultValue="" className="cg-input">
         <option value="" disabled>Select</option>
         {options.map((o) => <option key={o} value={o}>{o}</option>)}
       </select>

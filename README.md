@@ -38,7 +38,7 @@ Pages project `civitas-group-website` lives on the CIVITAS GROUP LLC Cloudflare 
 
 ## Frame and brand
 
-- `lib/frame.ts` is copied verbatim from `rtfct-website` (96 / 36 / 54 / 120 / 64, 7 rail slots, 1024px desktop).
-- Palette from `brand-center` `CIVITAS_PALETTE` on Void Black `#090909`, Civic Bronze `#A5824A` accent.
+- CORPORATE WEBSITE FRAME (brand-center `src/data/frames.ts`), reference `fynygryfgroup-core-website`: sigil upper-left on a halo, MENU / LEGAL sub-bar, company wordmark lower-left, legal links and IP notice bottom-right. Geometry in `lib/frame.ts` (96 / 36 / 54 / 120 / 64, 1024px desktop).
+- Palette from `brand-center` `CIVITAS_PALETTE` (`lib/brand.ts`): base Ancient Stone `#2A211C`, accent Civic Bronze `#A5824A`, dividers Deep Stone `#4A413C`, secondary text Marble Light `#BBB5AD`.
 - Montserrat only, weights 100 / 200 / 300 / 400. Tailwind preflight is replaced by an own reset in `app/globals.css`.
-- Wordmarks in `public/brand/` come from the Brand Center R2 bucket.
+- Sigil (`02-IDN/Sigils-new-11-27-2026/civitas-llc-sigil-sm.png`) and wordmark in `public/brand/` come from the Brand Center R2 bucket.
