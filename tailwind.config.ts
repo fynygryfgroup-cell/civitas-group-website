@@ -12,7 +12,7 @@ const config: Config = {
     fontWeight: { thin: '100', extralight: '200', light: '300', normal: '400' },
     extend: {
       colors: {
-        void: CIVITAS.void,
+        base: CIVITAS.ancientStone,
         terracotta: CIVITAS.romanTerracottaGrey,
         travertine: CIVITAS.travertine,
         bronze: CIVITAS.civicBronze,

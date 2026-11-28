@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
-import { Card, PageHero, Section, SectionHeader, StatusBadge, type BadgeTone } from '@/components/ui'
+import PageLayout from '@/components/PageLayout'
+import { Block, StatusBadge, type BadgeTone } from '@/components/ui'
 
 export const metadata: Metadata = { title: 'Portfolio' }
 
@@ -82,36 +83,29 @@ const BANDS: { id: string; band: string; title: string; products: Product[] }[] 
 
 export default function PortfolioPage() {
   return (
-    <>
-      <PageHero
-        eyebrow="Portfolio"
-        title="Three Bands. One Architecture."
-        subhead="From enterprise AI enforcement to the boundaries of a single device and the records of a single life."
-      />
+    <PageLayout
+      eyebrow="Portfolio"
+      title="Three Bands. One Architecture."
+      subhead="From enterprise AI enforcement to the boundaries of a single device and the records of a single life."
+    >
       {BANDS.map((band) => (
-        <Section key={band.id} id={band.id}>
-          <SectionHeader eyebrow={band.band} title={band.title} />
-          <div className="grid gap-6 lg:grid-cols-3">
+        <Block key={band.id} id={band.id} eyebrow={band.band} title={band.title}>
+          <ul className="cg-grid" data-cols={band.products.length >= 3 ? 3 : 2}>
             {band.products.map((p) => (
-              <Card key={p.name} className="flex flex-col">
+              <li key={p.name} className="cg-grid-item">
                 <StatusBadge label={p.badge} tone={p.tone} />
-                <h3 className="mt-6">{p.name}</h3>
-                <p className="cg-body-muted mt-3">{p.body}</p>
+                <h3 className="cg-grid-title">{p.name}</h3>
+                <p className="cg-body-sm">{p.body}</p>
                 {p.points.length > 0 && (
-                  <ul className="mt-6 space-y-3 border-t border-hairline pt-6">
-                    {p.points.map((pt) => (
-                      <li key={pt} className="cg-body-muted flex gap-3">
-                        <span className="mt-[0.7em] h-px w-3 shrink-0 bg-bronze" aria-hidden="true" />
-                        <span>{pt}</span>
-                      </li>
-                    ))}
+                  <ul className="cg-points">
+                    {p.points.map((pt) => <li key={pt}>{pt}</li>)}
                   </ul>
                 )}
-              </Card>
+              </li>
             ))}
-          </div>
-        </Section>
+          </ul>
+        </Block>
       ))}
-    </>
+    </PageLayout>
   )
 }
