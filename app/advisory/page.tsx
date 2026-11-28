@@ -5,12 +5,53 @@ import { Block, StatusBadge } from '@/components/ui'
 
 export const metadata: Metadata = { title: 'Advisory' }
 
-const ENGAGEMENTS = [
-  { code: 'C-1', fees: ['$15,000', '$35,000'], terms: 'Fixed fee, two scope levels.' },
-  { code: 'C-2', fees: ['$25,000 – $75,000', '+ $3,500/mo retainer'], terms: 'Fixed fee by scope, with an ongoing retainer.' },
-  { code: 'C-3', fees: ['$20,000', '$45,000'], terms: 'Fixed fee, two scope levels.' },
-  { code: 'C-4', fees: ['$7,500', '$15,000'], terms: 'Fixed fee, two scope levels.' },
-  { code: 'C-5', fees: ['$2,500', '$10,000', '$25,000'], terms: 'Fixed fee, three scope levels.', badge: 'Q1 2027' },
+interface Schedule {
+  code: string
+  service: string
+  price: string
+  duration: string
+  guardrails: string
+  badge?: string
+}
+
+// SOW schedule, as supplied by Anthony (2026-11-28).
+const SCHEDULES: Schedule[] = [
+  {
+    code: 'C-1',
+    service: 'AI Regulatory Surface & Exposure Audit (Standard / Enterprise)',
+    price: '$15,000 (Standard) / $35,000 (Enterprise)',
+    duration: '2 Weeks / 4 Weeks (Fixed Fee)',
+    guardrails: 'Zero-Payload Storage boundary; no raw PII/PHI ingestion; output-only statutory exposure matrix & runtime vulnerability map.',
+  },
+  {
+    code: 'C-2',
+    service: 'Custom Policy Pack Engineering & BYOP Architecture',
+    price: '$25,000 – $75,000 + Monthly Maintenance Retainer',
+    duration: '3–6 Weeks (Fixed Scope)',
+    guardrails: 'Client retains ownership of internal policy inputs; CIVITAS retains all MRA/rule-engine schemas as trade secrets (MSA §9.9).',
+  },
+  {
+    code: 'C-3',
+    service: 'Autonomous Agent Runtime Gating (TRIBUNAL Onboarding Sprint)',
+    price: '$20,000 – $45,000 (or bundled at Enterprise/Sovereign)',
+    duration: '2–4 Weeks (Fixed Fee)',
+    guardrails: 'Managed deployment boundary (MSA §9.19); custodial-liability separation; no reverse-engineering of runtime hooks.',
+  },
+  {
+    code: 'C-4',
+    service: 'Executive AI Governance & Public-Sector Readiness Briefing',
+    price: '$7,500 (Half-Day) / $15,000 (Full-Day Intensive)',
+    duration: '1–2 Weeks Prep + Delivery',
+    guardrails: 'Includes Governance Tabletop Exercise & starter NIST AI RMF / ISO 42001 charter template; non-decomposable fixed fee.',
+  },
+  {
+    code: 'C-5',
+    service: 'SANA Organizational Boundary & Burnout-Prevention Curriculum',
+    price: '$2,500 – $25,000+ per cohort / facility (aligned to Addendum II Lane 2)',
+    duration: 'Cohort-Based (Q1 2027 Launch)',
+    guardrails: 'Explicitly scoped as non-technical, non-clinical human boundary education; no software or medical advice warranties.',
+    badge: 'Q1 2027',
+  },
 ]
 
 export default function AdvisoryPage() {
@@ -18,69 +59,63 @@ export default function AdvisoryPage() {
     <PageLayout
       eyebrow="Advisory"
       title="Fixed-Fee Engagements"
-      subhead="Five engagements, each priced before it begins. No hourly billing."
+      subhead="Five scheduled engagements, each scoped and priced before work begins."
       ctas={[{ label: 'Request an Engagement', href: '/contact' }]}
     >
-      <Block id="engagements" eyebrow="Executive Service Table" title="Engagements">
+      <Block id="engagements" eyebrow="SOW Schedule" title="Executive Service Table">
         <ul className="cg-kv md:hidden">
-          {ENGAGEMENTS.map((e) => (
-            <li key={e.code}>
-              <div className="flex flex-col items-center gap-3">
-                <span className="cg-entity-code">{e.code}</span>
-                <StatusBadge label={e.badge ?? 'Available'} tone={e.badge ? 'planned' : 'launch'} />
-              </div>
-              <p>{e.fees.join(' / ')}</p>
-              <p className="cg-body-sm">{e.terms}</p>
+          {SCHEDULES.map((s) => (
+            <li key={s.code}>
+              <span className="cg-entity-code">Schedule {s.code}</span>
+              {s.badge && <StatusBadge label={s.badge} tone="planned" />}
+              <p className="text-white">{s.service}</p>
+              <p className="cg-body-sm">{s.price}</p>
+              <p className="cg-body-sm">{s.duration}</p>
             </li>
           ))}
         </ul>
         <table className="cg-table hidden md:table">
           <thead>
             <tr>
-              <th>Engagement</th>
-              <th>Fixed Fee</th>
-              <th>Structure</th>
-              <th>Availability</th>
+              <th>Schedule</th>
+              <th>Service Line</th>
+              <th>Price Point</th>
+              <th>Duration / Cadence</th>
             </tr>
           </thead>
           <tbody>
-            {ENGAGEMENTS.map((e) => (
-              <tr key={e.code}>
-                <td>{e.code}</td>
-                <td>{e.fees.join(' / ')}</td>
-                <td>{e.terms}</td>
-                <td><StatusBadge label={e.badge ?? 'Available'} tone={e.badge ? 'planned' : 'launch'} /></td>
+            {SCHEDULES.map((s) => (
+              <tr key={s.code}>
+                <td>{s.code}</td>
+                <td>{s.service}</td>
+                <td>{s.price}</td>
+                <td>{s.duration}</td>
               </tr>
             ))}
           </tbody>
         </table>
       </Block>
 
-      <Block id="scope" eyebrow="Scope" title="Engagement Scope" lead="Open an engagement to see its fee structure.">
+      <Block
+        id="scope"
+        eyebrow="Scope"
+        title="Key Contractual Guardrails"
+        lead="Open a schedule to see the guardrails written into its statement of work."
+      >
         <div className="cg-details">
-          {ENGAGEMENTS.map((e) => (
-            <details key={e.code} className="group">
+          {SCHEDULES.map((s) => (
+            <details key={s.code} className="group">
               <summary>
-                <span className="flex flex-col items-center gap-2">
-                  <span className="cg-entity-code">{e.code}</span>
-                  <h4 className="text-white">{e.fees.join(' / ')}</h4>
-                </span>
+                <span className="cg-entity-code">Schedule {s.code}</span>
+                <h4 className="text-white">{s.service}</h4>
                 <span className="cg-details-toggle" aria-hidden="true">
                   <span className="group-open:hidden">Expand +</span>
                   <span className="hidden group-open:inline">Close −</span>
                 </span>
               </summary>
               <div className="cg-details-body">
-                <ul className="cg-grid" data-cols={e.fees.length >= 3 ? 3 : 2}>
-                  {e.fees.map((f, i) => (
-                    <li key={f} className="cg-grid-item">
-                      <span className="cg-field-label">{f.startsWith('+') ? 'Retainer' : `Level ${i + 1}`}</span>
-                      <span className="text-white">{f.replace(/^\+ /, '')}</span>
-                    </li>
-                  ))}
-                </ul>
-                <p className="cg-body-sm mt-6">{e.terms} Deliverables and timeline are fixed in the engagement letter before work starts.</p>
-                <Link href="/contact" className="cg-btn mt-6">Request {e.code}</Link>
+                <p className="cg-body-md">{s.guardrails}</p>
+                <Link href="/contact" className="cg-btn">Request {s.code}</Link>
               </div>
             </details>
           ))}
