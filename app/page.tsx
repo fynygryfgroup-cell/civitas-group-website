@@ -67,14 +67,14 @@ export default function HomePage() {
             </div>
           ))}
         </dl>
-        <div className="mt-10">
+        <div className="mt-14">
           <Link href="/portfolio" className="cg-btn">View the Portfolio</Link>
         </div>
       </Block>
 
       <Block id="governance" eyebrow="Institutional Governance" title="Governed Like an Institution">
         <Grid items={GOVERNANCE} />
-        <div className="mt-10">
+        <div className="mt-14">
           <Link href="/governance" className="cg-btn">Read the Governance Model</Link>
         </div>
       </Block>
