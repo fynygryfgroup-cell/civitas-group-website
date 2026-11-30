@@ -135,6 +135,8 @@ input, textarea { font-weight: 300; }
 /* Product cards (portfolio). */
 .cg-products { display: flex; flex-direction: column; gap: 2rem; }
 .cg-product { background: var(--cg-field-bright); border: 1px solid var(--cg-divider); padding: 2.75rem 2rem; text-align: center; }
+.cg-product { border-top: 4px solid var(--cg-chip, var(--cg-divider)); }
+.cg-chip { background: var(--cg-chip); display: block; height: 10px; margin: 0 auto 1.5rem; width: 48px; }
 .cg-product-name { color: var(--cg-text); font-size: 1.25rem; letter-spacing: 0.08em; margin-bottom: 1rem; }
 .cg-failure { border-bottom: 1px solid var(--cg-divider); border-top: 1px solid var(--cg-divider); color: var(--cg-horizon-light); font-size: 0.9375rem; line-height: 1.6; margin: 1.5rem auto; max-width: 600px; padding: 1rem 0; }
 .cg-failure .cg-key { color: var(--cg-horizon-light); display: block; margin-bottom: 0.35rem; }

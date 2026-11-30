@@ -93,3 +93,16 @@ export const LEGAL_CONTACT = {
   phone: '(954) 685-2960',
   tel: '+19546852960',
 } as const
+
+// Product identity chips, from each brand's locked core (deck Section A, 2026-11-29).
+export const PRODUCT_CHIPS = {
+  rtfct: { name: 'RTFCT Gold', hex: '#C9A227' },
+  registry: { name: 'Statute Slate', hex: '#3E4E5A' },
+  heart: { name: 'Heart Merlot', hex: '#5A2432' },
+  compass: { name: 'Muted Compass Blue', hex: '#52697A' },
+  sana: { name: 'Quiet Sage', hex: '#7C8F7C' },
+  'health-sovereign': { name: 'Sovereign Violet', hex: '#3B2A56' },
+  lifebook: { name: 'Storyline Bronze', hex: '#B08457' },
+} as const
+
+export type ChipId = keyof typeof PRODUCT_CHIPS
