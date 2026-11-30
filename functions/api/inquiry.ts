@@ -31,7 +31,7 @@ export const onRequest: PagesFunction<RelayEnv> = async ({ request, env }) => {
   const relay = await forwardToN8n(env, path, {
     timestamp: new Date().toISOString(),
     ...payload,
-    source: 'civitasgroup.com',
+    source: 'civitasllc.com',
   })
 
   return Response.json({ ok: relay.ok, status: relay.status }, { status: relay.ok ? 200 : 502 })

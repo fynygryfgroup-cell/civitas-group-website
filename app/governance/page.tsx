@@ -1,58 +1,38 @@
 import type { Metadata } from 'next'
 import PageLayout from '@/components/PageLayout'
-import { Block, Grid } from '@/components/ui'
+import { Block, Bullets, CtaRow, Paras } from '@/components/ui'
 
-export const metadata: Metadata = { title: 'Governance' }
-
-const STRUCTURE = [
-  { title: 'CIVITAS GROUP LLC', body: 'The operating company. It builds and sells the portfolio and funds Civitas Heart.' },
-  { title: 'Civitas Heart', body: 'The sister entity. It is funded by CIVITAS GROUP and held separately from it.' },
-]
-
-const OVERSIGHT = [
-  { title: 'CATALYST', body: 'The CATALYST Council ratifies changes to the governing framework.' },
-  { title: 'LP Oversight & Veto', body: 'Limited partners oversee the company and hold a special ethical veto over decisions that breach the covenants.' },
-  { title: 'Custodial-Liability Separation', body: 'Custody of customer evidence is kept apart from the operating company, so custodial liability does not pass between entities.' },
-]
-
-const RECORDS = [
-  { title: 'SHA-Signed, 1,095-Day Records', body: 'Every record is SHA-signed and retained for 1,095 days.' },
-  { title: 'Fail-Closed Posture', body: 'If enforcement cannot reach a decision, the action does not run. Silence is never treated as approval.' },
-]
-
-const ALIGNMENT = ['NIST AI RMF', 'ISO/IEC 42001', 'HIPAA']
-
-const COVENANTS = [
-  { title: 'Cooperative Covenants', body: 'The entities operate under shared covenants that bind each of them to the commitments on this site.' },
-  { title: 'Succession Rule', body: 'A written succession rule decides who holds authority if an executive position falls vacant, so accountability never lapses.' },
-]
+export const metadata: Metadata = { title: 'Governance & Trust' }
 
 export default function GovernancePage() {
   return (
     <PageLayout
-      eyebrow="Governance"
-      title="Structure Before Scale."
-      subhead="Two sister entities, independent oversight and records that can be proven."
+      eyebrow="Governance & Trust"
+      title="GOVERNANCE, SECURITY & SAFEGUARDS."
+      subhead="Structural accountability engineered into code and corporate charter."
     >
-      <Block id="structure" eyebrow="Two-Entity Structure" title="Sister Entities">
-        <Grid items={STRUCTURE} />
-        <div className="mt-px">
-          <Grid items={OVERSIGHT} cols={3} />
-        </div>
+      <Block id="structure" title="The Two-Entity Sister Structure">
+        <Paras items={['CIVITAS GROUP LLC operates as the commercial engine whose advisory and licensing revenues fund Civitas Heart, our sister mission entity dedicated to open-source ethical AI research, public standards publication, and community education. By publishing the CIVITAS HEART standard openly while commercializing enterprise implementation and runtime tooling, our ethical benchmark remains freely inspectable by regulators, researchers, and the public. We ask you to hold us to a standard we cannot edit.']} />
       </Block>
-      <Block id="records" eyebrow="Evidence" title="Records & Posture">
-        <Grid items={RECORDS} />
+      <Block id="oversight" title="Independent Ethical Oversight & Anti-Capture Locks">
+        <Paras items={['Commercial pressure cannot quietly dilute our standards. CATALYST LP, an independent ethical oversight entity, holds permanent voting representation on our advisory board and wields a binding Special Ethical Veto Power across the entire FYNYGRYF ecosystem. Modifications to core ethical standards are protected by multi-signature controls and super-majority anti-capture locks. The governance we sell you is enforced on us first.']} />
       </Block>
-      <Block
-        id="alignment"
-        eyebrow="Framework Alignment"
-        title="Aligned With"
-        lead="The architecture is designed to align with these frameworks. Alignment is not a certification."
-      >
-        <Grid items={ALIGNMENT.map((a) => ({ title: a }))} cols={3} />
+      <Block id="security" title="Security & Custodial-Liability Separation">
+        <Bullets
+          items={[
+            'CUSTODIAL-LIABILITY SEPARATION: Institutional workflows and sovereign personal records are architecturally separated; exchanges are mediated through verified compliance and ethical checks. Enterprise and public-sector clients achieve full operational utility without assuming custodial liability for centralized stores of sensitive personal data.',
+            'CRYPTOGRAPHIC INTEGRITY: Evidentiary records are SHA-signed, tamper-resistant, and maintained across a 1,095-day retention window.',
+            'FAIL-CLOSED POSTURE: If an ethical or policy evaluation service becomes unreachable, connected systems degrade safely to a caution state rather than issuing false clearances.',
+            'STANDARDS ALIGNMENT: Designed to align with the NIST AI Risk Management Framework (Govern, Map, Measure, Manage), ISO/IEC 42001 AI management-system practices, and HIPAA-aligned architectural controls for health workflows.',
+          ]}
+        />
       </Block>
-      <Block id="covenants" eyebrow="Continuity" title="Covenants & Succession">
-        <Grid items={COVENANTS} />
+      <Block id="limits" title="Evidentiary Posture & Limits">
+        <Paras items={['RTFCT evidence is engineered to support self-authenticating production of regularly conducted activity records. RTFCT provides the authentication foundation; it does not guarantee admissibility. Legal arguments, including hearsay analysis, remain with the customer’s counsel and are case-specific. We state this plainly because our buyers are lawyers, and lawyers trust vendors who know where their guarantees end.']} />
+      </Block>
+      <Block id="continuity" title="Cooperative Governance & Continuity">
+        <Paras items={['Operating under binding cooperative covenants within a Delaware LLC structure, CIVITAS GROUP enforces non-discretionary profit waterfalls supporting community development and ecosystem reserves, pre-funded compensation reserves for talent stability, and a mandatory leadership succession rule across every senior role. An advisory firm that governs itself for continuity is structurally credible when it advises you on yours.']} />
+        <CtaRow ctas={[{ label: 'Security & Governance Posture', href: '/security' }, { label: 'Request Technical Security Documentation', href: '/contact?route=public-sector' }]} />
       </Block>
     </PageLayout>
   )
