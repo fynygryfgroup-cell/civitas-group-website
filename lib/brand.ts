@@ -1,5 +1,5 @@
 // BUILT HORIZON umbrella palette (locked 2026-11-29, civitas-umbrella-palette-final).
-// Chrome is Bedrock; the reading field is Concourse; Grid Copper is the accent.
+// One tone: Bedrock chrome and page, Concourse text, Grid Copper accent.
 export const CIVITAS = {
   bedrock: '#2A241D',
   concourse: '#F2EFE6',
@@ -17,7 +17,8 @@ export const CIVITAS = {
 } as const
 
 export const BASE = CIVITAS.bedrock
-export const FIELD = CIVITAS.concourse
+export const FIELD = CIVITAS.bedrock
+export const TEXT = CIVITAS.concourse
 export const ACCENT = CIVITAS.gridCopper
 
 export const SITE = {
