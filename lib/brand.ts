@@ -86,3 +86,10 @@ export const LEGAL_LINKS = [
   { label: 'Terms', href: '/terms' },
   { label: 'Security', href: '/security' },
 ] as const
+
+// Direct contact is published on the legal pages only (deck decision 2026-11-29).
+export const LEGAL_CONTACT = {
+  email: 'legal@civitasllc.com',
+  phone: '(954) 685-2960',
+  tel: '+19546852960',
+} as const

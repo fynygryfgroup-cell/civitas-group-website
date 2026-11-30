@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import LegalContact from '@/components/LegalContact'
 import PageLayout from '@/components/PageLayout'
 import { Block, Bullets, Paras } from '@/components/ui'
 
@@ -19,6 +20,7 @@ export default function Page() {
       <Block id="full-terms" title="Full Terms">
         <Paras items={['The complete CIVITAS GROUP LLC Terms of Service are being finalized for publication on this page.']} />
       </Block>
+      <LegalContact />
     </PageLayout>
   )
 }

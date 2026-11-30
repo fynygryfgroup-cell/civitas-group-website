@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import LegalContact from '@/components/LegalContact'
 import PageLayout from '@/components/PageLayout'
 import { Block, Bullets, CtaRow, Paras } from '@/components/ui'
 
@@ -26,6 +27,7 @@ export default function SecurityPage() {
         <Paras items={['Technical security documentation is available for agency and enterprise review under confidentiality terms.']} />
         <CtaRow ctas={[{ label: 'Request Technical Security Documentation', href: '/contact?route=public-sector' }]} />
       </Block>
+      <LegalContact />
     </PageLayout>
   )
 }

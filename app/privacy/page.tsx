@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import LegalContact from '@/components/LegalContact'
 import PageLayout from '@/components/PageLayout'
 import { Block, Paras } from '@/components/ui'
 
@@ -19,6 +20,7 @@ export default function Page() {
       <Block id="full-policy" title="Full Policy">
         <Paras items={['The complete CIVITAS GROUP LLC Privacy Policy is being finalized for publication on this page.']} />
       </Block>
+      <LegalContact />
     </PageLayout>
   )
 }
