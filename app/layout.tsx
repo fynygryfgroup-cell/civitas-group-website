@@ -13,7 +13,7 @@ const montserrat = Montserrat({
 })
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://civitasgroup.com'),
+  metadataBase: new URL('https://civitasllc.com'),
   title: { default: 'CIVITAS GROUP', template: '%s · CIVITAS GROUP' },
   description: 'Enforcement over observability. Governance infrastructure for AI, devices and people.',
   icons: { icon: '/brand/civitas-integrated-icon.png' },

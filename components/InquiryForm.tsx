@@ -8,7 +8,15 @@ const TIMELINES = ['Within 30 days', '1–3 months', '3–6 months', 'Explorator
 
 type Status = 'idle' | 'sending' | 'sent' | 'error'
 
-export default function InquiryForm() {
+export const ROUTES = [
+  { id: 'enterprise', label: 'Enterprise & RTFCT Licensing' },
+  { id: 'public-sector', label: 'Public-Sector & Regulatory Reviews' },
+  { id: 'advisory', label: 'Advisory, Training & Partnerships' },
+] as const
+
+export type RouteId = (typeof ROUTES)[number]['id']
+
+export default function InquiryForm({ route, onRouteChange }: { route?: RouteId; onRouteChange?: (r: RouteId) => void }) {
   const [status, setStatus] = useState<Status>('idle')
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
@@ -21,6 +29,7 @@ export default function InquiryForm() {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           path: 'civitas-inquiry',
+          inquiry_route: data.get('inquiry_route'),
           org_name: data.get('org_name'),
           contact_name: data.get('contact_name'),
           contact_email: data.get('contact_email'),
@@ -49,6 +58,18 @@ export default function InquiryForm() {
   return (
     <form onSubmit={onSubmit} className="cg-form space-y-8">
       <p id="zero-payload" className="cg-notice">Zero-Payload Policy: Do not submit raw PII, PHI, or confidential production data.</p>
+
+      <label className="block">
+        <span className="cg-field-label">Inquiry Route</span>
+        <select
+          name="inquiry_route"
+          className="cg-input"
+          value={route ?? 'advisory'}
+          onChange={(e) => onRouteChange?.(e.target.value as RouteId)}
+        >
+          {ROUTES.map((r) => <option key={r.id} value={r.id}>{r.label}</option>)}
+        </select>
+      </label>
 
       <div className="grid gap-6 md:grid-cols-2">
         <Field label="Organization" name="org_name" required />
