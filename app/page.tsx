@@ -1,6 +1,6 @@
 import PageLayout from '@/components/PageLayout'
 import { Block, Bullets, CtaRow, Grid, Paras } from '@/components/ui'
-import { RTFCT_URL } from '@/lib/brand'
+import { EXFCT_URL } from '@/lib/brand'
 
 const COMMITMENTS = [
   {
@@ -31,7 +31,7 @@ export default function HomePage() {
         'CIVITAS GROUP LLC is an AI strategic advisory and governance technology company. We build deterministic enforcement infrastructure and advise organizations on how to verify AI actions against shifting law and human-rights standards before execution, sealing tamper-resistant, court-ready proof without hoarding sensitive personal data.',
       ]}
       ctas={[{ label: 'Request an Executive Briefing', href: '/contact?route=advisory' }]}
-      secondaryCta={{ label: 'Explore the RTFCT Platform', href: RTFCT_URL }}
+      secondaryCta={{ label: 'Explore the EXFCT Platform', href: EXFCT_URL }}
     >
       <Block id="wound" title="If Your AI Makes a Mistake at 2 A.M., Who Stopped It?">
         <Paras items={['The uncomfortable answer for most organizations is: the log file. A monitoring dashboard tells your General Counsel what the agent did, including the transaction it should never have executed, the record it should never have read, the disclosure it should never have made. Evidence of failure is not prevention of failure.']} />
@@ -53,7 +53,7 @@ export default function HomePage() {
         <Bullets
           items={[
             'THE LEGAL FLOOR — REGULATION REGISTRY: Primary-source statutes decomposed into versioned, executable policy packs with live legislative drift tracking.',
-            'REAL-TIME ENFORCEMENT & PROOF — RTFCT: Screens AI activity in-path (CLEARANCE), gates autonomous agent runtime actions before execution (TRIBUNAL), and seals court-ready audit dossiers (RECORD).',
+            'REAL-TIME ENFORCEMENT & PROOF — EXFCT: Screens AI activity in-path (CLEARANCE), gates autonomous agent runtime actions before execution (TRIBUNAL), and seals court-ready audit dossiers (RECORD).',
             'THE ETHICAL CEILING — CIVITAS HEART: Evaluates AI-to-human interactions across seven human-rights dimensions (allow, alert, hold, block) above bare-minimum compliance.',
             'HUMAN & DEVICE BOUNDARIES — COMPASS & SANA: Native device-level boundaries without third-party tracking clouds, and trauma-informed boundary curricula for care and education teams.',
             'PERSONAL SOVEREIGNTY & CONTINUITY — HEALTH SOVEREIGN & LIFEBOOK IN ACTION: Patient-owned encrypted medical records and practical emergency continuity guides.',

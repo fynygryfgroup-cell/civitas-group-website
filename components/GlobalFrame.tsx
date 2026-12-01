@@ -3,6 +3,7 @@ import ChromeBars from './ChromeBars'
 import SovereignNav from './SovereignNav'
 import AccessRail from './AccessRail'
 import SubBar from './SubBar'
+import ProductBand from './ProductBand'
 import { FRAME } from '@/lib/frame'
 import { BASE } from '@/lib/brand'
 
@@ -17,7 +18,7 @@ export default function GlobalFrame({ children }: { children: React.ReactNode })
       <AccessRail />
       <SubBar />
       <div className="cg-frame-body min-h-screen" style={{ paddingTop: CONTENT_TOP }}>
-        <div className="cg-content">{children}</div>
+        <div className="cg-content">{children}<ProductBand /></div>
       </div>
       <style dangerouslySetInnerHTML={{ __html: FRAME_CSS }} />
     </div>

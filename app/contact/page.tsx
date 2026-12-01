@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import ContactRouter from '@/components/ContactRouter'
 import PageLayout from '@/components/PageLayout'
 import { Block, Paras } from '@/components/ui'
-import { LEGAL, RTFCT_URL, SITE } from '@/lib/brand'
+import { LEGAL, EXFCT_URL, SITE } from '@/lib/brand'
 
 export const metadata: Metadata = { title: 'Contact & Briefings' }
 
@@ -30,7 +30,7 @@ export default function ContactPage() {
           <p className="cg-body-sm">Houston, Texas</p>
           <p className="cg-body-sm mt-6">
             Website: <a href={SITE.url} className="cg-link">civitasllc.com</a> | Flagship Platform:{' '}
-            <a href={RTFCT_URL} className="cg-link" target="_blank" rel="noopener">rtfct.net</a>
+            <a href={EXFCT_URL} className="cg-link" target="_blank" rel="noopener">exfct.com</a>
           </p>
         </div>
       </Block>

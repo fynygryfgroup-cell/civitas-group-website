@@ -21,7 +21,7 @@ export default function SecurityPage() {
         />
       </Block>
       <Block id="limits" title="Evidentiary Posture & Limits">
-        <Paras items={['RTFCT evidence is engineered to support self-authenticating production of regularly conducted activity records. RTFCT provides the authentication foundation; it does not guarantee admissibility. Legal arguments, including hearsay analysis, remain with the customer’s counsel and are case-specific.']} />
+        <Paras items={['EXFCT evidence is engineered to support self-authenticating production of regularly conducted activity records. EXFCT provides the authentication foundation; it does not guarantee admissibility. Legal arguments, including hearsay analysis, remain with the customer’s counsel and are case-specific.']} />
       </Block>
       <Block id="documentation" title="Agency Review">
         <Paras items={['Technical security documentation is available for agency and enterprise review under confidentiality terms.']} />

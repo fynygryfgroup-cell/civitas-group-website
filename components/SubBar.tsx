@@ -7,9 +7,9 @@ import NavDropdown from './NavDropdown'
 export default function SubBar() {
   return (
     <div className="cg-subbar-wrap">
-      <nav className="cg-subbar" aria-label="Primary">
+      <nav className="cg-subbar" aria-label="Site">
         <div className="cg-subbar-left">
-          <NavDropdown label="Menu" sections={MENU_SECTIONS} align="left" />
+          <NavDropdown label="Menu" sections={MENU_SECTIONS} align="left" accordion />
         </div>
         <div className="cg-subbar-right">
           <NavDropdown label="Legal" sections={LEGAL_SECTIONS} align="right" />

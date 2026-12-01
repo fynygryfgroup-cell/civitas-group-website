@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import PageLayout from '@/components/PageLayout'
 import ProductCard, { type Product } from '@/components/ProductCard'
 import { Block, CtaRow } from '@/components/ui'
-import { RTFCT_URL } from '@/lib/brand'
+import { EXFCT_URL } from '@/lib/brand'
 
 export const metadata: Metadata = { title: 'Portfolio' }
 
@@ -13,19 +13,19 @@ const BANDS: { id: string; title: string; products: Product[] }[] = [
     title: 'Enterprise AI Governance & Compliance',
     products: [
       {
-        name: 'RTFCT — Governance-as-a-Service (RTFCT.NET)',
-        chip: 'rtfct',
+        name: 'EXFCT — Governance-as-a-Service (EXFCT.COM)',
+        chip: 'exfct',
         status: [
           { label: 'Live: RECORD, CLEARANCE, TRIBUNAL Phase 1', tone: 'live' },
           { label: 'TRIBUNAL Phases 2–3 In Development', tone: 'development' },
         ],
         failure: 'You cannot prove what your AI was checked against before it acted, and you cannot stop the action it should not take.',
-        body: ['RTFCT is our flagship compliance and evidentiary platform, structured across three progressive tiers of oversight:'],
+        body: ['EXFCT is our flagship compliance and evidentiary platform, structured across three progressive tiers of oversight:'],
         bullets: [
           'RECORD (EVIDENTIARY FLOOR): Preserves SHA-signed, tamper-evident audit trails and compiles court-ready evidentiary dossiers across a 1,095-day retention window. Buyer: General Counsel, Chief Compliance Officer, outside counsel, audit committees.',
           'CLEARANCE (IN-PATH SCREENING): Evaluates AI inputs and outputs in real time against Regulation Registry policy packs, halting non-compliant transmissions, such as unauthorized protected health data exposure, before they leave your environment. Buyer: Chief Compliance Officer, CISO.',
           'TRIBUNAL (RUNTIME AGENT GATING): An SDK and runtime guard embedded directly inside autonomous agent execution environments. Operating outside the model’s context window, TRIBUNAL inspects and gates tool calls, database mutations, API requests, and memory modifications prior to execution, with configurable pre-execution human-approval gates. Buyer: CTO, Head of AI Engineering, platform security.',
-          'COMMERCIAL PACKAGING: Available across subscription tiers with enterprise and white-label partner arrangements. Current tiers, configurations, and pricing are published at rtfct.net.',
+          'COMMERCIAL PACKAGING: Available across subscription tiers with enterprise and white-label partner arrangements. Current tiers, configurations, and pricing are published at exfct.com.',
         ],
       },
       {
@@ -95,7 +95,7 @@ export default function PortfolioPage() {
       eyebrow="Portfolio"
       title="PRODUCTS & INITIATIVES."
       subhead="Each product is the answer to a specific failure mode."
-      ctas={[{ label: 'Visit RTFCT.NET', href: RTFCT_URL }]}
+      ctas={[{ label: 'Visit EXFCT.COM', href: EXFCT_URL }]}
     >
       {BANDS.map((b) => (
         <Block key={b.id} id={b.id} title={b.title}>
@@ -103,7 +103,7 @@ export default function PortfolioPage() {
         </Block>
       ))}
       <section>
-        <CtaRow ctas={[{ label: 'Request an Executive Briefing', href: '/contact?route=advisory' }, { label: 'Enterprise & RTFCT Licensing', href: '/contact?route=enterprise' }]} />
+        <CtaRow ctas={[{ label: 'Request an Executive Briefing', href: '/contact?route=advisory' }, { label: 'Enterprise & EXFCT Licensing', href: '/contact?route=enterprise' }]} />
       </section>
     </PageLayout>
   )

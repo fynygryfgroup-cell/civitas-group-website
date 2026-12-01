@@ -13,7 +13,7 @@ export default function Page() {
         <Bullets
           items={[
             'ADVISORY ENGAGEMENTS: Exposure Audits, Policy Pack Engineering, Runtime Gating workshops, Executive Briefings, and SANA programs are governed by the Statement of Work (SOW) for each engagement.',
-            'PLATFORM SUBSCRIPTIONS: RTFCT RECORD, CLEARANCE, and TRIBUNAL subscriptions are governed by the Master Subscription Agreement published at rtfct.net.',
+            'PLATFORM SUBSCRIPTIONS: EXFCT RECORD, CLEARANCE, and TRIBUNAL subscriptions are governed by the Master Subscription Agreement published at exfct.com.',
           ]}
         />
       </Block>
