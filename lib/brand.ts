@@ -1,5 +1,5 @@
 // BUILT HORIZON umbrella palette (locked 2026-11-29, civitas-umbrella-palette-final).
-// One tone: Bedrock chrome and page, Concourse text, Grid Copper accent.
+// One tone: Horizon Blue chrome and page, Concourse text, Grid Copper and Copper Bright accents.
 export const CIVITAS = {
   bedrock: '#2A241D',
   concourse: '#F2EFE6',
@@ -33,7 +33,7 @@ export const ASSETS = {
 } as const
 
 export const EXFCT_URL = 'https://exfct.com'
-export const REGISTRY_URL = 'https://regulation-registry.com'
+export const REGISTRY_URL = 'https://regregistry.com'
 
 export const LEGAL = {
   company: 'CIVITAS GROUP LLC',
@@ -59,10 +59,10 @@ export const NAV = [
 
 export interface MenuSection {
   heading: string
-  links: { label: string; href: string; group?: boolean }[]
+  /** A link without href is a group label. */
+  links: { label: string; href?: string; group?: boolean }[]
 }
 
-/** Global mega-menu under MENU: one column per section, at most 5 links each. */
 /** V2 primary navigation (deck E-1): five slots; a slot with one link has no dropdown. */
 export const PRIMARY_NAV: MenuSection[] = [
   { heading: 'The Shift', links: [{ label: 'The Runtime Shift', href: '/the-shift' }] },
@@ -112,21 +112,7 @@ export const PRIMARY_NAV: MenuSection[] = [
       { label: 'Oversight & Anti-Capture (CATALYST)', href: '/governance/oversight' },
       { label: 'Security Posture', href: '/governance/security-posture' },
       { label: 'Cooperative Structure', href: '/governance/cooperative-structure' },
-    ],
-  },
-]
-
-/** Sub-bar MENU: the same five slots, rendered as an accordion. */
-export const MENU_SECTIONS: MenuSection[] = [
-  { heading: 'Home', links: [{ label: 'Home', href: '/' }] },
-  ...PRIMARY_NAV,
-  { heading: 'Contact', links: [{ label: 'Contact', href: '/contact' }, { label: 'EXFCT Platform ↗', href: EXFCT_URL }] },
-]
-
-export const LEGAL_SECTIONS: MenuSection[] = [
-  {
-    heading: 'Legal',
-    links: [
+      { label: 'Legal', group: true },
       { label: 'Privacy Policy', href: '/privacy' },
       { label: 'Terms of Service', href: '/terms' },
       { label: 'Security & Governance Posture', href: '/security' },
@@ -134,12 +120,12 @@ export const LEGAL_SECTIONS: MenuSection[] = [
   },
 ]
 
-/** Always visible bottom-right on every page. */
-export const LEGAL_LINKS = [
-  { label: 'Privacy', href: '/privacy' },
-  { label: 'Terms', href: '/terms' },
-  { label: 'Security', href: '/security' },
-] as const
+/** Mobile MENU: the same slots plus Home and Contact, rendered as an accordion. */
+export const MENU_SECTIONS: MenuSection[] = [
+  { heading: 'Home', links: [{ label: 'Home', href: '/' }] },
+  ...PRIMARY_NAV,
+  { heading: 'Contact', links: [{ label: 'Contact', href: '/contact' }] },
+]
 
 // Direct contact is published on the legal pages only (deck decision 2026-11-29).
 export const LEGAL_CONTACT = {

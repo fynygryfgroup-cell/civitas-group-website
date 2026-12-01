@@ -19,7 +19,7 @@ const popup = (name: string) => {
   return { status: p.status, failure: p.body.slice(0, k + 1), body: p.body.slice(k + 2) }
 }
 
-/** Deck F-1: launch order. The Registry's live property is regulation-registry.com (regregistry.com does not resolve). */
+/** Deck F-1: launch order. */
 export const PRODUCT_FAMILY: FamilyProduct[] = [
   { name: 'EXFCT Platform', chip: 'exfct', page: '/portfolio/exfct', site: EXFCT_URL, status: 'LIVE' },
   {

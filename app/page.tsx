@@ -1,6 +1,7 @@
 import PageLayout from '@/components/PageLayout'
 import { Block, Bullets, CtaRow, Grid, Paras } from '@/components/ui'
 import { EXFCT_URL } from '@/lib/brand'
+import { ImageBand, MediaRow } from '@/components/Imagery'
 
 const COMMITMENTS = [
   {
@@ -28,18 +29,26 @@ export default function HomePage() {
       subhead="AI Governance, Regulatory Compliance, and Ethical Boundary Architecture."
       lead={[
         'Your AI agents now write to databases, call APIs, move money, and touch patient records. Every governance tool you have been shown watches what they did after the fact. That is no longer protection. That is a recording of the incident.',
-        'CIVITAS GROUP LLC is an AI strategic advisory and governance technology company. We build deterministic enforcement infrastructure and advise organizations on how to verify AI actions against shifting law and human-rights standards before execution, sealing tamper-resistant, court-ready proof without hoarding sensitive personal data.',
+        'CIVITAS GROUP LLC is an AI strategic advisory and governance technology company. We build deterministic enforcement infrastructure and advise organizations on how to verify AI actions against shifting law and human-rights standards before execution, sealing tamper-resistant, litigation-ready proof without hoarding sensitive personal data.',
       ]}
       ctas={[{ label: 'Request an Executive Briefing', href: '/contact?route=advisory' }]}
       secondaryCta={{ label: 'Explore the EXFCT Platform', href: EXFCT_URL }}
     >
+      <ImageBand
+        src="/imagery/home-hero-gate.webp"
+        alt="An ancient stone gateway with a copper lattice gate, standing against a navy dusk sky"
+        proof={{ value: 'Zero', label: 'Personal payloads retained' }}
+      />
+
       <Block id="flagship" eyebrow="The Flagship" title="EXFCT" tagline="The platform behind the practice.">
-        <Paras items={['CIVITAS GROUP builds and advises. EXFCT is what we build: the compliance and evidentiary platform our engagements are built around, running in production today. RECORD seals tamper-resistant evidentiary dossiers. CLEARANCE halts non-compliant transmissions in-path. TRIBUNAL gates autonomous agent actions before execution.']} />
+        <Paras items={['CIVITAS GROUP builds and advises. EXFCT is what we build: the compliance and evidentiary platform our engagements are built around, running in production today in CIVITAS GROUP’s own environment. RECORD seals tamper-resistant evidentiary dossiers. CLEARANCE halts non-compliant transmissions in-path. TRIBUNAL gates autonomous agent actions before execution.']} />
         <CtaRow ctas={[{ label: 'Explore EXFCT ↗', href: EXFCT_URL }, { label: 'Learn the Premise', href: '/portfolio/exfct' }]} />
       </Block>
 
       <Block id="wound" title="If Your AI Makes a Mistake at 2 A.M., Who Stopped It?">
-        <Paras items={['The uncomfortable answer for most organizations is: the log file. A monitoring dashboard tells your General Counsel what the agent did, including the transaction it should never have executed, the record it should never have read, the disclosure it should never have made. Evidence of failure is not prevention of failure.']} />
+        <MediaRow src="/imagery/home-halt-line.webp" alt="Copper line drawing of a single action path stopped against a barrier in the small hours">
+          <Paras items={['The uncomfortable answer for most organizations is: the log file. A monitoring dashboard tells your General Counsel what the agent did, including the transaction it should never have executed, the record it should never have read, the disclosure it should never have made. Evidence of failure is not prevention of failure.']} />
+        </MediaRow>
         <Bullets
           items={[
             'If your organization runs AI agents with write access to production systems, you are already carrying runtime risk that no policy document addresses.',
@@ -54,11 +63,17 @@ export default function HomePage() {
       </Block>
 
       <Block id="architecture" title="One Architecture. Layered Protection.">
+        <ImageBand
+          src="/imagery/home-layers.webp"
+          alt="Copper blueprint drawing of three stacked planes joined by vertical conduits"
+          proof={{ value: '3 Layers', label: 'Legal floor · Enforcement · Ethical ceiling' }}
+          side="right"
+        />
         <Paras items={['CIVITAS GROUP delivers an integrated suite of governance products and human-centered programs built on a shared boundary-evaluation architecture:']} />
         <Bullets
           items={[
             'THE LEGAL FLOOR — REGULATION REGISTRY: Primary-source statutes decomposed into versioned, executable policy packs with live legislative drift tracking.',
-            'REAL-TIME ENFORCEMENT & PROOF — EXFCT: Screens AI activity in-path (CLEARANCE), gates autonomous agent runtime actions before execution (TRIBUNAL), and seals court-ready audit dossiers (RECORD).',
+            'REAL-TIME ENFORCEMENT & PROOF — EXFCT: Screens AI activity in-path (CLEARANCE), gates autonomous agent runtime actions before execution (TRIBUNAL), and seals litigation-ready audit dossiers (RECORD).',
             'THE ETHICAL CEILING — CIVITAS HEART: Evaluates AI-to-human interactions across seven human-rights dimensions (allow, alert, hold, block) above bare-minimum compliance.',
             'HUMAN & DEVICE BOUNDARIES — COMPASS & SANA: Native device-level boundaries without third-party tracking clouds, and trauma-informed boundary curricula for care and education teams.',
             'PERSONAL SOVEREIGNTY & CONTINUITY — HEALTH SOVEREIGN & LIFEBOOK IN ACTION: Patient-owned encrypted medical records and practical emergency continuity guides.',
@@ -82,6 +97,11 @@ export default function HomePage() {
       </Block>
 
       <Block id="institution" title="Institutional Governance & Independence">
+        <ImageBand
+          src="/imagery/home-bridge.webp"
+          alt="A long ancient stone bridge with copper inlay lines crossing a river at dusk"
+          proof={{ value: 'Veto', label: 'CATALYST LP binding ethical veto' }}
+        />
         <Paras items={['CIVITAS GROUP LLC is a Delaware limited liability company and thematic category leader within the FYNYGRYF GROUP LLC ecosystem. Our ethical standards are published openly by our sister mission entity, Civitas Heart, and protected against our own commercial pressure by CATALYST LP, an independent oversight entity holding permanent advisory board representation and binding Special Ethical Veto Power. The governance we sell to you is the governance we submit to ourselves.']} />
         <CtaRow ctas={[{ label: 'Governance & Trust', href: '/governance' }]} />
       </Block>

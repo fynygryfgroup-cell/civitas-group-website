@@ -36,7 +36,7 @@ export function ctaFor(text: string, route = ''): Cta {
   const label = text.replace(/\s*\((?:exfct|regregistry|civitasheart)\.com\)\s*/i, ' ').replace(/\s*↗\s*/, '').trim()
   const t = text.toUpperCase()
   if (t.includes('EXFCT.COM')) return { label: `${label} ↗`, href: 'https://exfct.com' }
-  if (t.includes('REGREGISTRY.COM')) return { label: `${label} ↗`, href: 'https://regulation-registry.com' }
+  if (t.includes('REGREGISTRY.COM')) return { label: `${label} ↗`, href: 'https://regregistry.com' }
   if (t.includes('CIVITASHEART.COM')) return { label: `${label} ↗`, href: 'https://civitasheart.com' }
   if (t.includes('EXECUTIVE BRIEFING') && !t.includes('CALL')) return { label, href: '/advisory/executive-briefings' }
   if (t.includes('LEARN THE PREMISE')) return { label, href: '/portfolio/exfct' }
