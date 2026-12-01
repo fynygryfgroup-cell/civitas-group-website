@@ -1,0 +1,68 @@
+{
+  "id": "B4A.3",
+  "route": "/advisory/sana-programs",
+  "title": "SANA BOUNDARY PROGRAMS.",
+  "subhead": "THE HUMAN LAYER, TAUGHT LIKE IT MATTERS.",
+  "status": "",
+  "failure": "",
+  "lead": [
+    "The care workforce that AI is supposed to assist is burning out faster than the technology can help them. Boundary failure is not a technology problem in that workforce: it is the gap between what people are asked to hold and what they have been given to hold it with. SANA programs install that missing layer: structured, trauma-informed boundary practice, delivered in cohorts, by people trained to teach it."
+  ],
+  "sections": [
+    {
+      "label": "THE TRIGGER",
+      "title": "WHY INSTITUTIONS BRING SANA IN",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "Turnover in care and education roles is the binding constraint, and the exit interviews keep naming the same thing.",
+        "A leadership team wants an AI deployment to land without the human layer absorbing the cost.",
+        "Patient, resident, or student incidents trace back to staff running past their limits with no sanctioned way to say so.",
+        "The institution wants a program with structure and a playbook, not a motivational speaker."
+      ]
+    },
+    {
+      "label": "WHAT WE DO",
+      "title": "THE PROGRAM, END TO END",
+      "subhead": "",
+      "paras": [
+        "Delivery is cohort-based, per facility or per district: facilitated sessions in trauma-informed boundary practice, scoped to the population served, from hospital networks and behavioral health systems to eldercare operators and schools. Programs close with facilitator certification for internal staff and an institutional Boundary Practice Playbook, so the practice survives the program and the institution owns it outright.",
+        "Status: Pilot partnerships are scoping now; cohort delivery from Q1 2027. Institutions that scope now shape the curriculum to their populations first."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "WHAT YOU RECEIVE",
+      "title": "WHAT THE INSTITUTION KEEPS",
+      "subhead": "",
+      "paras": [
+        "SANA is permanently distinct from the software product family. It is priced on its own value, as an educational program, and no software purchase is required or implied."
+      ],
+      "bullets": [
+        "COHORT PROGRAM: Structured sessions scoped to your workforce and population, not a generic wellness curriculum.",
+        "FACILITATOR CERTIFICATION: Your own people certified to deliver the practice, so the program compounds instead of expiring.",
+        "BOUNDARY PRACTICE PLAYBOOK: The institutional manual, yours outright, that defines how boundary practice runs after we leave."
+      ]
+    },
+    {
+      "label": "FINAL CTA",
+      "title": "PILOTS SHAPE THE CURRICULUM",
+      "subhead": "",
+      "paras": [
+        "Pilot institutions get the program scoped to their populations first and their facilitators certified in the founding cohort. The conversation costs thirty minutes."
+      ],
+      "bullets": []
+    }
+  ],
+  "sidebar": [
+    "FEE: PER-COHORT / PER-FACILITY INSTITUTIONAL TRAINING CONTRACT",
+    "STATUS: PILOT SCOPING NOW; COHORT DELIVERY FROM Q1 2027",
+    "DELIVERABLES: PROGRAM, FACILITATOR CERTIFICATION, PLAYBOOK",
+    "NEXT STEP: OPEN A PILOT SCOPING CONVERSATION",
+    "RESPONSE PROMISE: ONE BUSINESS DAY"
+  ],
+  "faq": [],
+  "ctas": [
+    "OPEN THE PILOT SCOPING CONVERSATION"
+  ]
+}

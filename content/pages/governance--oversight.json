@@ -1,0 +1,55 @@
+{
+  "id": "B4B.1",
+  "route": "/governance/oversight",
+  "title": "OVERSIGHT & ANTI-CAPTURE.",
+  "subhead": "THE STANDARD WE SELL IS THE STANDARD WE CANNOT EDIT.",
+  "status": "",
+  "failure": "",
+  "lead": [
+    "Every vendor claims accountability. The test is not the claim; it is who can overrule the vendor when revenue is on the table. Ours is not a promise. It is a structure."
+  ],
+  "sections": [
+    {
+      "label": "THE STRUCTURE",
+      "title": "WHO CAN SAY NO TO US",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "CATALYST, LP, an independent ethical oversight entity, holds permanent voting representation on our advisory board. It is not advisory in the powerless sense: it wields a binding Special Ethical Veto Power across the entire FYNYGRYF ecosystem.",
+        "Modifications to core ethical standards are protected by multi-signature controls and super-majority anti-capture locks. No single party, including ownership, can quietly dilute the standard.",
+        "The CIVITAS HEART ethical standard is published openly, so the benchmark our veto protects is inspectable by the regulators, researchers, and public it protects."
+      ]
+    },
+    {
+      "label": "WHY THIS HOLDS",
+      "title": "WHY A BUYER SHOULD CARE",
+      "subhead": "",
+      "paras": [
+        "A governance vendor that answers only to itself will eventually agree with itself. When you license enforcement from CIVITAS GROUP, the ethical thresholds enforced in your deployment are anchored to a standard commercial pressure cannot reach. The veto exists to be used; the locks exist so it never has to be. An oversight body that has never once been needed is not evidence of restraint. It is evidence of design."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "THE LIMITS",
+      "title": "WHAT THIS IS NOT",
+      "subhead": "",
+      "paras": [
+        "Anti-capture locks govern the ethical standard and its modification. They do not extend to pricing, commercial terms, or product roadmaps, which remain ordinary business decisions. We say so plainly, because a buyer should know exactly how far the irrevocable guarantees reach."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "ROUTE",
+      "title": "",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "READ THE FULL GOVERNANCE POSTURE",
+        "ASK US A GOVERNANCE QUESTION DIRECTLY"
+      ]
+    }
+  ],
+  "sidebar": [],
+  "faq": [],
+  "ctas": []
+}

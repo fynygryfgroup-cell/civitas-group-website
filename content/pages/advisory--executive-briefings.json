@@ -1,0 +1,95 @@
+{
+  "id": "B1.3",
+  "route": "/advisory/executive-briefings",
+  "title": "THE EXECUTIVE BRIEFING.",
+  "subhead": "HALF A DAY. YOUR BOARD SPEAKS THE LANGUAGE OF RUNTIME RISK.",
+  "status": "",
+  "failure": "",
+  "lead": [
+    "A board member asked whether your organization's AI exposure is governed. The honest internal answer was: the policy is being drafted. The Executive Briefing exists so that the next time that question is asked, the room has the vocabulary, the framework, and the picture, and your answer is structural rather than aspirational."
+  ],
+  "sections": [
+    {
+      "label": "WHO IT IS FOR",
+      "title": "WHO SITS AT THIS TABLE",
+      "subhead": "",
+      "paras": [
+        "Corporate boards and audit committees. C-suites. Hospital system executives. Municipal and state agencies. Regulatory bodies. Any leadership group whose fiduciary or public accountability now includes what their AI systems do without asking."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "THE AGENDA",
+      "title": "TWO FORMATS, ONE SPINE",
+      "subhead": "",
+      "paras": [
+        "HALF-DAY EXECUTIVE INTENSIVE:",
+        "FULL-DAY LEADERSHIP & TECHNICAL ALIGNMENT: the half-day spine plus:"
+      ],
+      "bullets": [
+        "Module 1 — The Runtime Shift: why AI moved from chat to autonomous cross-application execution, and why observability tools do not equal governance.",
+        "Module 2 — Floor, Ceiling & Human Accountability: how statutory compliance pairs with human-rights ethical guardrails and pre-execution human approval.",
+        "Module 3 — The Governance Tabletop Exercise: your leadership walks through a real failure scenario, an autonomous agent attempting an unauthorized database mutation or PHI disclosure, and decides where the approval gates and escalation thresholds belong. The exercise, not the slides, is what boards remember.",
+        "Module 4 — Custodial-Liability Separation: how institutions deploy AI across sensitive workflows without centralizing personal data liability.",
+        "Module 5 — Live Environment Walkthrough: a sector-specific scenario configured and halted pre-execution in the EXFCT and Regulation Registry demonstration environment."
+      ]
+    },
+    {
+      "label": "WHAT YOU RECEIVE",
+      "title": "WHAT LEAVES THE ROOM WITH YOU",
+      "subhead": "",
+      "paras": [
+        "Within 48 hours of the session:"
+      ],
+      "bullets": [
+        "A customized Board / Executive AI Governance Summary: decisions made, open risk questions named.",
+        "A starter Institutional AI Governance Charter Template aligned with NIST AI RMF and ISO/IEC 42001 practices.",
+        "A recommended next-step path: an Exposure Audit, a structured pilot, or a quarterly advisory retainer. A path, never a pitch."
+      ]
+    },
+    {
+      "label": "FAQ",
+      "title": "STRAIGHT ANSWERS",
+      "subhead": "",
+      "paras": [],
+      "bullets": []
+    },
+    {
+      "label": "FINAL CTA",
+      "title": "",
+      "subhead": "",
+      "paras": [
+        "Thirty minutes with the session sponsor to confirm the audience, the core strategic question, and the format. The briefing is then locked to your institution, not delivered from a template."
+      ],
+      "bullets": []
+    }
+  ],
+  "sidebar": [
+    "FEE: $7,500–$20,000 FIXED, OR QUARTERLY BOARD ADVISORY RETAINER",
+    "FORMATS: HALF-DAY | FULL-DAY",
+    "PREPARATION: 1–2 WEEKS",
+    "FOLLOW-UP: SUMMARY + CHARTER KIT WITHIN 48 HOURS",
+    "NEXT STEP: REQUEST A SPONSOR ALIGNMENT CALL"
+  ],
+  "faq": [
+    {
+      "q": "WHAT DO YOU NEED FROM US BEFORE THE SESSION?",
+      "a": "Two to three internal context documents if available: your current AI policy, strategic plan, or regulatory mandate. No proprietary data required."
+    },
+    {
+      "q": "IS THIS A PLATFORM SALES SESSION IN DISGUISE?",
+      "a": "No. The briefing is complete on its own terms. Where a next step exists, it is recommended once, plainly, with the path and the reason. We do not discount our work or bundle our offerings to manufacture urgency."
+    },
+    {
+      "q": "CAN AGENCIES REQUEST DOCUMENTATION FIRST?",
+      "a": "Yes. Public-sector reviewers may request technical security documentation under confidentiality terms before scheduling."
+    },
+    {
+      "q": "WHO DELIVERS?",
+      "a": "Principal-level, led by Anthony Leavitt. When the board asks the hard question mid-session, the person who answers is the person who designed the architecture."
+    }
+  ],
+  "ctas": [
+    "REQUEST A SPONSOR ALIGNMENT CALL"
+  ]
+}

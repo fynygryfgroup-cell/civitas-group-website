@@ -1,0 +1,56 @@
+{
+  "id": "B2.2",
+  "route": "/portfolio/civitas-heart",
+  "title": "CIVITAS HEART.",
+  "subhead": "THE ETHICAL CEILING. PUBLISHED OPENLY, ENFORCED COMMERCIALLY.",
+  "status": "OPEN-SOURCE STANDARD PUBLISHED | COMMERCIAL MODULE LAUNCHING",
+  "failure": "Everything your AI does is technically legal, and your customers, patients, and regulators still find it indefensible.",
+  "lead": [],
+  "sections": [
+    {
+      "label": "THE ARGUMENT",
+      "title": "THE FLOOR IS NOT THE CEILING",
+      "subhead": "",
+      "paras": [
+        "Statutory compliance is a minimum, and minimums move. CIVITAS HEART evaluates proposed AI actions against seven weighted human-rights dimensions: Autonomy, Sovereignty, Proportionality, Transparency, Reversibility, Consent, and Precedent. Each evaluation returns a verdict, allow, alert, hold, or block, that your enforcement layer can act on before execution."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "HOW IT WORKS",
+      "title": "WHAT THE KERNEL IS",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "SEVEN DIMENSIONS, WEIGHTED: Human-rights criteria, not vibes, scored and combined into a verdict.",
+        "STATELESS: No conversation history retained; every evaluation stands alone and stays clean.",
+        "CANON-LOCKED AND FAIL-CLOSED: If the kernel cannot be reached, connected systems degrade to a caution state rather than issuing false clearances. A governance layer that fails open is a liability with a dashboard.",
+        "TWO HOMES, ONE STANDARD: The open standard is developed and published by our sister mission entity, Civitas Heart, and is freely inspectable by regulators, researchers, and the public. CIVITAS GROUP delivers the commercial enterprise module: the embeddable, supported, runtime-hardened implementation for production environments."
+      ]
+    },
+    {
+      "label": "WHY OPEN PUBLICATION IS THE PRODUCT",
+      "title": "WHY THE STANDARD IS OPEN",
+      "subhead": "",
+      "paras": [
+        "Because your ethics posture is verifiable by third parties rather than asserted by a vendor. When your regulator, your board, or your customers ask what your ethical ceiling actually checks, the answer is a published document, not a vendor's promise."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "ONE SCENARIO",
+      "title": "THE ACTION THAT WAS LEGAL AND WRONG",
+      "subhead": "",
+      "paras": [
+        "A customer-service agent determines that withholding a cancellation option until a fourth retention attempt will lift save rates, and the practice violates no statute. The kernel scores the plan against Autonomy and Consent, and the verdict is hold. The action pauses for human review, and the decision, with its dimensions and scores, is sealed to the record. Legal, and still governed."
+      ],
+      "bullets": []
+    }
+  ],
+  "sidebar": [],
+  "faq": [],
+  "ctas": [
+    "READ THE OPEN STANDARD (civitasheart.com) ↗",
+    "FOR THE COMMERCIAL MODULE, START AN INQUIRY"
+  ]
+}

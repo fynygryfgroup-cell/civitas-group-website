@@ -1,0 +1,214 @@
+{
+  "flagship": {
+    "title": "",
+    "subhead": "THE PLATFORM BEHIND THE PRACTICE.",
+    "status": "",
+    "failure": "",
+    "lead": [
+      "H2: THE FLAGSHIP",
+      "CIVITAS GROUP builds and advises. EXFCT is what we build: the compliance and evidentiary platform our engagements are built around, running in production today. RECORD seals tamper-resistant evidentiary dossiers. CLEARANCE halts non-compliant transmissions in-path. TRIBUNAL gates autonomous agent actions before execution.",
+      "⚬ CTA: EXPLORE EXFCT (exfct.com)",
+      "Rule: this band is permanent structure, not launch-week content. It may be reworded, never removed. The parent site always carries the flagship's light."
+    ],
+    "sections": [],
+    "sidebar": [],
+    "faq": [],
+    "ctas": []
+  },
+  "popups": [
+    {
+      "name": "COMPASS",
+      "status": "IN DEVELOPMENT",
+      "body": "Every protection product on the market assumes surveillance is the price of safety. COMPASS does not. Device-level boundary enforcement, native to Apple, Android, and desktop: network, content, and data boundaries applied directly on the user's own hardware, with no browsing histories or behavioral telemetry streaming to third-party tracking clouds. Stewardship, not spyware, for families, schools, eldercare settings, and organizational device fleets."
+    },
+    {
+      "name": "SANA",
+      "status": "SCHEDULED, Q1 2027",
+      "body": "The care workforce that AI is supposed to assist is burning out faster than the technology can help them. SANA is a non-technical, B2B education initiative, permanently distinct from the software product family: structured, trauma-informed boundary and burnout-prevention curricula delivered to high-strain care and education teams across hospital networks, nursing homes, hospice and behavioral health systems, eldercare providers, and schools. Pilot partnerships are scoping now."
+    },
+    {
+      "name": "HEALTH SOVEREIGN",
+      "status": "SCHEDULED, Q1 2027",
+      "body": "The person with the most at stake in a medical record is the only party who cannot control it. Health Sovereign is a HIPAA-aligned, patient-owned encrypted personal health vault: authorized clinicians and institutions may read approved records or append signed notes, but can never alter or erase the patient's core record. Clinical notes translated into plain language, medication and care conflicts flagged, longitudinal trends tracked, and structured insurance-appeal packets generated."
+    },
+    {
+      "name": "LIFEBOOK IN ACTION",
+      "status": "SCHEDULED, Q1 2027",
+      "body": "When crisis hits a family or small business, the people left standing cannot find the accounts, documents, or routines. LifeBook In Action is a map, not a vault: a structured continuity guide identifying where critical accounts, legal documents, access instructions, and operational routines reside, for medical emergencies, sudden incapacity, or loss."
+    }
+  ],
+  "share": {
+    "HEALTHCARE DISCLOSURE": "The disclosure was stopped before it left the building, and the record of the stop existed before the harm could. Same system, same evening, different world.",
+    "FINANCIAL SERVICES LETTER": "The letter with the missing statutory language was halted at the boundary. The exam asked a question they answered that afternoon. Same system, same evening, different world.",
+    "PUBLIC SECTOR MUTATION": "The unauthorized database mutation never executed; the approval request did. Same system, same evening, different world.",
+    "CARE SETTINGS WORKFLOW": "The draft came back flagged at the boundary instead of leaving with the protected data inside it. Same system, same evening, different world."
+  },
+  "assess": {
+    "hero": {
+      "title": "THE EXPOSURE SELF-ASSESSMENT.",
+      "subhead": "TEN QUESTIONS. AN HONEST SCORE. NO FLATTERY, NO PAYLOAD.",
+      "status": "",
+      "failure": "",
+      "lead": [
+        "Ten questions, two minutes. This is not a diagnostic and it does not pretend to be: it is the same intake we run on a discovery call, condensed so you can take your own temperature before you book anything. Answer honestly. The score will not be kind, and that is the point. A compliance instrument that flatters its user is not a compliance instrument."
+      ],
+      "sections": [],
+      "sidebar": [],
+      "faq": [],
+      "ctas": []
+    },
+    "questions": [
+      {
+        "n": 1,
+        "key": "AGENT ACTIONS",
+        "text": "Do any of your AI systems take actions without a human approving each one (sending, writing, calling, mutating, purchasing)?",
+        "options": [
+          "LIVE NOW",
+          "IN NEXT 90 DAYS",
+          "PLANNED",
+          "NEVER"
+        ]
+      },
+      {
+        "n": 2,
+        "key": "WRITE ACCESS",
+        "text": "Do agents or AI-driven workflows hold credentials to write to systems of record (databases, EHRs, CRMs, patient or customer files)?",
+        "options": [
+          "YES, MULTIPLE",
+          "YES, ONE OR TWO",
+          "NO"
+        ]
+      },
+      {
+        "n": 3,
+        "key": "BOUNDARY SCREENING",
+        "text": "When an AI system generates content that leaves your environment (email, letters, summaries, filings), is the outbound content screened against current law and policy before it sends?",
+        "options": [
+          "YES, ALWAYS",
+          "SOMETIMES",
+          "NO",
+          "WE DO NOT GENERATE OUTBOUND CONTENT"
+        ]
+      },
+      {
+        "n": 4,
+        "key": "RUNTIME GATES",
+        "text": "Inside your agent runtime, is there any control that inspects a tool call or mutation BEFORE it executes, independent of the model?",
+        "options": [
+          "YES",
+          "PARTIAL",
+          "NO",
+          "UNCLEAR WHO WOULD OWN THIS"
+        ]
+      },
+      {
+        "n": 5,
+        "key": "HUMAN APPROVAL",
+        "text": "For actions with material consequences, is there a defined human-approval gate, with a named human and a defined escalation path?",
+        "options": [
+          "YES, FORMALIZED",
+          "INFORMAL",
+          "NONE"
+        ]
+      },
+      {
+        "n": 6,
+        "key": "JURISDICTION MAP",
+        "text": "Do you know, today, which jurisdictions' statutes attach to each AI deployment you run, as a builder, deployer, or fine-tuner?",
+        "options": [
+          "YES, MAPPED",
+          "PARTIAL",
+          "NO"
+        ]
+      },
+      {
+        "n": 7,
+        "key": "DRIFT TRACKING",
+        "text": "When a governing statute changes, how does your organization find out?",
+        "options": [
+          "MONITORED, FORMALLY",
+          "NEWS OR COUNSEL, IRREGULARLY",
+          "WHEN SOMETHING GOES WRONG"
+        ]
+      },
+      {
+        "n": 8,
+        "key": "PROOF OF THE RECORD",
+        "text": "If an AI action were challenged next quarter, could you produce a sealed, timestamped record of what was checked, what was decided, and under which version of the rule?",
+        "options": [
+          "YES, SYSTEMATIC",
+          "PARTIAL, FROM LOGS",
+          "NO"
+        ]
+      },
+      {
+        "n": 9,
+        "key": "DATA EGRESS",
+        "text": "Do you know what data your AI tools and vendors transmit outside your environment, and under what approvals?",
+        "options": [
+          "YES, INVENTORIED",
+          "PARTIAL",
+          "NO"
+        ]
+      },
+      {
+        "n": 10,
+        "key": "OVERSIGHT TIER",
+        "text": "Where does AI risk sit in your governance structure?",
+        "options": [
+          "BOARD OR AUDIT COMMITTEE",
+          "A NAMED EXECUTIVE",
+          "A WORKING GROUP",
+          "IT DOES NOT, FORMALLY"
+        ]
+      }
+    ],
+    "bands": [
+      {
+        "band": "BOUNDED",
+        "min": 0,
+        "max": 5,
+        "text": "Few live exposures. Your posture is ahead of most. This score is not a certificate; it is a snapshot before your deployments grow."
+      },
+      {
+        "band": "EXPOSED",
+        "min": 6,
+        "max": 12,
+        "text": "Two to four material exposures. Ordinary posture for an organization that adopted AI faster than it governed it. Ordinary is not safe."
+      },
+      {
+        "band": "CRITICAL",
+        "min": 13,
+        "max": 20,
+        "text": "Five or more material exposures. Something in your stack is one statute or one incident away from a conversation you do not want to have unprepared."
+      }
+    ],
+    "outcomes": [
+      {
+        "band": "BOUNDED",
+        "title": "BOUNDED. FOR NOW.",
+        "body": [
+          "Your answers show few live exposures. Two cautions, because an honest tool owes you them: this score reflects what you told us, not what an audit would find, and it reflects today's deployments, not next year's. Most exposures enter through the second deployment, not the first. The right next step at this tier is an Executive Briefing: your leadership should speak this language before the deployments grow, not after."
+        ],
+        "next": "EXPLORE THE EXECUTIVE BRIEFING"
+      },
+      {
+        "band": "EXPOSED",
+        "title": "EXPOSED. LIKE MOST ORGANIZATIONS. STILL NOT SAFE.",
+        "body": [
+          "Your answers show two to four material exposures: the ordinary posture of an organization that adopted AI faster than it governed it. The word ordinary is the trap; your competitors' incidents will not exempt yours. The discovery call is thirty minutes, qualifying only, and you will leave it with a clearer read on your exposure whether or not we ever work together. A real Exposure Audit is statute-linked, cited, and delivered as a matrix you own. This score is a teaser, never a substitute."
+        ],
+        "next": "BOOK THE DISCOVERY CALL"
+      },
+      {
+        "band": "CRITICAL",
+        "title": "CRITICAL. THE GOOD NEWS IS YOU JUST FOUND OUT FOR FREE.",
+        "body": [
+          "Your answers show five or more material exposures. This is the posture we most often find after the incident, reconstructed from logs. You have it before the incident, which is the only better time to have it. The discovery call is the same thirty minutes, flagged priority: we will tell you plainly whether your situation calls for the full Exposure Audit and what to stabilize first while it runs."
+        ],
+        "next": "BOOK THE PRIORITY DISCOVERY CALL"
+      }
+    ],
+    "scoring": "Exposure points: Q1 (live now: 2; 90 days: 1), Q2 (multiple: 2; one or two: 1), Q3 (no: 2; sometimes: 1), Q4 (no or unclear: 2; partial: 1), Q5 (none: 2; informal: 1), Q6 (no: 2; partial: 1), Q7 (something goes wrong: 2; irregularly: 1), Q8 (no: 2; partial: 1), Q9 (no: 2; partial: 1), Q10 (does not formally: 2; working group: 1). Maximum: 20."
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "B4A.1",
+  "route": "/advisory/policy-pack-engineering",
+  "title": "CUSTOM POLICY PACK ENGINEERING.",
+  "subhead": "YOUR RULES, MADE EXECUTABLE.",
+  "status": "",
+  "failure": "",
+  "lead": [
+    "Your organization does not run on statutes alone. It runs on underwriting guidelines, clinical protocols, internal risk tolerances, a governance charter nobody outside your legal team has read. Off-the-shelf compliance tooling checks your outputs against someone else's interpretation of the statutory floor. This engagement encodes your own rules, the ones that actually govern your business, into deterministic, machine-executable policy, enforced at the same boundary where the statutes are."
+  ],
+  "sections": [
+    {
+      "label": "THE TRIGGER",
+      "title": "WHY ORGANIZATIONS CALL US FOR THIS",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "Your internal standards exceed the statutory floor, and no tool can check against them, so the real rules live in PDFs and people's judgment.",
+        "An incident review found the policy existed on paper but nothing in the runtime enforced it.",
+        "A regulator or carrier asked how your internal controls are enforced, and the honest answer is \"training and trust.\"",
+        "Your legal team wrote rules the engineering team cannot implement as written, and the gap has been open for two review cycles."
+      ]
+    },
+    {
+      "label": "WHAT WE DO",
+      "title": "THE ENGAGEMENT, END TO END",
+      "subhead": "",
+      "paras": [
+        "Phase 1 — RULE HARVESTING (WEEK 1): Structured sessions with your legal, compliance, and operational owners. We extract the enforceable obligations from your documents: what requires, what prohibits, what alerts, who approves. Rules that cannot be made deterministic are surfaced honestly, because a rule that cannot execute is a policy, not a control.",
+        "Phase 2 — TRANSLATION (WEEKS 2–4): Each rule becomes a structured, versioned policy element with exact source citations, effective dates, and an enforcement action: ALLOW, ALERT, HOLD, or BLOCK. HYBRID packs mix your rules with statutory baselines; BYOP architectures are built when your charter is the governing standard.",
+        "Phase 3 — THRESHOLD CALIBRATION (WEEK 4–5): CIVITAS HEART's seven-dimension ethical thresholds are configured against your organizational values, so the escalation and human-in-the-loop approval matrix reflects how your institution actually decides, not a generic risk appetite.",
+        "Phase 4 — VALIDATION & HANDOFF (WEEK 6): A worked validation set, your own scenarios, run against the pack. Every element traced back to its source clause. Documentation that survives a diligence review."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "WHAT YOU RECEIVE",
+      "title": "THREE DELIVERABLES, YOURS OUTRIGHT",
+      "subhead": "",
+      "paras": [
+        "No credits, no discounts, no bundling against other offerings. The engineering stands on its own value, and so does everything else we offer."
+      ],
+      "bullets": [
+        "EXECUTABLE POLICY PACKS: Your rules deployed as deterministic, versioned rule sets, each element carrying its source citation and enforcement action.",
+        "ESCALATION & APPROVAL MATRIX: Which actions allow, which alert, which hold for human approval, which block, and who the human is.",
+        "EVIDENTIARY DOSSIER SCHEMA: Configured to your retention and litigation-readiness posture, so every enforcement decision produces a record your counsel can use."
+      ]
+    },
+    {
+      "label": "FAQ",
+      "title": "STRAIGHT ANSWERS",
+      "subhead": "",
+      "paras": [],
+      "bullets": []
+    },
+    {
+      "label": "FINAL CTA",
+      "title": "THE FIRST CALL IS SCOPING, NOT SELLING",
+      "subhead": "",
+      "paras": [
+        "Thirty minutes on the shape of your rule set and what it takes to make it executable. If your rules are not ready to be engineered, we will tell you that too."
+      ],
+      "bullets": []
+    }
+  ],
+  "sidebar": [
+    "FEE: $25,000–$75,000 FIXED SCOPE, PLUS POLICY MAINTENANCE RETAINER",
+    "TIMELINE: 4–6 WEEKS",
+    "DELIVERABLES: 3, YOURS OUTRIGHT",
+    "DATA INGESTED: NONE. ZERO-PAYLOAD BOUNDARY.",
+    "NEXT STEP: REQUEST A SCOPING CONVERSATION",
+    "RESPONSE PROMISE: ONE BUSINESS DAY"
+  ],
+  "faq": [
+    {
+      "q": "WHAT HAPPENS WHEN OUR RULES CHANGE?",
+      "a": "The pack is versioned like law is: changes supersede, history is kept. The maintenance retainer keeps your executable rules current with your own policy office."
+    },
+    {
+      "q": "DO WE NEED THE PLATFORM TO USE THE PACKS?",
+      "a": "The packs are built to the enforcement layer's specification. What you license to run them is a separate decision at full price; we do not bundle, credit, or discount across offerings."
+    },
+    {
+      "q": "WHAT IF OUR POLICY DOCUMENT IS CONTRADICTORY?",
+      "a": "We surface the contradiction in week one, in writing, with both clauses cited. Resolving it is your decision; engineering ambiguity is not something we paper over."
+    }
+  ],
+  "ctas": [
+    "REQUEST THE SCOPING CONVERSATION"
+  ]
+}

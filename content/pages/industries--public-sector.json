@@ -1,0 +1,57 @@
+{
+  "id": "B3.3",
+  "route": "/industries/public-sector",
+  "title": "PUBLIC SECTOR & AGENCIES.",
+  "subhead": "THE LONGEST SCRUTINY HORIZON IN THE MARK. BUILD FOR THE DECADE, NOT THE DEMO.",
+  "status": "",
+  "failure": "",
+  "lead": [],
+  "sections": [
+    {
+      "label": "THE STATUTORY FRAME",
+      "title": "WHAT ALREADY APPLIES TO YOU",
+      "subhead": "",
+      "paras": [
+        "Public AI procurement is examined by auditors, journalists, advocacy organizations, and successors for a decade after the press release. Two things survive that horizon: standards alignment and evidentiary integrity. Agency AI policies and emerging state frameworks already assume what our architecture provides, human oversight proportionate to risk, pre-execution approval for high-risk actions, transparency about what the system did, and records that cannot be quietly altered after the fact. Most deployments can describe those controls. Very few can produce them on demand."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "THE EXPOSURE PATTERNS",
+      "title": "WHAT AN AGENCY REVIEWER ACTUALLY ASKS",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "CLEARANCE-CLASS: A constituent-facing AI system communicates something it should not, or fails to disclose something the policy requires, and the record of what was said to whom does not exist in a form that survives scrutiny.",
+        "TRIBUNAL-CLASS: An automated eligibility, benefits, or enforcement workflow executes an action affecting a person without a documented, proportionate human gate, which is precisely the pattern state AI statutes and due-process analysis target first."
+      ]
+    },
+    {
+      "label": "WHAT THE ENGAGEMENT LOOKS LIKE HERE",
+      "title": "TWO PATHS, ONE ARCHITECTURE",
+      "subhead": "",
+      "paras": [
+        "For agency reviewers: technical security documentation is available under confidentiality terms, and demonstration environment access can be requested through the public-sector inquiry route."
+      ],
+      "bullets": [
+        "THE EXECUTIVE BRIEFING (FIRST): Half-day or full-day, tailored to the agency's mandate and governing frameworks (NIST AI RMF, ISO/IEC 42001), including the governance tabletop exercise in which leadership places the approval gates in a real failure scenario, and a charter template inside 48 hours.",
+        "THE EXPOSURE AUDIT (SECOND): The statutory exposure matrix for your jurisdiction and mandate, the runtime risk map for every automated workflow affecting constituents, and the remediation blueprint."
+      ]
+    },
+    {
+      "label": "ONE SCENARIO",
+      "title": "THE RECORDS REQUEST THAT CAME FOUR YEARS LATER",
+      "subhead": "",
+      "paras": [
+        "An agency deploys an eligibility-screening assistant in year one. In year four, a public records request and a legislative inquiry arrive together, asking what the system did, what it was checked against, and where humans could intervene. The monitored deployment spends a quarter reconstructing answers from logs and memory. The enforced deployment produces the governance charter, the approval matrix, and the sealed evidentiary record, the same afternoon, with the cryptographic integrity that says nobody edited it on the way to the hearing."
+      ],
+      "bullets": []
+    }
+  ],
+  "sidebar": [],
+  "faq": [],
+  "ctas": [
+    "REQUEST AN AGENCY BRIEFING",
+    "REQUEST TECHNICAL SECURITY DOCUMENTATION (UNDER CONFIDENTIALITY TERMS)"
+  ]
+}

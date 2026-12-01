@@ -1,0 +1,53 @@
+{
+  "id": "B3.1",
+  "route": "/industries/healthcare",
+  "title": "HEALTHCARE & HEALTH DATA.",
+  "subhead": "THE SECTOR WHERE THE STAKES ARE PATIENTS, THE RECORDS ARE PROTECTED, AND THE AGENTS ARE ALREADY DEPLOYED.",
+  "status": "",
+  "failure": "",
+  "lead": [],
+  "sections": [
+    {
+      "label": "THE STATUTORY FRAME",
+      "title": "WHAT ALREADY APPLIES TO YOU",
+      "subhead": "",
+      "paras": [
+        "If AI touches protected health information anywhere in your organization, a scheduling assistant, a documentation tool, a patient-message triage agent, a coding assistant, the obligations attached long before the agent arrived. HIPAA-aligned duties govern what those systems may disclose, retain, and decide. State health privacy statutes layer on top. And the trend line is one-directional: every new state AI statute adds transparency, disclosure, or record-keeping duties for systems that touch health decisions. The question is not whether the duties apply. It is whether your controls can prove they were met."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "THE EXPOSURE PATTERNS",
+      "title": "THE TWO PATTERNS WE FIND IN EVERY HEALTHCARE AUDIT",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "CLEARANCE-CLASS: An AI agent transmits protected health information out of your environment without authorization, a patient message routed to the wrong channel, a draft containing PHI pushed to an external service, a transcription piped through an unapproved processor. Your organization owns the disclosure whether or not a human saw it happen. Volume is the quiet variable: humans review most drafts, most of the time, and the incident lives inside the word most.",
+        "TRIBUNAL-CLASS: An autonomous agent mutates a clinical, billing, or scheduling record without a human approval gate proportionate to the risk. Nothing about the request was non-compliant. The action was."
+      ]
+    },
+    {
+      "label": "WHAT THE AUDIT LOOKS LIKE HERE",
+      "title": "AN EXPOSURE AUDIT, HEALTHCARE PROFILE",
+      "subhead": "",
+      "paras": [
+        "We inventory your AI surface across the care workflow, intake to discharge to revenue cycle, classify your statutory role in each deployment, and map every point where agent activity crosses a protected-data boundary or holds write access to systems of record. The Statutory Exposure Matrix cites the specific provisions that attach to each workflow, not to \"healthcare\" generically. The readout demonstrates your own profile: a non-compliant disclosure halted in-path by CLEARANCE, sealed to RECORD, with the rule version attached."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "ONE SCENARIO",
+      "title": "THE MESSAGE THAT WENT TO THE WRONG PLACE",
+      "subhead": "",
+      "paras": [
+        "A patient-messaging agent, handling a volume no human team could staff, drafts a reply containing visit details and a medication question, and routes it through a channel the compliance team never approved. In a monitoring deployment, this is discovered when the patient's family calls, or when the audit finds it. In an enforced deployment, CLEARANCE evaluates the outbound content in-path, matches the protected-data class against the destination, halts the transmission before it leaves, and seals the event. Same agent, same volume, same evening. Different world."
+      ],
+      "bullets": []
+    }
+  ],
+  "sidebar": [],
+  "faq": [],
+  "ctas": [
+    "SCHEDULE AN EXPOSURE AUDIT DISCOVERY CALL (HEALTHCARE PROFILE)"
+  ]
+}

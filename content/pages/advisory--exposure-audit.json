@@ -1,0 +1,95 @@
+{
+  "id": "B1.2",
+  "route": "/advisory/exposure-audit",
+  "title": "THE EXPOSURE AUDIT.",
+  "subhead": "TWO TO FOUR WEEKS. AN ANSWER, NOT A THESIS.",
+  "status": "",
+  "failure": "",
+  "lead": [
+    "Your organization is running AI systems that read, write, decide, and send. Somewhere in that stack sits an exposure your current tools were never built to see: an agent with write access nobody questioned, a statutory duty that attached quietly, a jurisdiction your compliance map never updated. The Exposure Audit finds it, names it, and hands you the blueprint to fix it, statute by statute, citation by citation."
+  ],
+  "sections": [
+    {
+      "label": "THE TRIGGER",
+      "title": "WHY ORGANIZATIONS CALL US FOR THIS",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "An autonomous agent deployment is moving toward production, and someone finally asked who is liable if it does something it should not.",
+        "A board audit, carrier review, or client diligence questionnaire arrived with questions your monitoring tools cannot answer.",
+        "A compliance deadline has attached, and the honest internal answer is: the policy is being drafted.",
+        "You are not sure whether you are a builder, a deployer, or a fine-tuner under the statutes that now govern you. Most organizations are not."
+      ]
+    },
+    {
+      "label": "WHAT WE DO",
+      "title": "THE ENGAGEMENT, END TO END",
+      "subhead": "",
+      "paras": [
+        "Phase 1 — INTAKE & SCOPING (DAYS 1–3): A 30-minute qualifying discovery call. We establish your operational role, active jurisdictions, and the deployment surface. Contracting is a fixed-fee statement of work with the Zero-Payload boundary stated in it: we never ingest your raw customer or patient data. We work from architecture diagrams, tool inventories, model manifests, and policy documents.",
+        "Phase 2 — DISCOVERY & REGULATORY MAPPING (DAYS 4–10): Two to three structured sessions, legal and engineering. We map where your AI inputs and outputs cross external boundaries, and where your agents execute tool calls, database mutations, and memory modifications inside the runtime loop. Your jurisdiction, sector, use-case, and role profile is run through the Regulation Registry's exposure assessment against primary-source statutes.",
+        "Phase 3 — SYNTHESIS (DAYS 11–15): We build your three deliverables.",
+        "Phase 4 — READOUT & DECISION (DAYS 16–20): An executive readout, and a live demonstration: your statutory profile configured in our demonstration environment, a non-compliant agent action halted pre-execution, sealed as an evidentiary record. What you do next is your decision, made with a complete picture."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "WHAT YOU RECEIVE",
+      "title": "THREE DELIVERABLES, YOURS OUTRIGHT",
+      "subhead": "",
+      "paras": [
+        "No credits, no discounts, no bundling against other offerings. The deliverables are priced at full value because they are worth full value, and they are yours outright, whatever you decide afterward."
+      ],
+      "bullets": [
+        "STATUTORY EXPOSURE MATRIX & GAP REPORT: Statute by statute, with exact citations, effective dates, and severity tiers, mapped to your specific AI workflows. Not a generic framework. Yours.",
+        "AGENT RUNTIME RISK MAP: Every point where your agents hold unchecked write access to APIs, databases, and memory, and what a failure at each point would cost you.",
+        "PRIORITIZED REMEDIATION & POLICY PACK BLUEPRINT: The recommended configuration across RECORD, CLEARANCE, and TRIBUNAL, with STANDARD, HYBRID, or BYOP policy packs and CIVITAS HEART thresholds."
+      ]
+    },
+    {
+      "label": "FAQ",
+      "title": "STRAIGHT ANSWERS",
+      "subhead": "",
+      "paras": [],
+      "bullets": []
+    },
+    {
+      "label": "FINAL CTA",
+      "title": "THE FIRST CALL IS QUALIFYING, NOT SELLING",
+      "subhead": "",
+      "paras": [
+        "Thirty minutes. We answer whether the audit is the right instrument for your situation, and if it is not, we say so. You will leave with a clearer read on your exposure than you arrived with, either way."
+      ],
+      "bullets": []
+    }
+  ],
+  "sidebar": [
+    "FEE: $15,000–$35,000 FIXED (SCOPE-DEPENDENT)",
+    "TIMELINE: 2–4 WEEKS",
+    "DELIVERABLES: 3, YOURS OUTRIGHT",
+    "DATA INGESTED: NONE. ZERO-PAYLOAD BOUNDARY.",
+    "NEXT STEP: BOOK THE 30-MINUTE DISCOVERY CALL",
+    "RESPONSE PROMISE: ONE BUSINESS DAY"
+  ],
+  "faq": [
+    {
+      "q": "DO YOU NEED ACCESS TO OUR SYSTEMS OR DATA?",
+      "a": "No. The Zero-Payload boundary is architectural, not a courtesy. We review diagrams and inventories, never production payloads or customer data."
+    },
+    {
+      "q": "DO WE HAVE TO BUY THE PLATFORM AFTERWARD?",
+      "a": "No. The audit is complete and self-sufficient. If it points toward a platform deployment, that purchase is made on its own merits, at full price. We do not discount our work to buy our own revenue."
+    },
+    {
+      "q": "WHAT IF OUR AI USE IS STILL EMERGING?",
+      "a": "Earlier is cheaper. The audit run before deployment shapes the architecture; the audit run after deployment documents the exposure you already carry."
+    },
+    {
+      "q": "WHO DELIVERS?",
+      "a": "The engagement is architected and delivered at the principal level by Anthony Leavitt. No rotating bench, no bait-and-switch."
+    }
+  ],
+  "ctas": [
+    "BOOK THE DISCOVERY CALL"
+  ]
+}

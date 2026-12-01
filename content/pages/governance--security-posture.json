@@ -1,0 +1,56 @@
+{
+  "id": "B4B.2",
+  "route": "/governance/security-posture",
+  "title": "SECURITY POSTURE.",
+  "subhead": "ARCHITECTED SO THAT TRUST IS NEVER THE CONTROL.",
+  "status": "",
+  "failure": "",
+  "lead": [
+    "Our buyers are security professionals, so this page is written to their standard: what the architecture guarantees, what it cannot, and what we deliberately never hold."
+  ],
+  "sections": [
+    {
+      "label": "THE POSTURE",
+      "title": "THE FOUR COMMITMENTS",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "CUSTODIAL-LIABILITY SEPARATION: Institutional workflows and sovereign personal records are architecturally separated; exchanges are mediated through verified compliance and ethical checks. Enterprise and public-sector clients achieve full operational utility without assuming custodial liability for centralized stores of sensitive personal data.",
+        "CRYPTOGRAPHIC INTEGRITY: Evidentiary records are SHA-signed, tamper-resistant, and maintained across a 1,095-day retention window. A record cannot be altered without breaking its seal, and access to it cannot occur without leaving a further trail entry.",
+        "FAIL-CLOSED POSTURE: If an ethical or policy evaluation service becomes unreachable, connected systems degrade safely to a caution state rather than issuing false clearances. A governance layer that fails open is not a governance layer.",
+        "STANDARDS ALIGNMENT: Designed to align with the NIST AI Risk Management Framework (Govern, Map, Measure, Manage), ISO/IEC 42001 AI management-system practices, and HIPAA-aligned architectural controls for health workflows."
+      ]
+    },
+    {
+      "label": "THE ZERO-PAYLOAD BOUNDARY",
+      "title": "THE DATA WE NEVER HOLD",
+      "subhead": "",
+      "paras": [
+        "In every advisory engagement, we ingest no raw customer or patient data: we work from architecture diagrams, tool inventories, model manifests, and policy documents. Engaging us creates no new data liability. This boundary is architectural, not a courtesy, and it is stated in the contract, not just the brochure."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "THE LIMITS",
+      "title": "WHAT WE DO NOT CLAIM",
+      "subhead": "",
+      "paras": [
+        "We do not claim our evidence is self-proving in court. EXFCT provides the authentication foundation for self-authenticating production of regularly conducted activity records; admissibility is argued by your counsel and is case-specific. A vendor that guarantees admissibility is selling past its competence. We state where our guarantees end because that is what makes the guarantees inside that line worth trusting."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "ROUTE",
+      "title": "",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "PUBLIC-SECTOR AND CARRIER REVIEWERS: technical security documentation is available under NDA through the contact route.",
+        "READ THE FULL GOVERNANCE POSTURE"
+      ]
+    }
+  ],
+  "sidebar": [],
+  "faq": [],
+  "ctas": []
+}

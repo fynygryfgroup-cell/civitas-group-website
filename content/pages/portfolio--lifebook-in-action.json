@@ -1,0 +1,66 @@
+{
+  "id": "B2.6",
+  "route": "/portfolio/lifebook-in-action",
+  "title": "LIFEBOOK IN ACTION.",
+  "subhead": "A MAP, NOT A VAULT.",
+  "status": "SCHEDULED, Q1 2027",
+  "failure": "When crisis hits a family or small business, the people left standing cannot find the accounts, documents, or routines.",
+  "lead": [],
+  "sections": [
+    {
+      "label": "THE ARGUMENT",
+      "title": "WHAT PEOPLE ACTUALLY NEED AT 2 A.M.",
+      "subhead": "",
+      "paras": [
+        "Emergency continuity products tend to be sold as vaults: lockboxes of secrets, sealed and stored. But when a medical emergency, sudden incapacity, or loss hits, loved ones do not need secrets. They need a map. LifeBook In Action is that map: a structured continuity guide identifying where critical accounts, legal documents, access instructions, and operational routines reside, and what keeps a household or small business running while the person who ran it cannot."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "WHAT IT MAPS",
+      "title": "WHAT THE MAP COVERS",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "ACCOUNTS AND ACCESS: Where the essential accounts live, and how authorized people reach them.",
+        "DOCUMENTS: Wills, powers of attorney, insurance policies, titles: where they are, and who can act on them.",
+        "INSTRUCTIONS AND WISHES: What the person wanted said and done, written down before stress decides otherwise.",
+        "OPERATIONAL ROUTINES: The recurring payments, schedules, and vendor relationships that quietly hold a household or small business together."
+      ]
+    },
+    {
+      "label": "WHO IT IS FOR",
+      "title": "WHO IT IS BUILT FOR",
+      "subhead": "",
+      "paras": [
+        "Families planning for the emergency they hope never arrives. Eldercare networks arranging continuity for residents and their relatives. Small businesses whose continuity plan is a person."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "ONE SCENARIO",
+      "title": "THE WEEK THE HOUSEHOLD KEPT RUNNING",
+      "subhead": "",
+      "paras": [
+        "A sole operator is hospitalized for three weeks. Because the LifeBook map exists, the family knows which invoices run on autopay, which vendor to call about the delivery schedule, where the insurance policy sits, and who holds authority. The business does not fail while the person recovers. That is the entire product."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "BATCH 2 CROSS-CUTTING NOTES",
+      "title": "",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "Every page ends in exactly one funnel CTA; Registry and Heart carry two links (explore the product site, engage commercially) because their products have live destinations.",
+        "No pricing, no tier names, no calendar dates beyond Q1 2027 status labels.",
+        "Each page's scenario is deliberately the soft-persuasion kind (the map, the tablet, the shift that held) because product pages earn trust by showing the product inside a life, not by listing features louder."
+      ]
+    }
+  ],
+  "sidebar": [],
+  "faq": [],
+  "ctas": [
+    "FOR FAMILIES, CARE NETWORKS, AND INSTITUTIONS, START AN INQUIRY"
+  ]
+}

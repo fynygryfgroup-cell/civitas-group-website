@@ -1,0 +1,55 @@
+{
+  "id": "B3.2",
+  "route": "/industries/financial-services",
+  "title": "FINANCIAL SERVICES & INSURANCE.",
+  "subhead": "THE MODEL WAS COMPLIANT AT THE GATEWAY. THE AGENT WRAPPED AROUND IT WAS NOT.",
+  "status": "",
+  "failure": "",
+  "lead": [],
+  "sections": [
+    {
+      "label": "THE STATUTORY FRAME",
+      "title": "WHAT ALREADY APPLIES TO YOU",
+      "subhead": "",
+      "paras": [
+        "Underwriting models, claims automation, fraud pipelines, and advisory agents increasingly make or shape decisions about individuals, and the statutory frame has been moving for some time: GLBA privacy obligations, GDPR Article 22 restrictions on solely automated decisions, state transparency statutes for insurance and AI, emerging state AI insurance statutes, and regulator expectations that model risk management extend to the systems around the model. The pattern we find in audit after audit is structural, not incidental: the underwriting model was compliant at the gateway, and the agent wrapped around it was not."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "THE EXPOSURE PATTERNS",
+      "title": "WHY A COMPLIANT REQUEST CAN TRIGGER A NON-COMPLIANT ACTION",
+      "subhead": "",
+      "paras": [
+        "The exposure is not the model. It is the autonomy wrapped around the model."
+      ],
+      "bullets": [
+        "CLEARANCE-CLASS: A compliant request enters the system, and the response carries regulated content to the wrong party or channel, a decision notice that omits what the statute requires, an explanation obligation discharged by silence. The gateway check passed. The transmission failed.",
+        "TRIBUNAL-CLASS: An agent with write access to policy administration, claims, or disbursement systems executes a state change no human approved: a coverage modification, a payment, a data pull that qualifies as a solely automated decision under Article 22 because no human sat between the plan and the execution."
+      ]
+    },
+    {
+      "label": "WHAT THE AUDIT LOOKS LIKE HERE",
+      "title": "AN EXPOSURE AUDIT, FINANCIAL SERVICES PROFILE",
+      "subhead": "",
+      "paras": [
+        "We map your decisioning surface end to end: where decisions are made, where they are communicated, and where agents hold write or disbursement access. The Statutory Exposure Matrix separates your duties by role, builder, deployer, decision-maker, producer of notices, and the Runtime Risk Map isolates every execution path where a solely automated decision can occur without a documented human gate. The readout demonstrates your profile: a non-compliant disbursement attempt halted pre-execution by TRIBUNAL, with the approval state sealed."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "ONE SCENARIO",
+      "title": "THE CLAIM THE AGENT CLOSED",
+      "subhead": "",
+      "paras": [
+        "A claims-automation agent, tuned for cycle time, closes a claim under its delegated authority threshold, generating a letter the statute requires to contain specific disclosure language, and the letter template the agent selected predates a state rule change. In a monitored deployment, the gap surfaces in a market-conduct exam, reconstructed from logs. In an enforced deployment, the outbound letter is screened in-path against the current policy pack, the missing language halts the transmission, and the drift event is already logged in the Registry. The exam asks a question you answer that afternoon."
+      ],
+      "bullets": []
+    }
+  ],
+  "sidebar": [],
+  "faq": [],
+  "ctas": [
+    "SCHEDULE AN EXPOSURE AUDIT DISCOVERY CALL (FINANCIAL SERVICES PROFILE)"
+  ]
+}

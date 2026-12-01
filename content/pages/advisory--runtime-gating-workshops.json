@@ -1,0 +1,90 @@
+{
+  "id": "B4A.2",
+  "route": "/advisory/runtime-gating-workshops",
+  "title": "RUNTIME GATING WORKSHOPS.",
+  "subhead": "THE GUARDRAILS GO WHERE YOUR AGENTS ACTUALLY RUN.",
+  "status": "",
+  "failure": "",
+  "lead": [
+    "Most AI governance is bolted on from the outside: monitoring dashboards, periodic audits, post-hoc review. The failure happens inside the runtime loop, in the milliseconds between an agent's decision and its tool call, its database mutation, its outbound transmission. This workshop embeds gating directly inside that loop, outside the model's context window, so the action is inspected before it executes, not explained after it fails."
+  ],
+  "sections": [
+    {
+      "label": "THE TRIGGER",
+      "title": "WHY TEAMS CALL US FOR THIS",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "Your multi-agent workflow is heading to production and the only control is the model's own good behavior.",
+        "A security review asked who stops an agent from calling an unapproved API, and the architecture had no answer.",
+        "Someone demonstrated prompt injection, and the room went quiet.",
+        "You have platform enforcement and need the runtime hooks placed correctly, by people who placed them before."
+      ]
+    },
+    {
+      "label": "WHAT WE DO",
+      "title": "THE WORKSHOP, END TO END",
+      "subhead": "",
+      "paras": [
+        "Session 1 — ARCHITECTURE MAPPING (HALF DAY): Your agent runtime, on the whiteboard: every tool call, database write, memory modification, and external transmission, with the failure cost at each point. We identify the enforcement points where a gate sees the action before it commits.",
+        "Session 2 — SDK INTEGRATION (FULL DAY): Hands-on, in your sandbox. Runtime gating hooks placed outside the model's context window, where the model cannot argue with them. Boundary screening wired for outbound transmissions. Fail-closed defaults set.",
+        "Session 3 — ESCALATION DESIGN (HALF DAY): The incident runbook: what fails closed, who gets the alert, what the human approval gate looks like at 2 a.m., and how every gated event is sealed into the evidentiary record."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "WHAT YOU RECEIVE",
+      "title": "THREE DELIVERABLES, YOURS OUTRIGHT",
+      "subhead": "",
+      "paras": [
+        "No credits, no discounts, no bundling against other offerings. The workshop is priced on its own scope and delivered at full value."
+      ],
+      "bullets": [
+        "REFERENCE RUNTIME ARCHITECTURE: The SDK integration blueprint for your stack, enforcement points marked, versioned for your build.",
+        "STAGING DEPLOYMENT: Screened transmissions and gated actions running in your sandbox, demonstrated against your own scenarios.",
+        "FAIL-CLOSED ESCALATION RUNBOOK: The incident procedure your on-call actually follows, with approval gates and evidentiary sealing built in."
+      ]
+    },
+    {
+      "label": "FAQ",
+      "title": "STRAIGHT ANSWERS",
+      "subhead": "",
+      "paras": [],
+      "bullets": []
+    },
+    {
+      "label": "FINAL CTA",
+      "title": "THE OUTLINE IS THE PROPOSAL",
+      "subhead": "",
+      "paras": [
+        "Request the workshop outline and you will receive the session structure, the deliverables, and the scoping questions. If your runtime is not ready for gating, the outline will make that clear too."
+      ],
+      "bullets": []
+    }
+  ],
+  "sidebar": [
+    "FEE: STANDALONE ARCHITECTURE SPRINT, QUOTED PER SCOPE",
+    "TIMELINE: 2–3 WEEKS, THREE SESSIONS",
+    "DELIVERABLES: 3, YOURS OUTRIGHT",
+    "DATA INGESTED: NONE. ZERO-PAYLOAD BOUNDARY. SANDBOX WORK ONLY.",
+    "NEXT STEP: REQUEST THE WORKSHOP OUTLINE",
+    "RESPONSE PROMISE: ONE BUSINESS DAY"
+  ],
+  "faq": [
+    {
+      "q": "DOES THIS GATE EVERY MODEL WE RUN?",
+      "a": "The gate sits at the action layer, not inside any model, so it covers every agent that acts through your runtime regardless of the model behind it."
+    },
+    {
+      "q": "WHAT IF WE DO NOT RUN YOUR PLATFORM?",
+      "a": "The workshop stands alone. The architecture you leave with specifies where enforcement attaches; what you license to enforce there is a separate decision at full price."
+    },
+    {
+      "q": "WHY OUTSIDE THE CONTEXT WINDOW?",
+      "a": "Because anything inside the prompt is a suggestion to the model. Anything outside it is a control. We sell controls."
+    }
+  ],
+  "ctas": [
+    "REQUEST THE WORKSHOP OUTLINE"
+  ]
+}

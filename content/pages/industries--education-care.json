@@ -1,0 +1,57 @@
+{
+  "id": "B3.4",
+  "route": "/industries/education-care",
+  "title": "EDUCATION & CARE ORGANIZATIONS.",
+  "subhead": "TWO EXPOSURES, ONE HOUSE: GOVERN THE SYSTEMS, CARE FOR THE PEOPLE.",
+  "status": "",
+  "failure": "",
+  "lead": [],
+  "sections": [
+    {
+      "label": "THE STATUTORY FRAME",
+      "title": "WHAT ALREADY APPLIES TO YOU",
+      "subhead": "",
+      "paras": [
+        "Schools, eldercare operators, and care networks carry a dual exposure the standard enterprise playbook does not cover. On the institutional side, AI systems touching student records, resident data, and family communications attract education privacy statutes, state AI transparency duties for tools used with minors, and eldercare data rules, all while the sector's procurement capacity for governance is thinnest exactly where the populations are most protected. On the human side, the workforce absorbing all of this, teachers, aides, nurses, caregivers, runs on boundary health and burnout reserves that are already depleted."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "THE TWO-SIDED PROGRAM",
+      "title": "WHAT CIVITAS GROUP SERVES HERE",
+      "subhead": "",
+      "paras": [
+        "An institution that enforces boundaries on its AI and none on itself is performing governance, not practicing it. This vertical is where that sentence becomes visible every single day."
+      ],
+      "bullets": [
+        "THE GOVERNANCE SIDE: Boundary architecture for AI systems touching student and resident data, screening at the boundary (CLEARANCE-class), gating of automated actions that affect students, residents, and families (TRIBUNAL-class), and records that survive the scrutiny horizon (RECORD). Sized to institutional reality: this is the sector where right-sized governance matters most, because the alternative is governance theater at enterprise prices or no governance at all.",
+        "THE HUMAN SIDE: SANA's trauma-informed boundary and burnout-prevention curricula for the teams holding the line, delivered per-cohort with facilitator certification, from Q1 2027. Pilot scoping is open now."
+      ]
+    },
+    {
+      "label": "ONE SCENARIO",
+      "title": "THE CLASSROOM ASSISTANT AND THE RECORD IT KEPT",
+      "subhead": "",
+      "paras": [
+        "A district deploys a tutoring and communication assistant across its middle schools. A parent asks, eight months in, what the system told their child, what data it saw, and who approved its communications. The district with a governed deployment answers from a sealed record: what was screened, what was halted, what the human gates approved, under which policy version, all within the retention window. The district with a monitoring deployment tells the parent it is looking into it. The difference between those two answers is why this vertical exists in our portfolio."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "BATCH 3 CROSS-CUTTING NOTES",
+      "title": "",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "Every scenario ends on the governed/unenforced contrast in one sentence: same system, same evening, different world. The pattern is deliberate; by the fourth page the reader hears it coming, which is itself persuasion.",
+        "No statute is named where the deck cannot cite the provision from the Registry; statute deep pages wait for real decompositions (Section C-2 rule).",
+        "Each page carries exactly one funnel CTA except Public Sector, which carries the two-step path (Briefing first, Audit second) and the documentation route."
+      ]
+    }
+  ],
+  "sidebar": [],
+  "faq": [],
+  "ctas": [
+    "SCOPE AN INSTITUTIONAL PROGRAM (GOVERNANCE, SANA, OR BOTH)"
+  ]
+}
