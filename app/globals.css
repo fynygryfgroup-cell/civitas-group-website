@@ -240,3 +240,49 @@ input, textarea { font-weight: 300; }
   .cg-family-item { justify-content: flex-start; padding: 0.9rem 0; width: 100%; }
   .cg-family-card { bottom: auto; left: auto; margin-bottom: 1rem; position: static; transform: none; width: auto; }
 }
+
+/* Scenario library and shareable intros. */
+.cg-scenario-links { list-style: none; margin: 2rem 0 0; padding: 0; }
+.cg-scenario-links li { border-top: 1px solid var(--cg-divider); padding: 1.5rem 0; }
+.cg-scenario-links .cg-link { font-size: 13px; font-weight: 400; letter-spacing: 0.12em; text-transform: uppercase; }
+.cg-share-line { border-left: 4px solid var(--cg-copper); font-size: 1.25rem; font-weight: 200; line-height: 1.6; margin: 0 auto; max-width: 720px; padding: 0.5rem 0 0.5rem 1.5rem; text-align: left; }
+
+/* Exposure self-assessment. */
+.cg-assess { margin: 0 auto; max-width: 760px; }
+.cg-assess-bar { background: var(--cg-divider); height: 2px; margin: 1rem 0 2rem; }
+.cg-assess-bar span { background: var(--cg-copper); display: block; height: 100%; transition: width 200ms ease-in-out; }
+.cg-assess-options { display: grid; gap: 0.75rem; margin-top: 2rem; }
+.cg-assess-option { background: none; border: 1px solid var(--cg-divider); color: var(--cg-text); font: inherit; font-size: 12px; font-weight: 400; letter-spacing: 0.12em; padding: 1rem 1.25rem; text-align: left; text-transform: uppercase; transition: border-color 200ms ease-in-out, color 200ms ease-in-out; }
+.cg-assess-option:hover, .cg-assess-option:focus-visible, .cg-assess-option[aria-pressed="true"] { border-color: var(--cg-copper); color: var(--cg-accent-text); outline: none; }
+.cg-assess-back { margin-top: 2rem; }
+.cg-bands { list-style: none; margin: 2rem 0; padding: 0; text-align: left; }
+.cg-bands li { border-top: 1px solid var(--cg-divider); opacity: 0.55; padding: 1rem 0; }
+.cg-bands li[data-current] { opacity: 1; }
+.cg-bands .cg-key { display: block; margin-bottom: 0.35rem; }
+
+/* Tabs (industries, explorer cards). */
+.cg-tabpanel { padding-top: 2rem; text-align: left; }
+.cg-tabset[data-small] .cg-tab { font-size: 9px; padding: 0.5rem 0.75rem; }
+.cg-tabset[data-small] .cg-tabpanel { padding-top: 1rem; }
+
+/* Method layered diagram. */
+.cg-layers { display: grid; gap: 0.5rem; margin: 2rem auto 0; max-width: 900px; }
+.cg-layer { border: 1px solid var(--cg-divider); border-left: 4px solid var(--cg-copper); }
+.cg-layer[data-layer="exchange"] { border-left-color: var(--cg-horizon-light); margin: 0 1.5rem; }
+.cg-layer[data-layer="floor"] { border-left-color: var(--cg-steel-light); }
+.cg-layer-head { align-items: center; background: none; border: 0; color: var(--cg-text); display: grid; font: inherit; gap: 1rem; grid-template-columns: minmax(0, 1fr) auto 1rem; padding: 1.5rem; text-align: left; width: 100%; }
+.cg-layer-head:hover, .cg-layer-head:focus-visible, .cg-layer[data-open] .cg-layer-head { color: var(--cg-accent-text); outline: none; }
+.cg-layer-name { font-size: 1.25rem; font-weight: 100; letter-spacing: 0.12em; text-transform: uppercase; }
+.cg-layer-tag { color: var(--cg-steel-light); font-size: 10px; font-weight: 400; letter-spacing: 0.16em; text-transform: uppercase; }
+.cg-layer-body { padding: 0 1.5rem 1.5rem; text-align: left; }
+@media (max-width: 767px) { .cg-layer[data-layer="exchange"] { margin: 0; } .cg-layer-head { grid-template-columns: minmax(0, 1fr) 1rem; } .cg-layer-tag { display: none; } }
+
+/* Portfolio explorer. */
+.cg-explorer { text-align: center; }
+.cg-filter { align-items: center; display: flex; flex-wrap: wrap; gap: 0.5rem; justify-content: center; margin-bottom: 1rem; }
+.cg-filter-label { color: var(--cg-accent-text); font-size: 10px; font-weight: 400; letter-spacing: 0.2em; margin-right: 0.5rem; text-transform: uppercase; width: 100%; }
+.cg-filter-chip { background: none; border: 1px solid var(--cg-divider); color: var(--cg-text); font: inherit; font-size: 10px; font-weight: 400; letter-spacing: 0.12em; padding: 0.5rem 0.9rem; text-transform: uppercase; transition: border-color 200ms ease-in-out, color 200ms ease-in-out; }
+.cg-filter-chip:hover, .cg-filter-chip:focus-visible { border-color: var(--cg-copper); outline: none; }
+.cg-filter-chip[aria-pressed="true"] { background: var(--cg-copper); border-color: var(--cg-copper); color: var(--cg-ink); }
+.cg-explorer-count { margin: 1.5rem 0 2rem; }
+.cg-explorer-reset { background: none; border-width: 0 0 1px; font: inherit; padding: 0; }

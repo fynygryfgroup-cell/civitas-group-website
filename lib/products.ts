@@ -1,6 +1,5 @@
 import extras from '@/content/deck-extras.json'
-import registry from '@/content/pages/portfolio--regulation-registry.json'
-import { EXFCT_URL, type ChipId } from './brand'
+import { EXFCT_URL, REGISTRY_URL, type ChipId } from './brand'
 
 export interface FamilyProduct {
   name: string
@@ -20,18 +19,15 @@ const popup = (name: string) => {
   return { status: p.status, failure: p.body.slice(0, k + 1), body: p.body.slice(k + 2) }
 }
 
-const firstSentences = (s: string, n: number) => s.split(/(?<=\.)\s+/).slice(0, n).join(' ')
-
-/** Deck F-1: launch order. regregistry.com is not serving yet, so the Registry opens a card. */
+/** Deck F-1: launch order. The Registry's live property is regulation-registry.com (regregistry.com does not resolve). */
 export const PRODUCT_FAMILY: FamilyProduct[] = [
   { name: 'EXFCT Platform', chip: 'exfct', page: '/portfolio/exfct', site: EXFCT_URL, status: 'LIVE' },
   {
     name: 'Regulation Registry',
     chip: 'registry',
     page: '/portfolio/regulation-registry',
+    site: REGISTRY_URL,
     status: 'LIVE',
-    failure: registry.failure,
-    body: firstSentences(registry.sections[0].paras[0], 2),
   },
   { name: 'CIVITAS HEART', chip: 'heart', page: '/portfolio/civitas-heart', site: 'https://civitasheart.com', status: 'LIVE' },
   { name: 'COMPASS', chip: 'compass', page: '/portfolio/compass', status: 'IN DEVELOPMENT', ...popup('COMPASS') },

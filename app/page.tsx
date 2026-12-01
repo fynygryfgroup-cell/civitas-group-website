@@ -33,6 +33,11 @@ export default function HomePage() {
       ctas={[{ label: 'Request an Executive Briefing', href: '/contact?route=advisory' }]}
       secondaryCta={{ label: 'Explore the EXFCT Platform', href: EXFCT_URL }}
     >
+      <Block id="flagship" eyebrow="The Flagship" title="EXFCT" tagline="The platform behind the practice.">
+        <Paras items={['CIVITAS GROUP builds and advises. EXFCT is what we build: the compliance and evidentiary platform our engagements are built around, running in production today. RECORD seals tamper-resistant evidentiary dossiers. CLEARANCE halts non-compliant transmissions in-path. TRIBUNAL gates autonomous agent actions before execution.']} />
+        <CtaRow ctas={[{ label: 'Explore EXFCT ↗', href: EXFCT_URL }, { label: 'Learn the Premise', href: '/portfolio/exfct' }]} />
+      </Block>
+
       <Block id="wound" title="If Your AI Makes a Mistake at 2 A.M., Who Stopped It?">
         <Paras items={['The uncomfortable answer for most organizations is: the log file. A monitoring dashboard tells your General Counsel what the agent did, including the transaction it should never have executed, the record it should never have read, the disclosure it should never have made. Evidence of failure is not prevention of failure.']} />
         <Bullets

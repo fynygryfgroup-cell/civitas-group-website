@@ -36,10 +36,11 @@ export function ctaFor(text: string, route = ''): Cta {
   const label = text.replace(/\s*\((?:exfct|regregistry|civitasheart)\.com\)\s*/i, ' ').replace(/\s*↗\s*/, '').trim()
   const t = text.toUpperCase()
   if (t.includes('EXFCT.COM')) return { label: `${label} ↗`, href: 'https://exfct.com' }
+  if (t.includes('REGREGISTRY.COM')) return { label: `${label} ↗`, href: 'https://regulation-registry.com' }
   if (t.includes('CIVITASHEART.COM')) return { label: `${label} ↗`, href: 'https://civitasheart.com' }
   if (t.includes('EXECUTIVE BRIEFING') && !t.includes('CALL')) return { label, href: '/advisory/executive-briefings' }
   if (t.includes('LEARN THE PREMISE')) return { label, href: '/portfolio/exfct' }
-  if (/PUBLIC.SECTOR|AGENCY/.test(t) || route.includes('public-sector')) return { label, href: '/contact?route=agency#start-inquiry' }
+  if (/PUBLIC.SECTOR|AGENCY/.test(t) || route.includes('public-sector')) return { label, href: '/contact?route=public-sector#start-inquiry' }
   if (/LICENS|DESIGN-PARTNER|INTEGRATION|ENTERPRISE/.test(t)) return { label, href: '/contact?route=enterprise#start-inquiry' }
   return { label, href: '/contact?route=advisory#start-inquiry' }
 }
@@ -62,7 +63,7 @@ function Sidebar({ items }: { items: string[] }) {
 
 export default function DeckPage({ page }: { page: DeckPageData }) {
   const pillar = PILLAR[page.route.split('/')[1]]
-  const ctas = page.ctas.filter((c) => !/regregistry\.com/i.test(c)).map((c) => ctaFor(c, page.route))
+  const ctas = page.ctas.map((c) => ctaFor(c, page.route))
   return (
     <PageLayout
       eyebrow={pillar?.label}

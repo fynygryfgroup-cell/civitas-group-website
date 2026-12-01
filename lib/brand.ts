@@ -33,6 +33,7 @@ export const ASSETS = {
 } as const
 
 export const EXFCT_URL = 'https://exfct.com'
+export const REGISTRY_URL = 'https://regulation-registry.com'
 
 export const LEGAL = {
   company: 'CIVITAS GROUP LLC',

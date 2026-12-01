@@ -4,7 +4,7 @@ import { readdirSync, readFileSync, statSync } from 'node:fs'
 import { join, relative } from 'node:path'
 
 const ROOT = process.argv[2] ?? process.cwd()
-const SKIP = new Set(['node_modules', '.next', 'out', '.git', '.wrangler', 'package-lock.json'])
+const SKIP = new Set(['node_modules', '.next', 'out', '.git', '.wrangler', 'package-lock.json', 'private'])
 const j = (...p) => p.join('')
 
 const RULES = [

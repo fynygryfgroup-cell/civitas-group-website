@@ -1,5 +1,6 @@
 import type { Metadata } from 'next'
 import PageLayout from '@/components/PageLayout'
+import LayerDiagram from '@/components/LayerDiagram'
 import { Block, CtaRow, Paras } from '@/components/ui'
 
 export const metadata: Metadata = { title: 'Method' }
@@ -12,10 +13,27 @@ const SECTIONS = [
   { id: 'proof', title: 'Records That Survive Scrutiny by Construction', body: 'Every governed decision, screened transmission, gated tool call, human approval, ethical verdict, is sealed into a SHA-signed, tamper-resistant record maintained across a 1,095-day retention window, aligned with NIST AI RMF and ISO/IEC 42001 practices. We are explicit about the limits, because our buyers are: EXFCT provides the authentication foundation; it does not guarantee admissibility, and the legal argument remains with your counsel, case by case. Vendors who promise admissibility in marketing copy have not been through discovery.' },
 ]
 
+const LAYER_IDS = ['floor', 'exchange', 'ceiling']
+const pick = (id: string) => {
+  const s = SECTIONS.find((x) => x.id === id)!
+  return { title: s.title, body: s.body }
+}
+
 export default function MethodPage() {
   return (
     <PageLayout eyebrow="Method" title="THE METHOD." subhead="Floor, ceiling, and controlled exchange.">
-      {SECTIONS.map((s) => (
+      <section>
+        <h2 className="cg-header-lg">Three Layers, One Architecture</h2>
+        <p className="cg-body-md">Open each layer to see what it does.</p>
+        <LayerDiagram
+          layers={[
+            { id: 'ceiling', name: 'Ceiling', tag: 'CIVITAS HEART', ...pick('ceiling') },
+            { id: 'exchange', name: 'Exchange', tag: 'Custodial-liability separation', ...pick('exchange') },
+            { id: 'floor', name: 'Floor', tag: 'Regulation Registry', ...pick('floor') },
+          ]}
+        />
+      </section>
+      {SECTIONS.filter((s) => !LAYER_IDS.includes(s.id)).map((s) => (
         <Block key={s.id} id={s.id} title={s.title}>
           <Paras items={[s.body]} />
         </Block>
