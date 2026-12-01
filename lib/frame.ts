@@ -1,13 +1,16 @@
-// Canonical Prague frame dimensions (px). Every fixed chrome surface derives
+// Corporate frame dimensions (px). Every fixed chrome surface derives
 // its geometry from these constants so the frame can never drift out of spec.
 export const FRAME = {
-  top: 96,
-  bottom: 120,
-  /** Bottom bar collapses below the desktop breakpoint. */
+  top: 72,
+  /** Lower bar: 1in, wordmark capped at 0.75in. Collapses below the desktop breakpoint. */
+  bottom: 96,
   bottomMobile: 64,
-  /** Rails and sub-bar are the spec dimensions reduced by 25%. */
+  /** Sub-brand (product family) bar directly above the lower bar. */
+  brandBar: 40,
+  brandBarMobile: 36,
   left: 54,
   right: 54,
+  /** Navigation bar under the top bar. */
   subBar: 36,
   /** Rail buttons are identical on both sides: seven slots of equal height. */
   railSlots: 7,

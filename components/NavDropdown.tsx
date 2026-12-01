@@ -25,7 +25,7 @@ export default function NavDropdown({ label, sections, align, accordion = false,
   const [fold, setFold] = useState<string | null>(null)
   const ref = useRef<HTMLDivElement>(null)
   const panelId = useId()
-  const hrefs = sections.flatMap((s) => s.links.map((l) => l.href)).filter((h) => !isExternal(h) && h !== '/')
+  const hrefs = sections.flatMap((s) => s.links.flatMap((l) => (l.href ? [l.href] : []))).filter((h) => !isExternal(h) && h !== '/')
   const active = hrefs.some((h) => pathname === h || pathname.startsWith(`${h}/`))
 
   useEffect(() => setOpen(false), [pathname])
@@ -69,8 +69,10 @@ export default function NavDropdown({ label, sections, align, accordion = false,
               )}
               <ul hidden={accordion && s.links.length > 1 && fold !== s.heading}>
                 {s.links.map((l) => (
-                  <li key={l.href} data-group={l.group || undefined}>
-                    {isExternal(l.href) ? (
+                  <li key={l.href ?? l.label} data-group={l.group || undefined}>
+                    {!l.href ? (
+                      <p className="cg-dropdown-group">{l.label}</p>
+                    ) : isExternal(l.href) ? (
                       <a href={l.href} target="_blank" rel="noopener">{l.label}</a>
                     ) : (
                       <Link
@@ -103,7 +105,8 @@ const DROPDOWN_CSS = `
 .cg-dropdown-panel a{display:block;padding:10px 16px;font-size:10px;font-weight:400;letter-spacing:0.12em;text-transform:uppercase;color:#FFFFFF;transition:color 200ms ease-in-out;}
 .cg-dropdown-panel a:hover,.cg-dropdown-panel a:focus-visible,.cg-dropdown-panel a[aria-current]{color:${ACCENT};outline:none;}
 .cg-dropdown-panel li[data-group]{margin-top:8px;border-top:1px solid ${HAIRLINE};}
-.cg-dropdown-panel li[data-group] a{color:${ACCENT};font-size:9px;letter-spacing:0.2em;}
+.cg-dropdown-panel li[data-group] a,.cg-dropdown-group{display:block;padding:10px 16px;font-weight:400;text-transform:uppercase;}
+.cg-dropdown-panel li[data-group] a,.cg-dropdown-group{color:${ACCENT};font-size:9px;letter-spacing:0.2em;}
 .cg-dropdown-panel[data-accordion]{grid-auto-flow:row;min-width:300px;max-height:calc(100vh - 160px);overflow-y:auto;}
 .cg-fold{display:flex;justify-content:space-between;width:100%;background:none;border:0;border-top:1px solid ${HAIRLINE};padding:12px 16px;font:inherit;font-size:9px;font-weight:400;letter-spacing:0.2em;text-transform:uppercase;color:${ACCENT};}
 .cg-dropdown-section:first-child .cg-fold{border-top:0;}
