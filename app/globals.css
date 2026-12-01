@@ -311,3 +311,14 @@ input, textarea { font-weight: 300; }
   .cg-proof { margin: -2.5rem 1rem 0; position: relative; }
   .cg-proof-value { font-size: 2rem; }
 }
+
+/* Legal masters (Privacy, Terms) */
+.cg-legal { margin: 0 auto; max-width: 650px; text-align: left; }
+.cg-legal-meta { color: var(--cg-accent-text); font-size: 11px; font-weight: 400; letter-spacing: 0.14em; margin-bottom: 2.5rem; text-transform: uppercase; }
+.cg-legal-h2 { font-size: 1rem; scroll-margin-top: 130px; font-weight: 200; letter-spacing: 0.12em; line-height: 1.6; margin: 4rem 0 1.5rem; text-transform: uppercase; }
+.cg-legal .cg-body-md { margin-bottom: 1.5rem; overflow-wrap: anywhere; }
+.cg-legal-toc { font-size: 13px; font-weight: 300; line-height: 2; list-style: none; margin: 0 0 2rem; padding: 0; }
+.cg-legal-table { margin: 2rem 0; overflow-x: auto; }
+.cg-legal-table table { border-collapse: collapse; font-size: 12px; font-weight: 300; min-width: 560px; width: 100%; }
+.cg-legal-table th { border-bottom: 1px solid var(--cg-copper); font-weight: 400; letter-spacing: 0.08em; padding: 0.75rem 0.5rem; text-align: left; text-transform: uppercase; }
+.cg-legal-table td { border-bottom: 1px solid var(--cg-divider); padding: 0.75rem 0.5rem; vertical-align: top; }
