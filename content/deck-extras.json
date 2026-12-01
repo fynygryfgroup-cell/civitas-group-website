@@ -41,7 +41,8 @@
     "HEALTHCARE DISCLOSURE": "The disclosure was stopped before it left the building, and the record of the stop existed before the harm could. Same system, same evening, different world.",
     "FINANCIAL SERVICES LETTER": "The letter with the missing statutory language was halted at the boundary. The exam asked a question they answered that afternoon. Same system, same evening, different world.",
     "PUBLIC SECTOR MUTATION": "The unauthorized database mutation never executed; the approval request did. Same system, same evening, different world.",
-    "CARE SETTINGS WORKFLOW": "The draft came back flagged at the boundary instead of leaving with the protected data inside it. Same system, same evening, different world."
+    "CARE SETTINGS WORKFLOW": "The draft came back flagged at the boundary instead of leaving with the protected data inside it. Same system, same evening, different world.",
+    "BOARD QUESTION": "The board asked why the action was allowed; the answer was a sealed record and a named approval, not an incident report. Same system, same evening, different world."
   },
   "assess": {
     "hero": {

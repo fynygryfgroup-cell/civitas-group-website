@@ -44,7 +44,7 @@ export const SCENARIOS: (Scenario & { slug: string; share: string })[] = [
   {
     id: 'board-question',
     slug: 'the-board-question',
-    share: 'That is an answer with a document trail, produced the same morning.',
+    share: extras.share['BOARD QUESTION'],
     time: '09:05',
     title: 'The Board Question',
     setup: 'An audit committee member, having read the morning’s news about a peer organization’s AI incident, asks a direct question: is our AI exposure governed, and can you prove it.',

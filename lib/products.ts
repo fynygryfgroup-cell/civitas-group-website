@@ -1,5 +1,6 @@
 import extras from '@/content/deck-extras.json'
-import { EXFCT_URL, REGISTRY_URL, type ChipId } from './brand'
+import registry from '@/content/pages/portfolio--regulation-registry.json'
+import { EXFCT_URL, type ChipId } from './brand'
 
 export interface FamilyProduct {
   name: string
@@ -26,8 +27,9 @@ export const PRODUCT_FAMILY: FamilyProduct[] = [
     name: 'Regulation Registry',
     chip: 'registry',
     page: '/portfolio/regulation-registry',
-    site: REGISTRY_URL,
     status: 'LIVE',
+    failure: registry.failure,
+    body: registry.sections[0].paras[0].split(/(?<=\.)\s+/).slice(1, 3).join(' '),
   },
   { name: 'CIVITAS HEART', chip: 'heart', page: '/portfolio/civitas-heart', site: 'https://civitasheart.com', status: 'LIVE' },
   { name: 'COMPASS', chip: 'compass', page: '/portfolio/compass', status: 'IN DEVELOPMENT', ...popup('COMPASS') },
