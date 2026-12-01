@@ -1,3 +1,4 @@
+import { checkInquiry } from '../../lib/inquiry-check'
 import { forwardToN8n, type RelayEnv } from '../../lib/relay'
 
 // Same-origin relay for the /contact inquiry form (mirrors rtfct-website
@@ -5,10 +6,6 @@ import { forwardToN8n, type RelayEnv } from '../../lib/relay'
 // connect-src 'self'. Allowlisted paths stop it being an open relay.
 const ALLOWED_PATHS = new Set(['civitas-inquiry'])
 const DEFAULT_PATH = 'civitas-inquiry'
-const REQUIRED = ['org_name', 'contact_name', 'contact_email'] as const
-const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
-
-const text = (v: unknown) => (typeof v === 'string' ? v.trim() : '')
 
 export const onRequest: PagesFunction<RelayEnv> = async ({ request, env }) => {
   if (request.method !== 'POST') {
@@ -31,13 +28,8 @@ export const onRequest: PagesFunction<RelayEnv> = async ({ request, env }) => {
   }
 
   // Mirrors the form's required fields so blank or scripted posts never reach the mailboxes.
-  const missing = REQUIRED.filter((f) => !text(body[f]))
-  if (missing.length) {
-    return Response.json({ ok: false, error: 'missing_fields', fields: missing }, { status: 400 })
-  }
-  if (!EMAIL.test(text(body.contact_email))) {
-    return Response.json({ ok: false, error: 'invalid_email' }, { status: 400 })
-  }
+  const problem = checkInquiry(body)
+  if (problem) return Response.json({ ok: false, ...problem }, { status: 400 })
 
   const { path: _ignored, ...payload } = body
   void _ignored
