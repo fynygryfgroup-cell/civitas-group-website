@@ -21,7 +21,7 @@
       "title": "WHAT IS ALREADY TRUE",
       "subhead": "",
       "paras": [
-        "The Registry is live in production: 4,591 published records across 260 jurisdictions, drawn clause by clause from 331 official publications. Every record carries a citation anchor sealed to the exact bytes the official publisher published: anyone can download those bytes, hash them, and confirm the citation without trusting us. Records are never edited; when law changes, a new record supersedes the old one and every prior version keeps resolving forever. Operative law is decomposed clause by clause in 30 jurisdictions; regulator enforcement decisions, guidance, and official standards mappings are attached to the specific clauses they concern."
+        "The Registry is live in production: 4,591 published records across 260 jurisdictions, drawn clause by clause from 331 official publications. Every record carries a citation anchor sealed to the exact bytes the official publisher published: anyone can download those bytes, hash them, and confirm the citation without trusting us. Records are never edited; when law changes, a new record supersedes the old one and every prior version keeps resolving forever. Operative law is decomposed clause by clause in 30 jurisdictions; regulator enforcement decisions, guidance, and official standards mappings are attached to the specific clauses they concern — 2,395 of the 2,757 such records (87%) are clause-linked today; the remainder are not yet clause-linked."
       ],
       "bullets": []
     },
@@ -59,7 +59,6 @@
   "sidebar": [],
   "faq": [],
   "ctas": [
-    "EXPLORE THE REGISTRY (regregistry.com) ↗",
     "FOR COMMERCIAL LICENSING AND INTEGRATION, START AN INQUIRY"
   ]
 }

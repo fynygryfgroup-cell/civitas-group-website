@@ -37,7 +37,7 @@ export const REGISTRY_URL = 'https://regregistry.com'
 
 export const LEGAL = {
   company: 'CIVITAS GROUP LLC',
-  entityLine: 'CIVITAS GROUP LLC — A Delaware Limited Liability Company and Operating Subsidiary of FYNYGRYF GROUP LLC.',
+  entityLine: 'CIVITAS GROUP LLC is a Delaware limited liability company and operating subsidiary of FYNYGRYF GROUP LLC.',
   copyright: '© 2026 CIVITAS GROUP LLC. All Rights Reserved.',
 } as const
 
