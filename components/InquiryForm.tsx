@@ -1,5 +1,6 @@
 "use client"
 import { useState, type FormEvent } from 'react'
+import { checkInquiry, problemMessage } from '@/lib/inquiry-check'
 
 const SECTORS = ['Healthcare', 'Financial Services', 'Legal', 'Government & Public Sector', 'Technology', 'Other']
 const TRACKS = ['EXFCT (RECORD / CLEARANCE / TRIBUNAL)', 'Regulation Registry', 'CIVITAS HEART', 'Advisory Engagement', 'Partnership']
@@ -18,30 +19,40 @@ export type RouteId = (typeof ROUTES)[number]['id']
 
 export default function InquiryForm({ route, onRouteChange }: { route?: RouteId; onRouteChange?: (r: RouteId) => void }) {
   const [status, setStatus] = useState<Status>('idle')
+  const [errorText, setErrorText] = useState('')
 
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault()
     const data = new FormData(e.currentTarget)
+    const payload = {
+      path: 'civitas-inquiry',
+      inquiry_route: data.get('inquiry_route'),
+      org_name: data.get('org_name'),
+      contact_name: data.get('contact_name'),
+      contact_email: data.get('contact_email'),
+      sector: data.get('sector'),
+      service_track: data.get('service_track'),
+      regulatory_triggers: data.getAll('regulatory_triggers'),
+      timeline: data.get('timeline'),
+      notes: data.get('notes'),
+    }
+    const problem = checkInquiry(payload)
+    if (problem) {
+      setErrorText(problemMessage(problem))
+      setStatus('error')
+      return
+    }
     setStatus('sending')
     try {
       const res = await fetch('/api/inquiry', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          path: 'civitas-inquiry',
-          inquiry_route: data.get('inquiry_route'),
-          org_name: data.get('org_name'),
-          contact_name: data.get('contact_name'),
-          contact_email: data.get('contact_email'),
-          sector: data.get('sector'),
-          service_track: data.get('service_track'),
-          regulatory_triggers: data.getAll('regulatory_triggers'),
-          timeline: data.get('timeline'),
-          notes: data.get('notes'),
-        }),
+        body: JSON.stringify(payload),
       })
+      if (!res.ok) setErrorText(problemMessage(await res.json().catch(() => null)))
       setStatus(res.ok ? 'sent' : 'error')
     } catch {
+      setErrorText(problemMessage(null))
       setStatus('error')
     }
   }
@@ -99,7 +110,7 @@ export default function InquiryForm({ route, onRouteChange }: { route?: RouteId;
 
       {status === 'error' && (
         <p className="cg-card cg-body-sm" role="alert">
-          The inquiry could not be sent. Please try again shortly.
+          {errorText}
         </p>
       )}
 
