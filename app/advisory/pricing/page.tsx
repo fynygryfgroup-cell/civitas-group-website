@@ -1,4 +1,5 @@
 import type { Metadata } from 'next'
+import { Suspense } from 'react'
 import PageLayout from '@/components/PageLayout'
 import PriceConfigurator from '@/components/PriceConfigurator'
 
@@ -14,7 +15,9 @@ export default function Page() {
       inquiryBand={false}
     >
       <section>
-        <PriceConfigurator />
+        <Suspense>
+          <PriceConfigurator />
+        </Suspense>
       </section>
     </PageLayout>
   )

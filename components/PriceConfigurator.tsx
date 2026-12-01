@@ -1,5 +1,6 @@
 "use client"
 import Link from 'next/link'
+import { useSearchParams } from 'next/navigation'
 import { useEffect, useState, type FormEvent } from 'react'
 import { OFFERINGS, activeQuestions, tierIndex, usd, type Offering } from '@/lib/pricing'
 
@@ -13,11 +14,10 @@ export default function PriceConfigurator() {
   const [retainer, setRetainer] = useState<boolean | null>(null)
   const [status, setStatus] = useState<Status>('idle')
 
+  const params = useSearchParams()
   useEffect(() => {
-    const id = new URLSearchParams(window.location.search).get('offering')
-    const o = OFFERINGS.find((x) => x.id === id)
-    if (o) setOffering(o)
-  }, [])
+    reset(OFFERINGS.find((x) => x.id === params.get('offering')) ?? null)
+  }, [params])
 
   function reset(o: Offering | null) {
     setOffering(o)
@@ -44,7 +44,8 @@ export default function PriceConfigurator() {
 
   const questions = activeQuestions(offering, answers)
   const needsAddOn = !!offering.addOn && retainer === null
-  const total = questions.length + (offering.addOn ? 1 : 0)
+  const branching = offering.questions.some((q) => q.when)
+  const total = (branching ? offering.questions : questions).length + (offering.addOn ? 1 : 0)
 
   function answer(i: number) {
     const q = questions[step]
@@ -68,7 +69,7 @@ export default function PriceConfigurator() {
     const n = asking ? step : questions.length
     return (
       <div className="cg-assess">
-        <p className="cg-step-count">{offering.name} · Question {n + 1} of {total}</p>
+        <p className="cg-step-count">{offering.name} · Question {n + 1} of {branching ? 'up to ' : ''}{total}</p>
         <div className="cg-assess-bar" aria-hidden="true"><span style={{ width: `${(n / total) * 100}%` }} /></div>
         <h3 className="cg-header-md" id="price-q">{text}</h3>
         <div className="cg-assess-options" role="group" aria-labelledby="price-q">
