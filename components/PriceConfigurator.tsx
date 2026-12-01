@@ -2,6 +2,7 @@
 import Link from 'next/link'
 import { useSearchParams } from 'next/navigation'
 import { useEffect, useState, type FormEvent } from 'react'
+import { checkInquiry, problemMessage } from '@/lib/inquiry-check'
 import { OFFERINGS, activeQuestions, tierIndex, usd, type Offering } from '@/lib/pricing'
 
 type Status = 'idle' | 'sending' | 'sent' | 'error'
@@ -13,6 +14,7 @@ export default function PriceConfigurator() {
   const [step, setStep] = useState(0)
   const [retainer, setRetainer] = useState<boolean | null>(null)
   const [status, setStatus] = useState<Status>('idle')
+  const [errorText, setErrorText] = useState('')
 
   const params = useSearchParams()
   useEffect(() => {
@@ -103,28 +105,37 @@ export default function PriceConfigurator() {
   async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault()
     const data = new FormData(e.currentTarget)
+    const payload = {
+      path: 'civitas-inquiry',
+      inquiry_route: 'advisory',
+      service_track: 'Advisory Engagement',
+      org_name: data.get('org_name'),
+      contact_name: data.get('contact_name'),
+      contact_email: data.get('contact_email'),
+      timeline: data.get('timeline'),
+      notes: [...summary, '', String(data.get('notes') ?? '')].join('\n').trim(),
+      price_schedule: offering!.schedule,
+      price_tier: tier.name,
+      price_fee: tier.fee,
+      price_retainer_monthly: retainer ? offering!.addOn!.monthly : 0,
+    }
+    const problem = checkInquiry(payload)
+    if (problem) {
+      setErrorText(problemMessage(problem))
+      setStatus('error')
+      return
+    }
     setStatus('sending')
     try {
       const res = await fetch('/api/inquiry', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          path: 'civitas-inquiry',
-          inquiry_route: 'advisory',
-          service_track: 'Advisory Engagement',
-          org_name: data.get('org_name'),
-          contact_name: data.get('contact_name'),
-          contact_email: data.get('contact_email'),
-          timeline: data.get('timeline'),
-          notes: [...summary, '', String(data.get('notes') ?? '')].join('\n').trim(),
-          price_schedule: offering!.schedule,
-          price_tier: tier.name,
-          price_fee: tier.fee,
-          price_retainer_monthly: retainer ? offering!.addOn!.monthly : 0,
-        }),
+        body: JSON.stringify(payload),
       })
+      if (!res.ok) setErrorText(problemMessage(await res.json().catch(() => null)))
       setStatus(res.ok ? 'sent' : 'error')
     } catch {
+      setErrorText(problemMessage(null))
       setStatus('error')
     }
   }
@@ -188,7 +199,7 @@ export default function PriceConfigurator() {
             <span className="cg-field-label">Notes</span>
             <textarea name="notes" rows={4} className="cg-input" placeholder="Context only. No personal, health or production data." />
           </label>
-          {status === 'error' && <p className="cg-card cg-body-sm" role="alert">The request could not be sent. Please try again shortly.</p>}
+          {status === 'error' && <p className="cg-card cg-body-sm" role="alert">{errorText}</p>}
           <button type="submit" className="cg-btn" disabled={status === 'sending'}>{status === 'sending' ? 'Sending…' : `Request the ${usd(tier.fee)} Schedule`}</button>
         </form>
       )}
