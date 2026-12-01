@@ -17,7 +17,9 @@ interface Line {
   image?: { src: string; alt: string; proof: Proof }
 }
 
-// Service pricing appears on this page only.
+// Overview ids that differ from their child route slugs.
+const SLUG: Record<string, string> = { 'policy-packs': 'policy-pack-engineering', 'runtime-gating': 'runtime-gating-workshops' }
+
 const LINES: Line[] = [
   {
     id: 'exposure-audit',
@@ -35,7 +37,7 @@ const LINES: Line[] = [
       'PRIORITIZED REMEDIATION & POLICY PACK BLUEPRINT: The recommended configuration across RECORD, CLEARANCE, and TRIBUNAL, with STANDARD, HYBRID, or BYOP policy packs and CIVITAS HEART thresholds.',
       'HOW THE ENGAGEMENT RUNS: Fixed fee, full value, no discounts and no credits against other offerings. The audit and the platform each stand on their own merits. Under our Zero-Payload boundary we never ingest your raw customer or patient data, only architecture diagrams, tool inventories, model manifests, and policy documents. Engaging us creates no new data liability. It closes with a live readout in which your own statutory profile is configured in our demonstration environment and a non-compliant agent action is halted pre-execution and sealed as an evidentiary record.',
     ],
-    terms: ['Fee: $15,000–$35,000 fixed fee (scope-dependent)', 'Timeline: 2–4 weeks'],
+    terms: ['Fee: $15,000 Standard | $35,000 Enterprise, fixed', 'Timeline: 2–4 weeks'],
     cta: 'Book the Discovery Call (30 Minutes, Qualifying Only)',
   },
   {
@@ -48,7 +50,7 @@ const LINES: Line[] = [
       ['What we do', 'We translate your internal legal guidelines, underwriting rules, or governance charters into deterministic, machine-executable rule sets (HYBRID or BYOP), alongside CIVITAS HEART seven-dimension ethical thresholds.'],
       ['What you receive', 'Custom executable policy packs deployed into CLEARANCE and TRIBUNAL; an escalation and human-in-the-loop approval matrix defining which actions allow, alert, hold, or block; and an evidentiary dossier schema configured to your 1,095-day audit and litigation-readiness requirements.'],
     ],
-    terms: ['Fee: $25,000–$75,000 fixed-scope implementation, plus ongoing monthly Policy Maintenance Retainer'],
+    terms: ['Fee: $25,000 | $50,000 | $75,000 fixed-scope implementation, plus optional $3,500/month Policy Maintenance Retainer'],
     cta: 'Request a Scoping Conversation',
   },
   {
@@ -61,7 +63,7 @@ const LINES: Line[] = [
       ['What we do', 'Hands-on architectural workshops embedding TRIBUNAL SDK hooks inside your agent runtime environment, outside the model’s context window, and structuring Custodial-Liability Separation so your agents can interact with sensitive records without centralizing personal data liability.'],
       ['What you receive', 'A reference runtime architecture and SDK integration blueprint; sandbox and staging deployment of CLEARANCE and TRIBUNAL; and a fail-closed incident escalation runbook.'],
     ],
-    terms: ['Fee: Bundled onboarding for qualifying platform customers, or a standalone architecture sprint quoted per scope'],
+    terms: ['Fee: $20,000 single agent | $45,000 multi-agent standalone sprint; included as onboarding for qualifying platform licensees'],
     cta: 'Request the Workshop Outline',
     image: { src: '/imagery/advisory-runtime-gate.webp', alt: 'Copper blueprint drawing of action streams passing through a checkpoint gate, some halted at it', proof: { value: 'Fail-Closed', label: 'Agent runtime gating' } },
   },
@@ -76,7 +78,7 @@ const LINES: Line[] = [
       ['What we do', 'Executive education and board-level advisory on governing AI beyond trusting the model, covering NIST AI RMF and ISO/IEC 42001 alignment, human-oversight governance charters, and public-sector procurement and evaluation standards. Each briefing pairs a tailored core presentation with a live environment walkthrough and a facilitated 45-minute Governance Tabletop Exercise: leadership walks through a real failure scenario, an autonomous agent attempting an unauthorized database mutation or PHI disclosure, and decides where the approval gates and escalation thresholds belong. That exercise, not the slides, is what boards remember.'],
       ['What you receive', 'Half-day or full-day session; within 48 hours, a customized executive governance summary, a starter Institutional AI Governance Charter Template, and a recommended next-step path.'],
     ],
-    terms: ['Fee: $7,500–$20,000 fixed fee, or quarterly Board Advisory Retainer', 'Formats: Half-Day Executive Intensive | Full-Day Leadership & Technical Alignment'],
+    terms: ['Fee: $7,500 half-day | $15,000 full-day, fixed', 'Formats: Half-Day Executive Intensive | Full-Day Leadership & Technical Alignment'],
     cta: 'Request a Sponsor Alignment Call',
     image: { src: '/imagery/advisory-tabletop.webp', alt: 'An empty boardroom at dusk with a layered architectural model lit on the table', proof: { value: '45 Min', label: 'Governance tabletop exercise' } },
   },
@@ -89,7 +91,7 @@ const LINES: Line[] = [
       ['Who buys it', 'Hospital networks, nursing homes, hospice and behavioral health systems, eldercare operators, and school districts.'],
       ['What we do', 'Cohort-based, trauma-informed boundary and burnout-prevention training, including facilitator certification and an institutional Boundary Practice Playbook.'],
     ],
-    terms: ['Status: Pilot partnerships scoping now; cohort delivery from Q1 2027', 'Fee: Per-cohort / per-facility institutional training contract'],
+    terms: ['Status: Pilot partnerships scoping now; cohort delivery from Q1 2027', 'Fee: $2,500 discovery workshop | $10,000 single facility | $25,000 multi-facility, fixed'],
     cta: 'Open a Pilot Scoping Conversation',
   },
 ]
@@ -131,7 +133,7 @@ export default function AdvisoryPage() {
           <ul className="cg-bullets mt-10">
             {l.terms.map((t) => <li key={t} className="cg-strong">{t}</li>)}
           </ul>
-          <CtaRow ctas={[{ label: l.cta, href: '/contact?route=advisory' }]} />
+          <CtaRow ctas={[{ label: l.cta, href: '/contact?route=advisory' }, { label: 'Price This Engagement', href: `/advisory/pricing?offering=${SLUG[l.id] ?? l.id}` }]} />
         </Block>
       ))}
       <Block id="availability" title="Availability">

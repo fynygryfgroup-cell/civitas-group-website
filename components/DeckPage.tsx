@@ -64,13 +64,14 @@ function Sidebar({ items }: { items: string[] }) {
 export default function DeckPage({ page }: { page: DeckPageData }) {
   const pillar = PILLAR[page.route.split('/')[1]]
   const ctas = page.ctas.map((c) => ctaFor(c, page.route))
+  const priced = page.route.startsWith('/advisory/') ? [{ label: 'Price This Engagement', href: `/advisory/pricing?offering=${page.route.split('/')[2]}`, secondary: true }] : []
   return (
     <PageLayout
       eyebrow={pillar?.label}
       title={page.title}
       subhead={page.subhead}
       lead={page.lead}
-      sidebar={page.sidebar.length ? <div className="cg-sticky"><Sidebar items={page.sidebar} /><CtaRow ctas={ctas.slice(0, 1)} /></div> : undefined}
+      sidebar={page.sidebar.length ? <div className="cg-sticky"><Sidebar items={page.sidebar} /><CtaRow ctas={[...ctas.slice(0, 1), ...priced]} /></div> : undefined}
     >
       {(page.status || page.failure) && (
         <section>
@@ -105,7 +106,7 @@ export default function DeckPage({ page }: { page: DeckPageData }) {
       )}
       {(ctas.length > 0 || pillar) && (
         <section>
-          {ctas.length > 0 && <CtaRow ctas={ctas} />}
+          {ctas.length > 0 && <CtaRow ctas={[...ctas, ...priced]} />}
           {pillar && <p className="cg-body-md cg-backlink"><a href={pillar.href}>Back to {pillar.label}</a></p>}
         </section>
       )}
