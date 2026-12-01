@@ -85,7 +85,8 @@ const BARS_CSS = `
   .cg-bottombar-mark{padding-bottom:8px;}
   .cg-sigil{height:56px;width:56px;}
   .cg-sigil-link{width:74px;height:74px;margin-left:-9px;}
-  .cg-wordmark-img{height:32px;max-width:calc(100vw - 0.1in - 200px);}
+  .cg-bottombar-mark{flex:1 1 auto;min-width:0;}
+  .cg-wordmark-img{height:auto;width:100%;max-width:min(350px, calc(100vw - 0.1in - 200px));max-height:32px;object-fit:contain;object-position:left bottom;}
   .cg-site-footer{flex:none;gap:1px;padding:6px 0 4px;}
   .cg-site-footer-links{flex-wrap:nowrap;gap:0 10px;}
   .cg-site-footer-links a,.cg-site-footer-ip{font-size:7px;}
