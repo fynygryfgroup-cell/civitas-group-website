@@ -16,8 +16,8 @@ export const CIVITAS = {
   groundworkGreen: '#4E7F57',
 } as const
 
-export const BASE = CIVITAS.bedrock
-export const FIELD = CIVITAS.bedrock
+export const BASE = CIVITAS.horizonBlue
+export const FIELD = CIVITAS.horizonBlue
 export const TEXT = CIVITAS.concourse
 export const ACCENT = CIVITAS.gridCopper
 
