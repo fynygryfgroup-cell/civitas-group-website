@@ -315,7 +315,7 @@ input, textarea { font-weight: 300; }
 /* Legal masters (Privacy, Terms) */
 .cg-legal { margin: 0 auto; max-width: 650px; text-align: left; }
 .cg-legal-meta { color: var(--cg-accent-text); font-size: 11px; font-weight: 400; letter-spacing: 0.14em; margin-bottom: 2.5rem; text-transform: uppercase; }
-.cg-legal-h2 { font-size: 1rem; font-weight: 200; letter-spacing: 0.12em; line-height: 1.6; margin: 4rem 0 1.5rem; text-transform: uppercase; }
+.cg-legal-h2 { font-size: 1rem; scroll-margin-top: 130px; font-weight: 200; letter-spacing: 0.12em; line-height: 1.6; margin: 4rem 0 1.5rem; text-transform: uppercase; }
 .cg-legal .cg-body-md { margin-bottom: 1.5rem; overflow-wrap: anywhere; }
 .cg-legal-toc { font-size: 13px; font-weight: 300; line-height: 2; list-style: none; margin: 0 0 2rem; padding: 0; }
 .cg-legal-table { margin: 2rem 0; overflow-x: auto; }
