@@ -1,6 +1,7 @@
 import PageLayout from '@/components/PageLayout'
 import { Block, Bullets, CtaRow, Grid, Paras } from '@/components/ui'
 import { EXFCT_URL } from '@/lib/brand'
+import { ImageBand, MediaRow } from '@/components/Imagery'
 
 const COMMITMENTS = [
   {
@@ -33,13 +34,21 @@ export default function HomePage() {
       ctas={[{ label: 'Request an Executive Briefing', href: '/contact?route=advisory' }]}
       secondaryCta={{ label: 'Explore the EXFCT Platform', href: EXFCT_URL }}
     >
+      <ImageBand
+        src="/imagery/home-hero-gate.webp"
+        alt="An ancient stone gateway with a copper lattice gate, standing against a navy dusk sky"
+        proof={{ value: 'Zero', label: 'Personal payloads retained' }}
+      />
+
       <Block id="flagship" eyebrow="The Flagship" title="EXFCT" tagline="The platform behind the practice.">
         <Paras items={['CIVITAS GROUP builds and advises. EXFCT is what we build: the compliance and evidentiary platform our engagements are built around, running in production today. RECORD seals tamper-resistant evidentiary dossiers. CLEARANCE halts non-compliant transmissions in-path. TRIBUNAL gates autonomous agent actions before execution.']} />
         <CtaRow ctas={[{ label: 'Explore EXFCT ↗', href: EXFCT_URL }, { label: 'Learn the Premise', href: '/portfolio/exfct' }]} />
       </Block>
 
       <Block id="wound" title="If Your AI Makes a Mistake at 2 A.M., Who Stopped It?">
-        <Paras items={['The uncomfortable answer for most organizations is: the log file. A monitoring dashboard tells your General Counsel what the agent did, including the transaction it should never have executed, the record it should never have read, the disclosure it should never have made. Evidence of failure is not prevention of failure.']} />
+        <MediaRow src="/imagery/home-halt-line.webp" alt="Copper line drawing of a single action path stopped against a barrier in the small hours">
+          <Paras items={['The uncomfortable answer for most organizations is: the log file. A monitoring dashboard tells your General Counsel what the agent did, including the transaction it should never have executed, the record it should never have read, the disclosure it should never have made. Evidence of failure is not prevention of failure.']} />
+        </MediaRow>
         <Bullets
           items={[
             'If your organization runs AI agents with write access to production systems, you are already carrying runtime risk that no policy document addresses.',
@@ -54,6 +63,12 @@ export default function HomePage() {
       </Block>
 
       <Block id="architecture" title="One Architecture. Layered Protection.">
+        <ImageBand
+          src="/imagery/home-layers.webp"
+          alt="Copper blueprint drawing of three stacked planes joined by vertical conduits"
+          proof={{ value: '3 Layers', label: 'Legal floor · Enforcement · Ethical ceiling' }}
+          side="right"
+        />
         <Paras items={['CIVITAS GROUP delivers an integrated suite of governance products and human-centered programs built on a shared boundary-evaluation architecture:']} />
         <Bullets
           items={[
@@ -82,6 +97,11 @@ export default function HomePage() {
       </Block>
 
       <Block id="institution" title="Institutional Governance & Independence">
+        <ImageBand
+          src="/imagery/home-bridge.webp"
+          alt="A long ancient stone bridge with copper inlay lines crossing a river at dusk"
+          proof={{ value: 'Veto', label: 'CATALYST LP binding ethical veto' }}
+        />
         <Paras items={['CIVITAS GROUP LLC is a Delaware limited liability company and thematic category leader within the FYNYGRYF GROUP LLC ecosystem. Our ethical standards are published openly by our sister mission entity, Civitas Heart, and protected against our own commercial pressure by CATALYST LP, an independent oversight entity holding permanent advisory board representation and binding Special Ethical Veto Power. The governance we sell to you is the governance we submit to ourselves.']} />
         <CtaRow ctas={[{ label: 'Governance & Trust', href: '/governance' }]} />
       </Block>

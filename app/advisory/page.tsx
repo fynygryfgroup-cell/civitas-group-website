@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 import PageLayout from '@/components/PageLayout'
 import { Block, Bullets, CtaRow, Paras, StatusBadge } from '@/components/ui'
+import { ImageBand, type Proof } from '@/components/Imagery'
 
 export const metadata: Metadata = { title: 'Advisory' }
 
@@ -13,6 +14,7 @@ interface Line {
   receive?: string[]
   terms: string[]
   cta: string
+  image?: { src: string; alt: string; proof: Proof }
 }
 
 // Service pricing appears on this page only.
@@ -61,6 +63,7 @@ const LINES: Line[] = [
     ],
     terms: ['Fee: Bundled onboarding for qualifying platform customers, or a standalone architecture sprint quoted per scope'],
     cta: 'Request the Workshop Outline',
+    image: { src: '/imagery/advisory-runtime-gate.webp', alt: 'Copper blueprint drawing of action streams passing through a checkpoint gate, some halted at it', proof: { value: 'Fail-Closed', label: 'Agent runtime gating' } },
   },
   {
     id: 'executive-briefings',
@@ -75,6 +78,7 @@ const LINES: Line[] = [
     ],
     terms: ['Fee: $7,500–$20,000 fixed fee, or quarterly Board Advisory Retainer', 'Formats: Half-Day Executive Intensive | Full-Day Leadership & Technical Alignment'],
     cta: 'Request a Sponsor Alignment Call',
+    image: { src: '/imagery/advisory-tabletop.webp', alt: 'An empty boardroom at dusk with a layered architectural model lit on the table', proof: { value: '45 Min', label: 'Governance tabletop exercise' } },
   },
   {
     id: 'sana-programs',
@@ -98,8 +102,15 @@ export default function AdvisoryPage() {
       subhead="We do not sell AI transformation. We install enforcement."
       lead="Every CIVITAS GROUP engagement is built on the same architecture we license. That is the difference that matters when you are comparing proposals: we are not strategists who will hand you a deck about deterministic governance, we are the firm that builds and operates it. Our engagements either diagnose your regulatory and runtime exposure and convert it into a verifiable enforcement deployment, or they operationalize governance IP you cannot buy off the shelf."
     >
-      {LINES.map((l) => (
+      <ImageBand
+        src="/imagery/advisory-boardroom.webp"
+        alt="A navy boardroom table at night with a leather portfolio, a brass seal, a fountain pen and blank paper"
+        proof={{ value: '2–4 Weeks', label: 'Exposure Audit, fixed fee' }}
+        side="right"
+      />
+      {LINES.map((l, i) => (
         <Block key={l.id} id={l.id} title={l.title} tagline={l.tagline}>
+          {l.image && <ImageBand {...l.image} side={i % 2 ? 'right' : 'left'} />}
           <div className="cg-badges">
             {l.available ? <StatusBadge label="Available Now" tone="live" /> : <StatusBadge label="Scheduling as Capacity Expands" tone="scheduled" />}
           </div>

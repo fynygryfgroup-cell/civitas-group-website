@@ -282,3 +282,32 @@ input, textarea { font-weight: 300; }
 .cg-filter-chip[aria-pressed="true"] { background: var(--cg-copper); border-color: var(--cg-copper); color: #FFFFFF; }
 .cg-explorer-count { margin: 1.5rem 0 2rem; }
 .cg-explorer-reset { background: none; border-width: 0 0 1px; font: inherit; padding: 0; }
+
+/* Imagery: wide bands with proof boxes, and image/text rows. */
+.cg-band { margin: 4rem 0 6rem; position: relative; }
+.cg-band img { aspect-ratio: 21 / 9; border: 1px solid var(--cg-divider); display: block; height: auto; object-fit: cover; width: 100%; }
+.cg-proof { background: var(--cg-field); border: 2px solid var(--cg-copper); display: flex; flex-direction: column; gap: 0.75rem; padding: 2rem 2.5rem; text-align: left; }
+.cg-proof-value { color: var(--cg-text); font-size: 2.75rem; font-weight: 100; letter-spacing: 0.08em; line-height: 1; text-transform: uppercase; }
+.cg-proof-label { color: var(--cg-accent-text); font-size: 10px; font-weight: 400; letter-spacing: 0.18em; text-transform: uppercase; }
+.cg-media-row { align-items: center; display: grid; gap: 4rem; margin: 3.5rem 0; }
+.cg-media-img img { aspect-ratio: 4 / 3; border: 1px solid var(--cg-divider); display: block; height: auto; object-fit: cover; width: 100%; }
+.cg-media-text .cg-paras { margin: 0; }
+@media (min-width: 640px) {
+  .cg-band[data-proof] { margin-bottom: 9rem; }
+  .cg-proof { bottom: -4rem; max-width: 340px; position: absolute; }
+  .cg-band[data-side="left"] .cg-proof { left: 3rem; }
+  .cg-band[data-side="right"] .cg-proof { right: 3rem; }
+}
+@media (min-width: 1024px) {
+  .cg-band { left: 50%; position: relative; transform: translateX(-50%); width: min(1200px, calc(100vw - 200px)); }
+}
+@media (min-width: 900px) {
+  .cg-media-row { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .cg-media-row[data-flip] .cg-media-img { order: 2; }
+}
+@media (max-width: 639px) {
+  .cg-band { margin: 3rem 0 4rem; }
+  .cg-band img { aspect-ratio: 4 / 3; }
+  .cg-proof { margin: -2.5rem 1rem 0; position: relative; }
+  .cg-proof-value { font-size: 2rem; }
+}
