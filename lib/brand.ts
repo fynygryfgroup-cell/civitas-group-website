@@ -98,6 +98,7 @@ export const PRIMARY_NAV: MenuSection[] = [
       { label: '03 Runtime Gating Workshops', href: '/advisory/runtime-gating-workshops' },
       { label: '04 Executive Briefings', href: '/advisory/executive-briefings' },
       { label: '05 SANA Programs', href: '/advisory/sana-programs' },
+      { label: 'Price Your Engagement', href: '/advisory/pricing' },
       { label: 'Exposure Self-Assessment', href: '/assess' },
     ],
   },
