@@ -13,7 +13,7 @@
       "subhead": "",
       "paras": [
         "Every control the market sold for AI governance had the same architecture: watch first, explain later. Dashboards that described incidents after they happened. Policy documents that expressed intentions nothing enforced. Guardrails written into the model's own context window, advisory to the model and invisible to the auditor. All of it shared one quiet assumption, that AI actions could not actually be stopped, so the best governance could do was document.",
-        "EXFCT was built to break that assumption. It is a compliance and evidentiary platform with the control layer the market skipped: deterministic evaluation of AI activity against statute-derived policy packs, the halt of non-compliant actions before transmission or execution, and the cryptographic sealing of every decision into tamper-resistant, court-ready evidence. It is running in production today, and it is the same platform CIVITAS GROUP deploys, demonstrates, and builds every advisory engagement around."
+        "EXFCT was built to break that assumption. It is a compliance and evidentiary platform with the control layer the market skipped: deterministic evaluation of AI activity against statute-derived policy packs, the halt of non-compliant actions before transmission or execution, and the cryptographic sealing of every decision into tamper-resistant, litigation-ready evidence. It runs in production today in CIVITAS GROUP's own environment, and it is the same platform we deploy, demonstrate, and build every advisory engagement around."
       ],
       "bullets": []
     },
@@ -23,7 +23,7 @@
       "subhead": "",
       "paras": [
         "RECORD — THE EVIDENTIARY FLOOR.",
-        "SHA-signed, tamper-evident audit trails and court-ready evidentiary dossiers across a 1,095-day retention window. When a regulator, auditor, or opposing counsel asks what your AI did and what was checked before it acted, RECORD is the answer that already exists, sealed at the moment of decision rather than reconstructed under deadline.",
+        "SHA-signed, tamper-evident audit trails and litigation-ready evidentiary dossiers across a 1,095-day retention window. When a regulator, auditor, or opposing counsel asks what your AI did and what was checked before it acted, RECORD is the answer that already exists, sealed at the moment of decision rather than reconstructed under deadline.",
         "CLEARANCE — IN-PATH SCREENING.",
         "AI inputs and outputs evaluated in real time against Regulation Registry policy packs, halting non-compliant transmissions before they leave your environment. The unauthorized protected health disclosure, the regulated decision sent without its required notice, the data egress that never had approval: stopped at the boundary, sealed into the record.",
         "TRIBUNAL — RUNTIME AGENT GATING.",

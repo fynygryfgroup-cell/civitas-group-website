@@ -29,7 +29,7 @@ export default function HomePage() {
       subhead="AI Governance, Regulatory Compliance, and Ethical Boundary Architecture."
       lead={[
         'Your AI agents now write to databases, call APIs, move money, and touch patient records. Every governance tool you have been shown watches what they did after the fact. That is no longer protection. That is a recording of the incident.',
-        'CIVITAS GROUP LLC is an AI strategic advisory and governance technology company. We build deterministic enforcement infrastructure and advise organizations on how to verify AI actions against shifting law and human-rights standards before execution, sealing tamper-resistant, court-ready proof without hoarding sensitive personal data.',
+        'CIVITAS GROUP LLC is an AI strategic advisory and governance technology company. We build deterministic enforcement infrastructure and advise organizations on how to verify AI actions against shifting law and human-rights standards before execution, sealing tamper-resistant, litigation-ready proof without hoarding sensitive personal data.',
       ]}
       ctas={[{ label: 'Request an Executive Briefing', href: '/contact?route=advisory' }]}
       secondaryCta={{ label: 'Explore the EXFCT Platform', href: EXFCT_URL }}
@@ -41,7 +41,7 @@ export default function HomePage() {
       />
 
       <Block id="flagship" eyebrow="The Flagship" title="EXFCT" tagline="The platform behind the practice.">
-        <Paras items={['CIVITAS GROUP builds and advises. EXFCT is what we build: the compliance and evidentiary platform our engagements are built around, running in production today. RECORD seals tamper-resistant evidentiary dossiers. CLEARANCE halts non-compliant transmissions in-path. TRIBUNAL gates autonomous agent actions before execution.']} />
+        <Paras items={['CIVITAS GROUP builds and advises. EXFCT is what we build: the compliance and evidentiary platform our engagements are built around, running in production today in CIVITAS GROUP’s own environment. RECORD seals tamper-resistant evidentiary dossiers. CLEARANCE halts non-compliant transmissions in-path. TRIBUNAL gates autonomous agent actions before execution.']} />
         <CtaRow ctas={[{ label: 'Explore EXFCT ↗', href: EXFCT_URL }, { label: 'Learn the Premise', href: '/portfolio/exfct' }]} />
       </Block>
 
@@ -73,7 +73,7 @@ export default function HomePage() {
         <Bullets
           items={[
             'THE LEGAL FLOOR — REGULATION REGISTRY: Primary-source statutes decomposed into versioned, executable policy packs with live legislative drift tracking.',
-            'REAL-TIME ENFORCEMENT & PROOF — EXFCT: Screens AI activity in-path (CLEARANCE), gates autonomous agent runtime actions before execution (TRIBUNAL), and seals court-ready audit dossiers (RECORD).',
+            'REAL-TIME ENFORCEMENT & PROOF — EXFCT: Screens AI activity in-path (CLEARANCE), gates autonomous agent runtime actions before execution (TRIBUNAL), and seals litigation-ready audit dossiers (RECORD).',
             'THE ETHICAL CEILING — CIVITAS HEART: Evaluates AI-to-human interactions across seven human-rights dimensions (allow, alert, hold, block) above bare-minimum compliance.',
             'HUMAN & DEVICE BOUNDARIES — COMPASS & SANA: Native device-level boundaries without third-party tracking clouds, and trauma-informed boundary curricula for care and education teams.',
             'PERSONAL SOVEREIGNTY & CONTINUITY — HEALTH SOVEREIGN & LIFEBOOK IN ACTION: Patient-owned encrypted medical records and practical emergency continuity guides.',
