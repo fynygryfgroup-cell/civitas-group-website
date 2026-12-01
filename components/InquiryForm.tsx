@@ -2,14 +2,14 @@
 import { useState, type FormEvent } from 'react'
 
 const SECTORS = ['Healthcare', 'Financial Services', 'Legal', 'Government & Public Sector', 'Technology', 'Other']
-const TRACKS = ['RTFCT (RECORD / CLEARANCE / TRIBUNAL)', 'Regulation Registry', 'CIVITAS HEART', 'Advisory Engagement', 'Partnership']
+const TRACKS = ['EXFCT (RECORD / CLEARANCE / TRIBUNAL)', 'Regulation Registry', 'CIVITAS HEART', 'Advisory Engagement', 'Partnership']
 const TRIGGERS = ['EU AI Act', 'Colorado AI Act', 'HIPAA', 'GDPR', 'NIST AI RMF', 'ISO/IEC 42001', 'State privacy laws']
 const TIMELINES = ['Within 30 days', '1–3 months', '3–6 months', 'Exploratory']
 
 type Status = 'idle' | 'sending' | 'sent' | 'error'
 
 export const ROUTES = [
-  { id: 'enterprise', label: 'Enterprise & RTFCT Licensing' },
+  { id: 'enterprise', label: 'Enterprise & EXFCT Licensing' },
   { id: 'public-sector', label: 'Public-Sector & Regulatory Reviews' },
   { id: 'advisory', label: 'Advisory, Training & Partnerships' },
 ] as const

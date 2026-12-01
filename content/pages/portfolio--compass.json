@@ -1,0 +1,55 @@
+{
+  "id": "B2.3",
+  "route": "/portfolio/compass",
+  "title": "COMPASS.",
+  "subhead": "STEWARDSHIP, NOT SPYWARE.",
+  "status": "IN DEVELOPMENT",
+  "failure": "Every protection product on the market assumes surveillance is the price of safety.",
+  "lead": [],
+  "sections": [
+    {
+      "label": "THE ARGUMENT",
+      "title": "BOUNDARIES WITHOUT A CLOUD",
+      "subhead": "",
+      "paras": [
+        "The parental-control and device-management market runs on a quiet premise: that protection requires streaming browsing histories, messages, and behavioral telemetry to a vendor's cloud, where they become someone else's data. COMPASS rejects the premise. It enforces network, content, and data boundary rules directly on the user's own hardware, through native operating-system controls, across Apple, Android, and desktop environments. Nothing leaves the device, because nothing needs to."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "HOW IT WORKS",
+      "title": "WHAT IT ENFORCES, LOCALLY",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "NETWORK BOUNDARIES: What the device may reach, and what it may not.",
+        "CONTENT BOUNDARIES: What may be viewed, filtered at the device, not in a proxy.",
+        "DATA BOUNDARIES: Which apps may read, write, or export which data, enforced by the operating system's own controls.",
+        "NO TELEMETRY CLOUD: No browsing histories, no keystrokes, no behavioral dossiers. The configuration belongs to the device's steward; the data belongs to the user."
+      ]
+    },
+    {
+      "label": "WHO IT IS FOR",
+      "title": "WHO STEWARDS DEVICES",
+      "subhead": "",
+      "paras": [
+        "Families. Schools. Eldercare settings, where dignity and safety have to coexist. And organizational device fleets, where an employer's duty of care does not have to become an employee surveillance program."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "ONE SCENARIO",
+      "title": "THE ELDERCARE TABLET",
+      "subhead": "",
+      "paras": [
+        "A resident's family wants the tablet usable for video calls, news, and banking, and unusable for the scam calls and phishing that target their generation. COMPASS holds that boundary on the device itself. No history is collected, no dashboard shows what the resident read, and the boundary holds whether or not the device is online."
+      ],
+      "bullets": []
+    }
+  ],
+  "sidebar": [],
+  "faq": [],
+  "ctas": [
+    "FOR FLEET AND INSTITUTIONAL DEPLOYMENTS, START AN INQUIRY"
+  ]
+}

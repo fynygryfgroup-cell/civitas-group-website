@@ -28,7 +28,7 @@ export default function GovernancePage() {
         />
       </Block>
       <Block id="limits" title="Evidentiary Posture & Limits">
-        <Paras items={['RTFCT evidence is engineered to support self-authenticating production of regularly conducted activity records. RTFCT provides the authentication foundation; it does not guarantee admissibility. Legal arguments, including hearsay analysis, remain with the customer’s counsel and are case-specific. We state this plainly because our buyers are lawyers, and lawyers trust vendors who know where their guarantees end.']} />
+        <Paras items={['EXFCT evidence is engineered to support self-authenticating production of regularly conducted activity records. EXFCT provides the authentication foundation; it does not guarantee admissibility. Legal arguments, including hearsay analysis, remain with the customer’s counsel and are case-specific. We state this plainly because our buyers are lawyers, and lawyers trust vendors who know where their guarantees end.']} />
       </Block>
       <Block id="continuity" title="Cooperative Governance & Continuity">
         <Paras items={['Operating under binding cooperative covenants within a Delaware LLC structure, CIVITAS GROUP enforces non-discretionary profit waterfalls supporting community development and ecosystem reserves, pre-funded compensation reserves for talent stability, and a mandatory leadership succession rule across every senior role. An advisory firm that governs itself for continuity is structurally credible when it advises you on yours.']} />

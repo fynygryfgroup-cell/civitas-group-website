@@ -1,0 +1,65 @@
+{
+  "id": "B2.1",
+  "route": "/portfolio/regulation-registry",
+  "title": "THE REGULATION REGISTRY.",
+  "subhead": "A LIVE, CITATION-VERIFIABLE RULEBOOK FOR LAWS THAT WILL NOT SIT STILL.",
+  "status": "LIVE (production data verified 2026-11-30)",
+  "failure": "Your compliance position silently rots between legislative sessions, and nobody notices until an auditor does.",
+  "lead": [],
+  "sections": [
+    {
+      "label": "THE ARGUMENT",
+      "title": "LAW AS DATA, NOT DOCUMENT",
+      "subhead": "",
+      "paras": [
+        "Most compliance programs treat law as a document: reviewed annually, cited when convenient, stale the day after each legislative session closes. The Regulation Registry treats law as data. It decomposes primary-source statutes, drawn directly from the U.S. Code, the Federal Register, EUR-Lex, and state legislative records, into versioned, executable policy packs: the EU AI Act, HIPAA, GLBA, GDPR Article 22, and the state AI statutes that attach to specific deployments."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "PRODUCTION PROOF",
+      "title": "WHAT IS ALREADY TRUE",
+      "subhead": "",
+      "paras": [
+        "The Registry is live in production: 4,591 published records across 260 jurisdictions, drawn clause by clause from 331 official publications. Every record carries a citation anchor sealed to the exact bytes the official publisher published: anyone can download those bytes, hash them, and confirm the citation without trusting us. Records are never edited; when law changes, a new record supersedes the old one and every prior version keeps resolving forever. Operative law is decomposed clause by clause in 30 jurisdictions; regulator enforcement decisions, guidance, and official standards mappings are attached to the specific clauses they concern."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "HOW IT WORKS",
+      "title": "WHAT THE REGISTRY DOES",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "DECOMPOSES: Statutes become structured, versioned policy packs with exact citations and effective dates, not paraphrases.",
+        "TRACKS: Real-time legislative drift tracking watches the primary sources, so when a statute changes, the pack changes, and every connected system is checking the version of the law in force at the moment of each action.",
+        "MAPS EXPOSURE: Regulatory surface mapping places your jurisdiction, sector, use-case, and role profile against the statutes that attach to you, and only those.",
+        "CONFIGURES: STANDARD packs for statutory baselines, HYBRID packs mixing statute with your internal rules, and BYOP, Bring Your Own Policy, for enterprises whose own governance charter exceeds the statutory floor."
+      ]
+    },
+    {
+      "label": "WHO IT IS FOR",
+      "title": "WHO THIS IS BUILT FOR",
+      "subhead": "",
+      "paras": [
+        "Compliance and legal teams who have stopped trusting annual policy reviews. CISOs who need the enforcement layer to check current law, not last year's. Any organization whose counsel has asked, after an incident, \"which version of the rule were we checking?\""
+      ],
+      "bullets": []
+    },
+    {
+      "label": "ONE SCENARIO",
+      "title": "THE CLAUSE THAT CHANGED",
+      "subhead": "",
+      "paras": [
+        "A state transparency statute amends its disclosure timing requirement in a session your team does not track. In a document-based program, nothing happens until someone notices, usually during discovery. In a Registry-connected program, the pack updates, the drift is logged, and every action checked after the effective date is evaluated against the new rule, with the version sealed into the evidentiary record."
+      ],
+      "bullets": []
+    }
+  ],
+  "sidebar": [],
+  "faq": [],
+  "ctas": [
+    "EXPLORE THE REGISTRY (regregistry.com) ↗",
+    "FOR COMMERCIAL LICENSING AND INTEGRATION, START AN INQUIRY"
+  ]
+}

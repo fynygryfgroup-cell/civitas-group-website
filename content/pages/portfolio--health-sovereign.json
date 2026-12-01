@@ -1,0 +1,56 @@
+{
+  "id": "B2.5",
+  "route": "/portfolio/health-sovereign",
+  "title": "HEALTH SOVEREIGN.",
+  "subhead": "THE PATIENT OWNS THE RECORD. FINALLY, THAT MEANS SOMETHING.",
+  "status": "SCHEDULED, Q1 2027",
+  "failure": "The person with the most at stake in a medical record is the only party who cannot control it.",
+  "lead": [],
+  "sections": [
+    {
+      "label": "THE ARGUMENT",
+      "title": "A VAULT WITH THE PERMISSIONS IN THE RIGHT PLACE",
+      "subhead": "",
+      "paras": [
+        "Medical histories live scattered across clinics, labs, and insurers, held by institutions that can merge, migrate, or lose them, and read by patients only through portals designed for billing. Health Sovereign inverts the model: a HIPAA-aligned, patient-owned, encrypted personal health vault. Authorized clinicians and institutions may read records the patient approves, and may append signed notes, but can never alter or erase the patient's core record. The ledger belongs to the person it describes."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "WHAT IT DOES",
+      "title": "WHAT THE VAULT DOES",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "OWNS: The patient's encrypted vault, with strict integrity, so outside parties cannot rewrite the person's history.",
+        "TRANSLATES: Dense clinical notes, lab results, and discharge papers into plain language, with citations.",
+        "CHECKS: Standard medications alongside integrative options, flagging potential conflicts, interactions, and nutrient gaps.",
+        "TRACKS: Longitudinal health and lifestyle trends, so shifts are visible early.",
+        "FIGHTS: Structured insurance-appeal packets, drafted against policy terms and state rules, when a denial is wrong."
+      ]
+    },
+    {
+      "label": "WHO IT IS FOR",
+      "title": "WHO HOLDS THE VAULT",
+      "subhead": "",
+      "paras": [
+        "Patients managing complex or chronic care, and their families. Anyone who has changed providers and learned their records did not follow. Anyone who has lost an appeal they should have won."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "ONE SCENARIO",
+      "title": "THE SECOND OPINION THAT ARRIVED INTACT",
+      "subhead": "",
+      "paras": [
+        "A patient changes oncology teams mid-treatment. Because the vault is hers, the new team reads the complete record, appends its signed notes, and the original record is unchanged. No faxes, no release forms, no records office, and nothing altered after the fact."
+      ],
+      "bullets": []
+    }
+  ],
+  "sidebar": [],
+  "faq": [],
+  "ctas": [
+    "FOR PROVIDERS AND INSTITUTIONS, START AN INQUIRY"
+  ]
+}

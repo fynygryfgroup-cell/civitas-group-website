@@ -1,9 +1,12 @@
 "use client"
 import Link from 'next/link'
 import { FRAME, HAIRLINE } from '@/lib/frame'
-import { ACCENT, ASSETS, BASE, IP_LINES, LEGAL_LINKS, SITE } from '@/lib/brand'
+import { usePathname } from 'next/navigation'
+import { ACCENT, ASSETS, BASE, EXFCT_URL, IP_LINES, LEGAL_LINKS, PRIMARY_NAV, SITE } from '@/lib/brand'
+import NavDropdown from './NavDropdown'
 
 export default function ChromeBars() {
+  const pathname = usePathname().replace(/\/+$/, '') || '/'
   return (
     <>
       {/* TOP BAR: sigil upper-left, 0.75in round, on a radial halo. */}
@@ -12,6 +15,19 @@ export default function ChromeBars() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src={ASSETS.sigil} alt="" width={144} height={144} className="cg-sigil" />
         </Link>
+        <nav className="cg-primary" aria-label="Primary">
+          {PRIMARY_NAV.map((s) =>
+            s.links.length === 1 ? (
+              <Link key={s.heading} href={s.links[0].href} className="cg-slot" data-active={pathname === s.links[0].href || undefined}>{s.heading}</Link>
+            ) : (
+              <NavDropdown key={s.heading} label={s.heading} sections={[s]} align="left" variant="slot" />
+            ),
+          )}
+        </nav>
+        <div className="cg-top-actions">
+          <Link href="/contact" className="cg-top-contact">Contact</Link>
+          <a href={EXFCT_URL} target="_blank" rel="noopener" className="cg-top-exfct">EXFCT Platform <span aria-hidden="true">↗</span></a>
+        </div>
       </header>
 
       {/* BOTTOM BAR: company wordmark lower-left; legal links and IP notice bottom-right. */}
@@ -42,6 +58,15 @@ export default function ChromeBars() {
 const BARS_CSS = `
 .cg-topbar{position:fixed;top:0;left:0;right:0;height:${FRAME.top}px;z-index:120;display:flex;align-items:center;padding:0 16px 0 12px;border-bottom:1px solid ${HAIRLINE};}
 .cg-bottombar{position:fixed;bottom:0;left:0;right:0;height:${FRAME.bottom}px;z-index:120;display:flex;align-items:flex-end;padding:0 20px 0 0.1in;border-top:1px solid ${HAIRLINE};}
+.cg-primary{display:none;align-self:stretch;margin-left:24px;}
+.cg-primary .cg-dropdown-panel{top:calc(100% + 1px);}
+.cg-top-actions{display:flex;align-items:center;gap:18px;margin-left:auto;}
+.cg-top-contact{display:inline-flex;align-items:center;height:36px;padding:0 18px;background:${ACCENT};color:${BASE};font-size:10px;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;transition:background-color 200ms ease-in-out;}
+.cg-top-contact:hover,.cg-top-contact:focus-visible{background:#D08A48;outline:none;}
+.cg-top-exfct{font-size:10px;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:#C9A227;white-space:nowrap;}
+.cg-top-exfct:hover,.cg-top-exfct:focus-visible{color:#FFFFFF;outline:none;}
+@media (min-width:${FRAME.desktopMin}px){.cg-primary{display:flex;}}
+@media (max-width:479px){.cg-top-actions{gap:10px;}.cg-top-contact{padding:0 10px;height:30px;font-size:9px;}.cg-top-exfct{font-size:9px;}}
 .cg-sigil-link,.cg-bottombar-mark{display:inline-flex;align-items:center;flex:none;}
 .cg-sigil-link{justify-content:center;width:94px;height:94px;margin-left:-11px;border-radius:50%;background:radial-gradient(circle closest-side,rgba(255,255,255,0.55) 0%,rgba(255,255,255,0.5) 74%,rgba(229,229,229,0.32) 81%,${ACCENT}2E 90%,transparent 100%);}
 .cg-sigil{display:block;height:0.75in;width:0.75in;border-radius:50%;}
@@ -60,7 +85,8 @@ const BARS_CSS = `
   .cg-bottombar-mark{padding-bottom:8px;}
   .cg-sigil{height:56px;width:56px;}
   .cg-sigil-link{width:74px;height:74px;margin-left:-9px;}
-  .cg-wordmark-img{height:32px;max-width:calc(100vw - 0.1in - 200px);}
+  .cg-bottombar-mark{flex:1 1 auto;min-width:0;}
+  .cg-wordmark-img{height:auto;width:100%;max-width:min(350px, calc(100vw - 0.1in - 200px));max-height:32px;object-fit:contain;object-position:left bottom;}
   .cg-site-footer{flex:none;gap:1px;padding:6px 0 4px;}
   .cg-site-footer-links{flex-wrap:nowrap;gap:0 10px;}
   .cg-site-footer-links a,.cg-site-footer-ip{font-size:7px;}

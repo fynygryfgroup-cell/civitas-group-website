@@ -1,0 +1,57 @@
+{
+  "id": "B4B.3",
+  "route": "/governance/cooperative-structure",
+  "title": "COOPERATIVE STRUCTURE.",
+  "subhead": "A FIRM THAT GOVERNS ITSELF FOR CONTINUITY.",
+  "status": "",
+  "failure": "",
+  "lead": [
+    "The procurement question behind every vendor relationship is not on the checklist: will this firm still exist, and still be itself, in five years. Our answer is structural."
+  ],
+  "sections": [
+    {
+      "label": "THE COVENANTS",
+      "title": "THE BINDING RULES",
+      "subhead": "",
+      "paras": [
+        "CIVITAS GROUP operates under binding cooperative covenants within a Delaware LLC structure. These are not cultural values; they are enforced mechanics:"
+      ],
+      "bullets": [
+        "NON-DISCRETIONARY PROFIT WATERFALLS: community development and ecosystem reserves are funded by rule, not by annual generosity.",
+        "PRE-FUNDED COMPENSATION RESERVES: talent stability is capitalized in advance, not improvised during a downturn.",
+        "MANDATORY LEADERSHIP SUCCESSION: a succession rule is enforced across every senior role, including the founder's. Continuity is not a succession plan in a drawer; it is an obligation with a name on it."
+      ]
+    },
+    {
+      "label": "WHY THIS HOLDS",
+      "title": "WHY A BUYER SHOULD CARE",
+      "subhead": "",
+      "paras": [
+        "You are not hiring a vendor for a quarter; you are binding your compliance posture to an architecture that must outlive any individual. A firm that enforces succession on itself is structurally credible when it advises you on yours. The counsel that reviews this page will recognize the difference between a covenant and a value statement: one survives the people who wrote it."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "THE LIMITS",
+      "title": "WHAT THIS DOES NOT MEAN",
+      "subhead": "",
+      "paras": [
+        "Cooperative covenants govern the firm's internal governance and continuity. They are not a promise of service levels, availability, or pricing, which are governed by the agreements you sign. We keep the two separate so both stay honest."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "ROUTE",
+      "title": "",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "READ THE FULL GOVERNANCE POSTURE",
+        "READ THE LEADERSHIP PAGE"
+      ]
+    }
+  ],
+  "sidebar": [],
+  "faq": [],
+  "ctas": []
+}

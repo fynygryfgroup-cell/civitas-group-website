@@ -1,0 +1,54 @@
+{
+  "id": "B2.4",
+  "route": "/portfolio/sana",
+  "title": "SANA.",
+  "subhead": "THE HUMAN LAYER, TAUGHT LIKE IT MATTERS.",
+  "status": "SCHEDULED, Q1 2027",
+  "failure": "The care workforce that AI is supposed to assist is burning out faster than the technology can help them.",
+  "lead": [],
+  "sections": [
+    {
+      "label": "THE ARGUMENT",
+      "title": "THE PART OF GOVERNANCE SOFTWARE CANNOT DO",
+      "subhead": "",
+      "paras": [
+        "CIVITAS GROUP builds systems that bound what AI may do to people. SANA is the other half of the same mission: the practice that bounds what institutions may ask of people. It is a non-technical, B2B education and training initiative, permanently distinct from the software product family, delivering structured, trauma-informed boundary and burnout-prevention curricula to the teams that absorb the most strain: hospital networks, nursing homes, hospice and behavioral health systems, eldercare providers, and schools."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "WHAT IS DELIVERED",
+      "title": "THE PROGRAM",
+      "subhead": "",
+      "paras": [],
+      "bullets": [
+        "COHORT-BASED WORKSHOPS: Structured curricula for frontline clinicians, caregivers, and educators, built around trauma-informed practice, not slogans.",
+        "FACILITATOR CERTIFICATION: Institutions build internal capacity rather than dependency.",
+        "THE INSTITUTIONAL BOUNDARY PRACTICE PLAYBOOK: The training's methods, written down, so the practice survives staff turnover."
+      ]
+    },
+    {
+      "label": "WHY IT SITS IN THIS FAMILY",
+      "title": "WHY A GOVERNANCE COMPANY TEACHES BOUNDARIES",
+      "subhead": "",
+      "paras": [
+        "Because an institution that enforces ethical boundaries on its AI and none on itself is performing governance, not practicing it. SANA is how the human side of that standard reaches the workforce. It is also deliberately the family's non-technical offering: no software, no platform, no seat licenses. Per-cohort, per-facility institutional programs."
+      ],
+      "bullets": []
+    },
+    {
+      "label": "ONE SCENARIO",
+      "title": "THE SHIFT THAT DID NOT BREAK THE TEAM",
+      "subhead": "",
+      "paras": [
+        "A hospice unit's night team learns the same boundary language the institution's software uses, when to hold, when to escalate, when to say no, and the unit's turnover drops the following year. That outcome is not a software metric. It is the point."
+      ],
+      "bullets": []
+    }
+  ],
+  "sidebar": [],
+  "faq": [],
+  "ctas": [
+    "OPEN A PILOT SCOPING CONVERSATION"
+  ]
+}
