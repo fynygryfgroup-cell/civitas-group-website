@@ -38,7 +38,7 @@ const SUBBAR_CSS = `
 .cg-subbar-desktop{display:none;}
 .cg-view-button{display:flex;align-items:center;border:0;border-left:1px solid ${HAIRLINE};font-size:10px;font-weight:400;text-transform:uppercase;letter-spacing:0.14em;color:#FFFFFF;padding:0 18px;white-space:nowrap;transition:color 200ms ease-in-out,background-color 200ms ease-in-out;}
 .cg-view-button:hover,.cg-view-button:focus-visible,.cg-view-button[aria-expanded="true"]{color:#D08A48;outline:none;}
-.cg-view-button[data-active]{color:${BASE};background:${ACCENT};}
+.cg-view-button[data-active]{color:#FFFFFF;background:${ACCENT};}
 @media (min-width:${FRAME.desktopMin}px){
   .cg-subbar{left:${FRAME.left}px;right:${FRAME.right}px;}
   .cg-subbar-desktop{display:flex;}
