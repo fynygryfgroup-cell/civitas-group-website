@@ -23,7 +23,9 @@ export const metadata: Metadata = {
     siteName: 'CIVITAS GROUP',
     type: 'website',
     locale: 'en_US',
+    images: [{ url: '/og.png', width: 1200, height: 630, alt: 'CIVITAS GROUP' }],
   },
+  twitter: { card: 'summary_large_image', images: ['/og.png'] },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
