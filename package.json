@@ -8,7 +8,9 @@
     "preview": "next build && wrangler pages dev out",
     "typecheck": "tsc --noEmit",
     "audit:terms": "node scripts/audit-terms.mjs",
-    "audit:ui": "node scripts/audit-ui.mjs"
+    "audit:ui": "node scripts/audit-ui.mjs",
+    "frame:sync": "node scripts/sync-frame.mjs",
+    "frame:check": "node scripts/sync-frame.mjs --check"
   },
   "dependencies": {
     "next": "^15.5.19",

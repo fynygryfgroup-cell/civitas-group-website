@@ -1,11 +1,12 @@
-// Corporate frame dimensions (px). Every fixed chrome surface derives
-// its geometry from these constants so the frame can never drift out of spec.
+// Website frame geometry (px), copied from the Brand Center feed (frames.lowerMenu) by
+// scripts/sync-frame.mjs. Do not edit by hand: change brand-center src/data/frames.ts,
+// publish the feed, then run npm run frame:sync.
 export const FRAME = {
   top: 72,
-  /** Lower bar: 1in, wordmark capped at 0.75in. Collapses below the desktop breakpoint. */
   bottom: 96,
+  /** Bottom bar collapses below the desktop breakpoint. */
   bottomMobile: 64,
-  /** Sub-brand (product family) bar directly above the lower bar. */
+  /** Lower menu (product family) bar directly above the bottom bar. */
   brandBar: 40,
   brandBarMobile: 36,
   left: 54,
